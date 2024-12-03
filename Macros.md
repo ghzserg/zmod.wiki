@@ -52,6 +52,8 @@
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
 - PROFILE - для какого профиля (kamp)
+Добавлять первой строчкой в Orca
+KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=
 28. BED_LEVEL_SCREWS_TUNE - Калибровка винтов стола
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
