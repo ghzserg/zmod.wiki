@@ -83,3 +83,28 @@ VIDEO_PORT - порт который будет использоваться н�
 MOON_PORT- порт который будет использоваться на сервере для приема данных от мунракера.
 
 Запуск ssh съедает около 300 килобайт памяти
+
+### Регистрация бота
+
+Как зарегистрировать свой бот
+1. Идете  к https://t.me/BotFather
+2. /newbot
+3. Вводите любое имя, которое  вам нравится
+4. Вводите имя бота  ff5msuper_bot - обязательно _bot  в конце. 
+5. Получаете  длинный ID - его нужно будет прописать в настройках бота
+
+### Развертывание сервера
+Очень краткая инструкция
+Берете файл (https://github.com/nlef/moonraker-telegram-bot/blob/master/docker-compose.yml)
+
+docker-compose up -d
+
+ - далее настраиваете конфиг по вики 
+(https://github.com/nlef/moonraker-telegram-bot/wiki)
+
+Добавляете пользователя 
+useradd vasya
+su - vasya 
+mkdir  .ssh
+cat >.ssh/authoriser_keys
+Вводите  открытый ключ. Потом  Ctrl +d 
