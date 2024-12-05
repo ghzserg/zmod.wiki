@@ -1,6 +1,6 @@
-Список макросов Zmod
-# Основные
-## START_PRINT
+# Список макросов Zmod
+## Основное
+### START_PRINT
 
 Замена родного начального g-code (если используется с экраном, то добавить M140 или M190 Sтемпература_стола и M109 или M104 Sтемпература_экструдера)
 - EXTRUDER_TEMP - температура  экструдера (245)
@@ -24,7 +24,7 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 ```
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=true
 ```
-## STOP_PRINT
+### STOP_PRINT
 
 Замена родного конечного g-code
 ## KAMP
@@ -38,7 +38,8 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 ```
 KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
-## AUTO_FULL_BED_LEVEL
+
+### AUTO_FULL_BED_LEVEL
 
 Калибровка стола
 - EXTRUDER_TEMP - температура  экструдера (230)
@@ -49,54 +50,156 @@ KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_
 ```
 AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
-### Не разбито по группам
-1. LOAD_CELL_TARE - сброс веса тензадатчиков. Вызывается при калибровке стола
-2. CLEAR_NOIZE - очистка сопла как в родной прошивке
-- EXTRUDER_TEMP - температура  экструдера (230)
-- BED_TEMP - температура  стола (80)
-3. PID_Tune_BED - Калибровка PID стола
-- TEMPERATURE - температура  стола (80)
-4. PID_Tune_EXTRUDER - Калибровка PID экструдера
-- TEMPERATURE - температура  экструдера (245)
-5. SHUTDOWN - Выключить принтер
-6. REBOOT - Перезагрузить принтер
-7. REMOVE_ZMOD - Удалить zmod
-8. SKIP_ZMOD - Перезагрузка в оригинальную систему. Без запуска zmod.
-9. SOFT_REMOVE - Удалить zmod. Не удалять root, audio, md5
-10. LED_ON - Включить подсветку
-11. LED_OFF - Выключить подсветку
-12. LED - Включить подсветку на несколько процентов
+
+### CANCEL
+
+Отменить печать
+
+### CLEAR_NOIZE
+
+Очистка сопла как в родной прошивке
+- EXTRUDER_TEMP - температура экструдера (230)
+- BED_TEMP - температура стола (80)
+
+### LED_ON
+
+Включить подсветку
+
+### LED_OFF
+
+Выключить подсветку
+
+### LED
+
+Включить подсветку на несколько процентов
 - S - процент (50)
-13. DISPLAY_ON - Включить стандартный экран и перезагрузить принтер
-14. DISPLAY_OFF - Выключить стандартный экран. Экономит 20 мегабайт
-15. MEM - Посмотреть расход памяти
-16. PLAY_MIDI - Проиграть MIDI файл
-- FILE - имя файла (For_Elise.mid)
-17. CAMERA_ON - Использовать альтернативную реализацию камеры
-- WIDTH - ширина изображения (640)
-- HEIGHT - высота изображения (480)
-- FPS - кадров в секунду (15)
-18. CAMERA_OFF - Отключить альтернативную реализацию камеры
-- WIDTH - ширина изображения (640)
-- HEIGHT - высота изображения (480)
-- FPS - кадров в секунду (15)
-19. DATE_GET - посмотреть время
-20. DATE_SET - Установить дату и время в формате 2024.01.01-00:00:00
-21. WEB - Сменить веб интерфейс fluidd/mainsail
-22. STOP - Отключить моторы, кулер, и нагрев
-23. ZSHAPER - Калибровка шейперов. Шейперы лежат в конфигурации mod_data/. Скачайте оттуда csv файлы. Программа для построения графиков. (https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
-24. SET_TIMEZONE -  Смена часового пояса
-- ZONE - часовая зона (Asia/Yekaterinburg)
-25. BED_LEVEL_SCREWS_TUNE - Калибровка винтов стола
+
+### PAUSE
+
+Поставить печать на паузу
+
+### RESUME
+
+Восстановить печать после паузы
+
+### PLAY_MIDI
+
+Проиграть MIDI файл
+- FILE - имя файла (For_Elise.mid) файлы хранятся в mod_data/midi/
+
+### REBOOT
+
+Перезагрузить принтер
+
+## Калибровки
+### BED_LEVEL_SCREWS_TUNE
+
+Калибровка винтов стола
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
-26. TAR_CONFIG - Сохраняет файлы конфигурации в архив. Скачать архив можно в 'Конфигурация' -> 'mod_data' -> config.tar
-27. ZSSH_ON - ZSSH_ON SSH_SERVER SSH_PORT SSH_USER VIDEO_PORT MOON_PORT
-28. ZSSH_OFF - выключить SSH клиента
-29. ZSSH_RESTART - перезапуск SSH клиента
-30. CHECK_MD5 - проверить MD5 сумму. Подробнее в START_PRINT
-DELETE - удалять битый файл
 
+### LOAD_CELL_TARE
+
+Cброс веса тензадатчиков. Вызывается при калибровке стола
+
+### PID_TUNE_BED
+
+Калибровка PID стола
+- TEMPERATURE - температура стола (80)
+
+### PID_TUNE_EXTRUDER
+
+Калибровка PID экструдера
+
+- TEMPERATURE - температура экструдера (245)
+
+### ZSHAPER
+
+Калибровка шейперов. 
+
+Шейперы лежат в конфигурации mod_data/. 
+
+Скачайте оттуда csv файлы. 
+
+[Программа для построения графиков](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
+
+## Система
+### CAMERA_ON
+
+Использовать альтернативную реализацию камеры
+- WIDTH - ширина изображения (640)
+- HEIGHT - высота изображения (480)
+- FPS - кадров в секунду (15)
+
+### CAMERA_OFF
+
+Отключить альтернативную реализацию камеры
+- WIDTH - ширина изображения (640)
+- HEIGHT - высота изображения (480)
+- FPS - кадров в секунду (15)
+
+### SHUTDOWN
+
+Выключить принтер
+
+### REMOVE_ZMOD
+
+Удалить zmod
+### SKIP_ZMOD
+
+Перезагрузка в оригинальную систему. Без запуска zmod.
+### SOFT_REMOVE
+
+Удалить zmod. Не удалять root, audio, md5
+### DISPLAY_ON
+
+Включить стандартный экран и перезагрузить принтер
+### DISPLAY_OFF
+
+Выключить стандартный экран. Экономит 20 мегабайт
+### MEM
+
+Посмотреть расход памяти
+### DATE_GET
+
+Посмотреть текущее время
+### DATE_SET
+
+Установить дату и время в формате 2024.01.01-00:00:00
+- DT - дата 2024.01.01-00:00:00
+
+### WEB
+
+Сменить веб интерфейс fluidd/mainsail
+### SET_TIMEZONE
+
+Смена часового пояса
+- ZONE - часовая зона (Asia/Yekaterinburg)
+### TAR_CONFIG
+
+Сохраняет файлы конфигурации в архив. 
+
+Скачать архив можно в 'Конфигурация' -> 'mod_data' -> config.tar
+### ZSSH_ON
+
+Включить перенаправление SSH
+- SSH_SERVER - IP удаленного SSH сервера
+- SSH_PORT - порт удаленного SSH сервера
+- SSH_USER - имя  пользователя на удаленном сервере
+- VIDEO_PORT - порт на удаленном сервере. который будет использоваться для видео (8080)
+- MOON_PORT - порт на удаленном сервере. который будет использоваться для moonraker (7125)
+### ZSSH_OFF
+
+Выключить SSH клиента
+### ZSSH_RESTART
+
+Перезапуск SSH клиента
+
+### CHECK_MD5
+
+Проверить MD5 сумму. 
+Подробнее в START_PRINT
+- DELETE - удалять битый файл (yes)
 ### Telegram Bot
 Суть:
 У нас очень медленное  железо и очень мало памяти. Поэтому на железе запустить moonraker-telegram-bot нет смысла. 
