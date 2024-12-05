@@ -24,7 +24,7 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 ```
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=true
 ```
-### STOP_PRINT
+### END_PRINT
 
 Замена родного конечного g-code
 ### KAMP
