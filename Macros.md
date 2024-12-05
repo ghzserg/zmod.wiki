@@ -84,6 +84,8 @@ AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[b
 27. ZSSH_ON - ZSSH_ON SSH_SERVER SSH_PORT SSH_USER VIDEO_PORT MOON_PORT
 28. ZSSH_OFF - выключить SSH клиента
 29. ZSSH_RESTART - перезапуск SSH клиента
+30. CHECK_MD5 - проверить MD5 сумму. Подробнее в START_PRINT
+DELETE - удалять битый файл
 
 ### Telegram Bot
 Суть:
