@@ -27,6 +27,7 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
 - PROFILE - для какого профиля (kamp)
+
 Добавлять первой строчкой в Orca
 ```
 KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
@@ -35,6 +36,7 @@ KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_
 - EXTRUDER_TEMP - температура  экструдера (230)
 - BED_TEMP - температура  стола (80)
 - PROFILE - для какого профиля (auto)
+
 Добавлять первой строчкой в Orca
 ```
 AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
