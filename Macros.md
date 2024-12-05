@@ -1,6 +1,8 @@
 Список макросов Zmod
-### Основные
-1. START_PRINT - замена родного начального g-code (если используется с экраном, то добавить M140 или M190 Sтемпература_стола и M109 или M104 Sтемпература_экструдера)
+# Основные
+## START_PRINT
+
+Замена родного начального g-code (если используется с экраном, то добавить M140 или M190 Sтемпература_стола и M109 или M104 Sтемпература_экструдера)
 - EXTRUDER_TEMP - температура  экструдера (245)
 - BED_TEMP - температура  стола (80)
 - DISABLE_PRIMING - запретить очистку сопла выдавливанием (False)
@@ -22,8 +24,12 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 ```
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=true
 ```
-2. STOP_PRINT - замена родного конечного g-code
-3. KAMP - Адаптивная кровать
+## STOP_PRINT
+
+Замена родного конечного g-code
+## KAMP
+
+Адаптивная кровать
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
 - PROFILE - для какого профиля (kamp)
@@ -32,7 +38,9 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 ```
 KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
-4. AUTO_FULL_BED_LEVEL - калибровка стола
+## AUTO_FULL_BED_LEVEL
+
+Калибровка стола
 - EXTRUDER_TEMP - температура  экструдера (230)
 - BED_TEMP - температура  стола (80)
 - PROFILE - для какого профиля (auto)
