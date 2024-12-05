@@ -225,6 +225,7 @@ MOON_PORT- порт который будет использоваться на 
 Запуск ssh съедает около 300 килобайт памяти
 
 **Если принтер и сервер находятся в одной сети, то использовать SSH не обязательно. Читайте  файл конфигурации telegram.conf**
+Файл конфигурации можно скачать с принтера mod_data/telegram.
 
 ### Регистрация бота
 
@@ -239,14 +240,18 @@ MOON_PORT- порт который будет использоваться на 
 Очень краткая инструкция
 Берете файл docker-compose.yml из mod_data/telegram c принтера
 
+```
 docker-compose up -d
+```
 
  - Берете конфиг из mod_data/telegram
 (https://github.com/nlef/moonraker-telegram-bot/wiki)
 
 Добавляете пользователя 
+```
 useradd vasya
 su - vasya 
 mkdir  .ssh
 cat >.ssh/authorized_keys
+```
 Вводите  открытый ключ. Потом  Ctrl +d 
