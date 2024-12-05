@@ -12,7 +12,7 @@
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset (True - для родного экрана / False - работа без экрана)
 - SKIP_LEVELING - Не строить карту ни при каком условии. Силнее FORCE_KAMP и FORCE_LEVELING (False)
 
-Пример для Orca c родным экраном
+Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
 M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
