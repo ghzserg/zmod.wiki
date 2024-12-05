@@ -8,6 +8,12 @@
 - FORCE_KAMP - запустить построение адаптивного профиля (False)
 - Z_OFFSET - Установить Z офсет (0.0)
 - FORCE_MD5 - если true - проверять MD5 сумму файла, при ошибке - удалять файл. Пропишите в крипты постобработки вызов addMD5.bat (true)
+Пример для Orca c родным экраном
+M190 S[bed_temperature_initial_layer_single]
+M104 S[nozzle_temperature_initial_layer]
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=true
+Пример для Orca без экрана
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=true
 2. STOP_PRINT - замена родного конечного g-code
 3. LOAD_CELL_TARE - сброс веса тензадатчиков. Вызывается при калибровке стола
 4. CLEAR_NOIZE - очистка сопла как в родной прошивке
