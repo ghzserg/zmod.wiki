@@ -27,7 +27,7 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 ### STOP_PRINT
 
 Замена родного конечного g-code
-## KAMP
+### KAMP
 
 Адаптивная кровать
 - EXTRUDER_TEMP - температура  экструдера (240)
