@@ -32,7 +32,6 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 Адаптивная кровать
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
-- PROFILE - для какого профиля (kamp)
 
 Добавлять первой строчкой в Orca
 ```
