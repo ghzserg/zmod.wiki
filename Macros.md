@@ -7,8 +7,11 @@
 - DISABLE_SKEW_CORRECT - запретить SKEW коррекцию (True)
 - FORCE_LEVELING - запустить построение профиля стола (False)
 - FORCE_KAMP - запустить построение адаптивного профиля (False)
-- Z_OFFSET - Установить Z офсет (0.0)
 - FORCE_MD5 - если true - проверять MD5 сумму файла, при ошибке - удалять файл. Пропишите в крипты постобработки вызов addMD5.bat (true)
+- Z_OFFSET - Установить Z офсет (0.0)
+- SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset (True - для родного экрана / False - работа без экрана)
+- SKIP_LEVELING - Не строить карту ни при каком условии. Силнее FORCE_KAMP и FORCE_LEVELING (False)
+
 Пример для Orca c родным экраном
 ```
 M190 S[bed_temperature_initial_layer_single]
