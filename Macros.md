@@ -238,14 +238,39 @@ MOON_PORT- порт который будет использоваться на 
 
 ### Развертывание сервера
 Очень краткая инструкция
-Берете файл docker-compose.yml из mod_data/telegram c принтера
 
+Берете файл [docker-compose.yml](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) из mod_data/telegram c принтера.
+
+Устанавливаете docker, далее инструкция для Debian
+```
+apt update 
+apt upgrade -y
+apt install docker.io docker-compose docker -y
+```
+
+Создаете  каталог для бота.
+```
+mkdir bot1
+cd bot1
+```
+
+Помещаете  туда  docker-compose.yml
+
+
+Создаете подкаталоги
+```
+mkdir config log timelapse_finished timelapse
+chmod 777 config log timelapse_finished timelapse
+```
+
+В каталог config помещаете [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf) из mod_data/telegram и правите его под себя.
+
+Больше информации о настройке бота можно почитать [тут](https://github.com/nlef/moonraker-telegram-bot/wiki)
+
+Из каталога bot1 запускаете
 ```
 docker-compose up -d
 ```
-
- - Берете конфиг из mod_data/telegram
-(https://github.com/nlef/moonraker-telegram-bot/wiki)
 
 Добавляете пользователя 
 ```
@@ -255,3 +280,10 @@ mkdir  .ssh
 cat >.ssh/authorized_keys
 ```
 Вводите  открытый ключ. Потом  Ctrl +d 
+
+После этого запускаете на принтере ZSSH_ON передав следующие параметры
+- SSH_SERVER - ip или имя вашего сервера
+- SSH_PORT - порт ssh на сервере - обычно 22
+- SSH_USER - имя  пользователя на ssh сервере
+- VIDEO_PORT - порт который будет использоваться на сервере для приема видеоданных с камеры (8080)
+- MOON_PORT- порт который будет использоваться на сервере для приема данных от мунракера.
