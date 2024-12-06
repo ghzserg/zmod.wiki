@@ -201,6 +201,14 @@ Cброс веса тензадатчиков. Вызывается при ка�
 Подробнее в START_PRINT
 - DELETE - удалять битый файл (yes)
 
+### STOP_ZMOD
+
+Выгрузить из памяти moonraker и fluidd/mainsaill. Телеграм бот тоже  перестанет работать
+
+### START_ZMOD
+
+Включить обратно moonraker и fluidd/mainsaill после STOP_ZMOD.
+
 ## Telegram Bot
 ### Описание
 Суть:
