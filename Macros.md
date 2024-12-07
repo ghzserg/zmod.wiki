@@ -10,7 +10,7 @@
 - DISABLE_SKEW_CORRECT - запретить SKEW коррекцию (True)
 - FORCE_LEVELING - запустить построение профиля стола (False)
 - FORCE_KAMP - запустить построение адаптивного профиля (False)
-- FORCE_MD5 - если true - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов addMD5.bat* он лежит в mod_data. Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. С:\путь_до_файла\addMD5.bat;(True)
+- FORCE_MD5 - если True - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов addMD5.bat* он лежит в mod_data. Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. С:\путь_до_файла\addMD5.bat;(True)
 - Z_OFFSET - Установить Z офсет (0.0)
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset (True - для родного экрана / False - работа без экрана)
 - SKIP_LEVELING - Не строить карту ни при каком условии. Сильнее FORCE_KAMP и FORCE_LEVELING (False)
@@ -19,11 +19,11 @@
 ```
 M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=true
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
 ```
 Пример для Orca без экрана
 ```
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=true
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
 ```
 ### END_PRINT
 
