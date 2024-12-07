@@ -26,6 +26,8 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
 ```
 
+FORCE_KAMP=True, можно поменять на False или вообще  убрать, или добавить любой  другой параметр из перечисленных выше.
+
 #### Алгоритм снятия карты:
 - Если MESH не пустой, то загружается карта с именем записанном в параметре  MESH
 - Если SKIP_LEVELING = True - то карта стола не будет сниматься ни при каких условиях
