@@ -16,6 +16,15 @@
 - SKIP_LEVELING - Не строить карту ни при каком условии. Сильнее FORCE_KAMP и FORCE_LEVELING (False)
 
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
+```
+M190 S[bed_temperature_initial_layer_single]
+M104 S[nozzle_temperature_initial_layer]
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
+```
+Пример для Orca без экрана
+```
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
+```
 
 #### Алгоритм снятия карты:
 - Если MESH не пустой, то загружается карта с именем записанном в параметре  MESH
@@ -26,15 +35,6 @@
 - Если не загружена карта  стола (родная голова всегда грузит карту MESH_DATA) или если FORCE_LEVELING = True
 - То запускается построение карты  стола, но она  сама не сохраняется
 
-```
-M190 S[bed_temperature_initial_layer_single]
-M104 S[nozzle_temperature_initial_layer]
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
-```
-Пример для Orca без экрана
-```
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
-```
 ### END_PRINT
 
 Замена родного конечного g-code
