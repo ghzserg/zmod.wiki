@@ -156,9 +156,11 @@ Cброс веса тензадатчиков. Вызывается при ка�
 
 Калибровка шейперов. 
 
-Шейперы лежат в конфигурации mod_data/. 
+Изображения шейперов лежат на вкладке "Конфигурация" -> mod_data
+- calibration_data_x.png
+- calibration_data_y.png
 
-Скачайте оттуда csv файлы. 
+Csv файлы находятся тамже. 
 
 [Программа для построения графиков](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
 
