@@ -2,7 +2,7 @@
 
 1. Сбросить принтер до настроек по умолчанию
 2. Отформатировать USB Flash в FAT
-3. Поместить файл Adventurer5M-2.7.5-2.2.3-20240911-Factory.tgz или Adventurer5MPro-2.7.6-2.2.3-20241028-Factory.tgz для Pro версии из папки Stock в корневую папку USB Flash
+3. Поместить файл Adventurer5M-2.7.5-2.2.3-20240911-Factory.tgz или Adventurer5MPro-2.7.6-2.2.3-20241028-Factory.tgz для Pro версии из папки [Stock](https://github.com/ghzserg/zmod/tree/main/Stock) в корневую папку USB Flash
 4. Выключить принтер
 5. Вставить флэшку в принтер
 6. Включить принтер
