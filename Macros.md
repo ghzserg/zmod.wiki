@@ -118,8 +118,6 @@ AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[b
 
 Реализация: @darksimpson
 
-Работает около минуты.
-
 Родной экран при этом не зависает.
 ### NEW_SAVE_CONFIG
 
