@@ -13,4 +13,4 @@
 
 Весь функйционал работает через макросы
 
-[Список Макросов]https://github.com/ghzserg/zmod/wiki/Macros
+[Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros)
