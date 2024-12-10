@@ -14,3 +14,11 @@
 Весь функционал работает через макросы
 
 [Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros)
+
+## Помочь разработке
+
+[Помочь разработке](https://www.tbank.ru/cf/678bsVWum2K)
+
+## Установка/Обновление/Удаление мода
+
+[Установка/Обновление/Удаление мода](https://github.com/ghzserg/zmod/wiki/Setup)
