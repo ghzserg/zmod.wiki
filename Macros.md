@@ -160,7 +160,7 @@ Cброс веса тензадатчиков. Вызывается при ка�
 - calibration_data_x.png
 - calibration_data_y.png
 
-Csv файлы находятся тамже. 
+Csv файлы находятся там же. 
 
 [Программа для построения графиков](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
 
