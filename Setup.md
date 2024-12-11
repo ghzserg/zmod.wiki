@@ -2,7 +2,7 @@
 
 1. Сбросить принтер до настроек по умолчанию
 2. Отформатировать USB Flash в FAT
-3. Поместить файл Adventurer5M-2.7.5-2.2.3-20240911-Factory.tgz или Adventurer5M**Pro**-2.7.6-2.2.3-20241028-Factory.tgz для **Pro** версии из папки [Stock](https://github.com/ghzserg/zmod/tree/main/Stock) в корневую папку USB Flash
+3. Поместить файл Adventurer5M-2.7.5-2.2.3-20240911-Factory.tgz для FF5m или Adventurer5M**Pro**-2.7.6-2.2.3-20241028-Factory.tgz для FF5m**Pro** версии из папки [Stock](https://github.com/ghzserg/zmod/tree/main/Stock) в корневую папку USB Flash
 4. Выключить принтер
 5. Вставить флэшку в принтер
 6. Включить принтер
@@ -14,7 +14,7 @@
 
 1. **Вернуть принтер к заводским настройкам**
 2. Отформатировать USB Flash в FAT
-3. Поместить файл Adventurer5M-zmod*.tgz для обычной версии или Adventurer5M**Pro**-*zmod.tgz для **Pro** версии в корневую папку USB Flash.
+3. Поместить файл Adventurer5M-zmod*.tgz для FF5M или Adventurer5M**Pro**-*zmod.tgz для FF5M**Pro** в корневую папку USB Flash.
    **Файл получается путем переименования**.
 4. Выключить принтер
 5. Вставить флэшку в принтер
@@ -39,7 +39,7 @@
 - через Fluidd показывает новую версию 0.2.**7** (изменилась 3-я цифра) или 0.**3**.4 (изменилась 2-я цифра) или **1**.0.0 (изменилась 1-я цифра), то надо обновляться через флэшку.
 
 1. Отформатировать USB Flash в FAT
-2. Поместить файл Adventurer5M-zmod*.tgz для обычной версии или Adventurer5M**Pro**-zmod*.tgz для **Pro** версии в корневую папку USB Flash.
+2. Поместить файл Adventurer5M-zmod*.tgz для FF5M или Adventurer5M**Pro**-zmod*.tgz для FF5M**Pro** версии в корневую папку USB Flash.
    **Файл получается путем переименования**.
 3. Выключить принтер
 4. Вставить флэшку в принтер
@@ -48,17 +48,17 @@
 7. Когда принтер напишет что установка прошла
 8. Дождаться установки мода
 9. Вытащить флэшку
-10. Выключить принетр
+10. Выключить принтер
 11. Включить принтер
-
-## Удаление - временное отключение мода
-
-- [SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#skip_zmod) - макрос перезагрузки без запуска moonraker и fluidd
-- [REMOVE_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#remove_zmod) - макрос удаления мода
-- [SOFT_REMOVE](https://github.com/ghzserg/zmod/wiki/Macros#soft_remove) - макрос удаляет мод, но не удаляет audio, md5, root
 
 ## Помочь разработке
 
 [На развитие мода](https://www.donationalerts.com/r/zmod_ghzserg)
 
 <a href="https://www.donationalerts.com/r/zmod_ghzserg"><img src="https://static.donationalerts.ru/uploads/qr/13330552/qr_d0475887437c29c22a92f0f724d444c1.png" width="100" alt="QR"></a>
+
+## Удаление - временное отключение мода
+
+- [SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#skip_zmod) - макрос перезагрузки без запуска moonraker и fluidd
+- [REMOVE_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#remove_zmod) - макрос удаления мода
+- [SOFT_REMOVE](https://github.com/ghzserg/zmod/wiki/Macros#soft_remove) - макрос удаляет мод, но не удаляет audio, md5, root
