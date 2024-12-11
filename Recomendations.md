@@ -46,3 +46,7 @@
 - Протокол: Octo/Klipper
 - Имя хоста: IP_принтера:7125
 - Url-адрес хоста: IP_принтера
+
+## Помочь разработке
+
+[На развитие мода](https://www.donationalerts.com/r/zmod_ghzserg)
