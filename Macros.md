@@ -373,13 +373,20 @@ chmod 777 config log timelapse_finished timelapse
 docker-compose up -d
 ```
 
-Добавляете пользователя 
+Добавляете пользователя и даем ему право самому запускать docker-compose
 ```
 useradd vasya
+usermod -a -G docker vasya
+```
+
+Заходим под пользователем vasya и прописываем ssh ключи
+
+```
 su - vasya 
 mkdir  .ssh
 cat >.ssh/authorized_keys
 ```
+
 Вводите  открытый ключ. Потом  Ctrl +d 
 
 После этого запускаете на принтере ZSSH_ON передав следующие параметры
