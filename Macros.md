@@ -24,6 +24,8 @@
 - SKIP_LEVELING - Не строить карту ни при каком условии. Сильнее FORCE_KAMP и FORCE_LEVELING (False)
 - CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в mod_data/user.cfg и прописать его имя в этом параметре
 
+PRECLEAR - использовать пред очистку сопла в START_PRINT 0-нет, 1-да (0). Это не параметр START_PRINT, это глобальный флаг ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)
+
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
 M190 S[bed_temperature_initial_layer_single]
