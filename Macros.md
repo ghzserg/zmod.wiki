@@ -364,7 +364,7 @@ mkdir config log timelapse_finished timelapse
 chmod 777 config log timelapse_finished timelapse
 ```
 
-В каталог config помещаете [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf) из mod_data/telegram и правите его под себя.
+В каталог config помещаете [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf) из [mod_data/telegram](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf) и правите его под себя.
 
 Больше информации о настройке бота можно почитать [тут](https://github.com/nlef/moonraker-telegram-bot/wiki)
 
