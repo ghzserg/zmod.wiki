@@ -14,7 +14,7 @@
 - BED_TEMP - температура  стола (80)
 - MESH - имя карты стола, которую подгружать, если не задано, то ничего не подгружается, если не существует то будет создана ("")
 - DISABLE_PRIMING - запретить очистку сопла выдавливанием (False)
-- DISABLE_SKEW_CORRECT - запретить SKEW коррекцию (True)
+- DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если False, то грузит профиль `skew_profile`(True)
 - FORCE_LEVELING - запустить построение профиля стола (False)
 - FORCE_KAMP - запустить построение адаптивного профиля (False)
 - FORCE_MD5 - если True (по умолчанию True) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов addMD5.bat* он лежит в mod_data. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
