@@ -24,7 +24,10 @@
 - SKIP_LEVELING - Не строить карту ни при каком условии. Сильнее FORCE_KAMP и FORCE_LEVELING (False)
 - CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в mod_data/user.cfg и прописать его имя в этом параметре
 
-PRECLEAR - использовать пред очистку сопла в START_PRINT 0-нет, 1-да (0). Это не параметр START_PRINT, это глобальный флаг ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)
+
+Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize)
+
+PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0). Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)
 
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
@@ -83,6 +86,8 @@ AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[b
 Очистка сопла как в родной прошивке
 - EXTRUDER_TEMP - температура экструдера (230)
 - BED_TEMP - температура стола (80)
+
+PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0). Это не параметр CLEAR_NOIZE, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)
 
 ### LED_ON
 
@@ -189,7 +194,7 @@ Csv файлы находятся там же.
 
 - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0)
 - NEW_SAVE_CONFIG - использовать альтернативный NEW_SAVE_CONFIG при калибровке PID 0-нет, 1-да (0)
-- PRECLEAR - использовать пред очистку сопла в START_PRINT 0-нет, 1-да (0)
+- PRECLEAR - использовать пред очистку сопла в CLEAR_NOIZE 0-нет, 1-да (0)
 - LED - яркость LED при включении (50)
 - MIDI_ON - играть MIDI при включении ("")
 - MIDI_START - играть MIDI при запуске печати ("")
