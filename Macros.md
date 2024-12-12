@@ -33,9 +33,9 @@ PRECLEAR - использовать пред очистку сопла в [CLEAR
 
 AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA AUTO_REBOOT=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
-CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). *Это не параметр START_PRINT, это глобальный флаг, который ставится через SAVE_ZMOD_DATA CLOSE_DIALOGS=1. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA CLOSE_DIALOGS=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
-STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1). *Это не параметр START_PRINT, это глобальный флаг, который ставится через SAVE_ZMOD_DATA STOP_MOTOR=1. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA STOP_MOTOR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
@@ -63,11 +63,11 @@ FORCE_KAMP=True, можно поменять на False или вообще  у�
 
 Замена родного конечного g-code
 
-AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0). *Это не параметр END_PRINT, это глобальный флаг, который ставится через SAVE_ZMOD_DATA AUTO_REBOOT=1. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0). *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA AUTO_REBOOT=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
-CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). *Это не параметр END_PRINT, это глобальный флаг, который ставится через SAVE_ZMOD_DATA CLOSE_DIALOGS=1. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA CLOSE_DIALOGS=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
-STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1). *Это не параметр END_PRINT, это глобальный флаг, который ставится через SAVE_ZMOD_DATA STOP_MOTOR=1. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1). *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA STOP_MOTOR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
 ### KAMP
 
