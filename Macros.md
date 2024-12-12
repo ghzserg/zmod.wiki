@@ -27,7 +27,9 @@
 
 Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize)
 
-PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0). Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)
+PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+
+AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA AUTO_REBOOT=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
@@ -193,6 +195,7 @@ Csv файлы находятся там же.
 Сохранить параметры ZMOD
 
 - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0)
+- AUTO_REBOOT - автоматическая перезагрузка принтера после  окончания печати 0-нет, 1-да (0)
 - NEW_SAVE_CONFIG - использовать альтернативный NEW_SAVE_CONFIG при калибровке PID 0-нет, 1-да (0)
 - PRECLEAR - использовать пред очистку сопла в CLEAR_NOIZE 0-нет, 1-да (0)
 - LED - яркость LED при включении (50)
