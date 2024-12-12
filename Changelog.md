@@ -1,6 +1,6 @@
 ## История версий
 
-### Версия 0.2.x
+### Версия 0.2.2
 - Новый параметр [STOP_MOTOR](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - автоматически выключать моторы после печати/отмены печати через 25 секунд.
 - Новый параметр [AUTO_REBOOT](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - автоматически перезапускать принтер через 1.5 минуты после печати.
 - Новый параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - использовать предочистку сопла в START_PRINT
