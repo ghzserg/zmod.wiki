@@ -37,6 +37,10 @@ CLOSE_DIALOGS - автоматически закрывать диалоги п�
 
 STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA STOP_MOTOR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
+MIDI_START - играть MIDI при запуске печати ("") *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA MIDI_START=file.midi`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+
+MIDI_END - играть MIDI при завершении печати ("") *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA MIDI_STOP=file.midi`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
 M190 S[bed_temperature_initial_layer_single]
@@ -68,6 +72,10 @@ AUTO_REBOOT - автоматическая перезагрузка принте
 CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA CLOSE_DIALOGS=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
 STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1). *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA STOP_MOTOR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+
+MIDI_START - играть MIDI при запуске печати ("") *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA MIDI_START=file.midi`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+
+MIDI_END - играть MIDI при завершении печати ("") *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA MIDI_STOP=file.midi`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
 ### KAMP
 
