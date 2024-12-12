@@ -7,6 +7,7 @@
 - Новая музыка: BattleCity, IndianaJones, WeWillRockYou от [@drmax_gc](https://t.me/drmax_gc)
 - Исправление установки
 - Исправлен SHUTDOWN из главного меню
+- Асинхронный алгоритм воспроизведения MIDI файлов
 - Новый скрипт [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) - контроль md5 для MacOS/Linux - спасибо Alexander
 
 ### Версия 0.2.1
