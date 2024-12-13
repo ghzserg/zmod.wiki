@@ -19,7 +19,7 @@
 - DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если False, то грузит профиль `skew_profile`(True)
 - FORCE_LEVELING - запустить построение профиля стола (False)
 - FORCE_KAMP - запустить построение адаптивного профиля (False)
-- FORCE_MD5 - если True (по умолчанию True) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod_data. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+- FORCE_MD5 - если True (по умолчанию True) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 - Z_OFFSET - Установить Z офсет (0.0)
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset (True - для родного экрана / False - работа без экрана)
