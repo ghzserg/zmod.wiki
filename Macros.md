@@ -79,7 +79,7 @@ MIDI_END - играть MIDI при завершении печати ("") *Эт
 
 ### KAMP
 
-Адаптивная кровать
+Адаптивная калибровка стола с очисткой сопла
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
 
@@ -90,7 +90,7 @@ KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_
 
 ### AUTO_FULL_BED_LEVEL
 
-Калибровка стола
+Калибровка стола с очисткой сопла
 - EXTRUDER_TEMP - температура  экструдера (230)
 - BED_TEMP - температура  стола (80)
 - PROFILE - для какого профиля (auto)
