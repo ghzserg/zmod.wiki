@@ -22,14 +22,14 @@ Zmod добавляет moonraker, fluuidd/mainsaill, альтернативну
 ```
 M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
 А конечный код на:
 ```
 END_PRINT
 ```
 
-Желательно прочитать документацию к макросу [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print)
+Прочитайте документацию к [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), это позволит вам использовать расширенные и полезные функции ZMOD
 
 ### Чем отличается работа с экраном и без экрана
    
