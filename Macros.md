@@ -16,7 +16,6 @@
 - BED_TEMP - температура  стола (80)
 - MESH - имя карты стола, которую подгружать, если не задано, то ничего не подгружается, если не существует то будет создана ("")
 - DISABLE_PRIMING - запретить очистку сопла выдавливанием (False)
-- DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если False, то грузит профиль `skew_profile`(True)
 - FORCE_LEVELING - запустить построение профиля стола (False)
 - FORCE_KAMP - запустить построение адаптивного профиля (False)
 - Z_OFFSET - Установить Z офсет (0.0)
@@ -26,21 +25,17 @@
 
 Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize)
 
-FORCE_MD5 - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+**Это не параметры START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA**. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+
+- FORCE_MD5 - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
-*Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA FORCE_MD5=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA AUTO_REBOOT=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA CLOSE_DIALOGS=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1). *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA STOP_MOTOR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-MIDI_START - играть MIDI при запуске печати ("") *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA MIDI_START=file.midi`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-MIDI_END - играть MIDI при завершении печати ("") *Это не параметр START_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA MIDI_STOP=file.midi`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+- DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если 0, то грузит профиль `skew_profile`(1)
+- PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0).
+- AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0).
+- CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0).
+- STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1).
+- MIDI_START - играть MIDI при запуске печати ("")
+- MIDI_END - играть MIDI при завершении печати ("")
 
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
