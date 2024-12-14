@@ -21,12 +21,12 @@
 - Z_OFFSET - Установить Z офсет (0.0)
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset (True - для родного экрана / False - работа без экрана)
 - SKIP_LEVELING - Не строить карту ни при каком условии. Сильнее FORCE_KAMP и FORCE_LEVELING (False)
-- CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в mod_data/user.cfg и прописать его имя в этом параметре
 
 Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize)
 
 **Это не параметры START_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
+- CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в 'mod_data/user.cfg' и прописать его имя в этом параметре
 - FORCE_MD5 - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 - DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если 0, то грузит профиль `skew_profile`(1)
@@ -217,6 +217,7 @@ Csv файлы находятся там же.
 - FORCE_MD5 - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 - DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если 0, то грузит профиль skew_profile (1)
+- CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в 'mod_data/user.cfg' и прописать его имя в этом параметре
 
 Параметры используемые при окончании и отмене печати [END_PRINT]:
 - MIDI_END - Играть MIDI в конце печати (""), 0 - для отключения
