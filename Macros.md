@@ -62,7 +62,7 @@ FORCE_KAMP=True, можно поменять на False или убрать, м�
 
 Замена родного конечного g-code
 
-**Это не параметры END_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+**Это не параметры END_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)**
 - AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0).
 - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). 
 - STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1)
@@ -101,7 +101,7 @@ AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[b
 - EXTRUDER_TEMP - температура экструдера (230)
 - BED_TEMP - температура стола (80)
 
-PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0). Это не параметр CLEAR_NOIZE, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)
+*PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0). Это не параметр CLEAR_NOIZE, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
 
 ### LED_ON
 
