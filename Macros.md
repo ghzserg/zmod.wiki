@@ -63,15 +63,11 @@ FORCE_KAMP=True, можно поменять на False или убрать, м�
 
 Замена родного конечного g-code
 
-AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0). *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA AUTO_REBOOT=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA CLOSE_DIALOGS=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1). *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA STOP_MOTOR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-MIDI_START - играть MIDI при запуске печати ("") *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA MIDI_START=file.midi`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
-
-MIDI_END - играть MIDI при завершении печати ("") *Это не параметр END_PRINT, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA MIDI_STOP=file.midi`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+**Это не параметры END_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+- AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0).
+- CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). 
+- STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1)
+- MIDI_END - играть MIDI при завершении печати ("")
 
 ### KAMP
 
