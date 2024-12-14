@@ -21,20 +21,7 @@
 - Z_OFFSET - Установить Z офсет (0.0)
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset, т.к. его устанавливает родной экран (True - для родного экрана / False - работа без экрана)
 
-Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize)
-
-**Это не параметры START_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data):**
-- PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0).
-- CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в 'mod_data/user.cfg' и прописать его имя в этом параметре
-- DISABLE_PRIMING - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
-- FORCE_MD5 - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
-Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
-- DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если 0, то грузит профиль `skew_profile`(1)
-- AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0).
-- CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0).
-- STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1).
-- MIDI_START - играть MIDI при запуске печати ("")
-- MIDI_END - играть MIDI при завершении печати ("")
+*Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize)*
 
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
@@ -46,6 +33,19 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 ```
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
+
+#### Это не параметры START_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0-start_print):
+- PRECLEAR - использовать пред очистку сопла в [CLEAR_NOIZE](https://github.com/ghzserg/zmod/wiki/Macros#clear_noize) 0-нет, 1-да (0).
+- CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в 'mod_data/user.cfg' и прописать его имя в этом параметре
+- DISABLE_PRIMING - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
+- FORCE_MD5 - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
+- DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если 0, то грузит профиль `skew_profile`(1)
+- AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0).
+- CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0).
+- STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1).
+- MIDI_START - играть MIDI при запуске печати ("")
+- MIDI_END - играть MIDI при завершении печати ("")
 
 #### Алгоритм снятия карты:
 - Если MESH не пустой, то загружается карта с именем записанном в параметре  MESH
@@ -60,7 +60,7 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 
 Замена родного конечного g-code
 
-**Это не параметры END_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)**
+#### Это не параметры END_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)
 - AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0).
 - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0). 
 - STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1)
