@@ -14,8 +14,8 @@
 
 1. **Вернуть принтер к заводским настройкам**
 2. Отформатировать USB Flash в FAT
-3. Поместить файл Adventurer5M-<span style="color:red">*zmod*</span>*.tgz для FF5M или Adventurer5M**Pro**-*<span style="color:red">*zmod*</span>.tgz для FF5M**Pro** в корневую папку USB Flash.
-   <span style="color:red">**Файл получается путем переименования**</span>.
+3. Поместить файл Adventurer5M-**zmod**</span>*.tgz для FF5M или Adventurer5M**Pro**-***zmod**.tgz для FF5M**Pro** в корневую папку USB Flash.
+   **Файл получается путем переименования**.
 4. Выключить принтер
 5. Вставить флэшку в принтер
 6. Включить принтер
