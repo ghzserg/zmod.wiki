@@ -102,7 +102,11 @@ END_PRINT
 - Очистить стол
 - Перезагрузиться
 - [Откалибровать тензодатчики](https://t.me/FF_5M_5M_Pro/151143)
-- Использовать построение карты стола из родной прошивки ```SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1```. **Внимательно прочитайте  документацию на [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)**
+- Использовать построение карты стола из родной прошивки 
+
+  ```SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1```. 
+
+  **Внимательно прочитайте  документацию на [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)**
 - Использовать [автоматическую перезагрузку принтера после печати](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1`)
 
 Ошибка может появляться снова после печати. Делайте перезагрузку и чистите сопло.
