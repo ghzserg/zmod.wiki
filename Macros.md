@@ -90,7 +90,6 @@ KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_
 ```
 AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
-
 ### LEVELING_PRINT_FILE
 
 Печать файла с построением карты стола с родного экрана.
@@ -194,6 +193,15 @@ Cброс веса тензодатчиков. Вызывается при ка�
 Csv файлы находятся там же. 
 
 [Программа для построения графиков](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
+## Филамент
+### COLDPULL
+
+Колдпул (очистка сопла) без насилия.
+Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
+
+- Выбираете чем чистить (PETG, ABS, NEYLON)
+- Следуете инструкциям в консоли FLUIDD. 
+- Выдергиваете остаток из сопла
 
 ## Система
 ### CAMERA_ON
