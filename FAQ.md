@@ -107,6 +107,8 @@ END_PRINT
   ```SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1```. 
 
   **Внимательно прочитайте  документацию на [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)**
+
+  *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"*
 - Использовать [автоматическую перезагрузку принтера после печати](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1`)
 
 Ошибка может появляться снова после печати. Делайте перезагрузку и чистите сопло.
