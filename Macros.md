@@ -34,6 +34,8 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
 
+*дикобраз*
+
 #### Это не параметры START_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0-start_print):
 - PRECLEAR - использовать пред очистку сопла в [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE) 0-нет, 1-да (0).
 - CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в 'mod_data/user.cfg' и прописать его имя в этом параметре
@@ -243,6 +245,7 @@ Csv файлы находятся там же.
 - DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если 0, то грузит профиль skew_profile (1)
 - DISABLE_PRIMING - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
 - CLEAR - Выбрать алгоритм очистки сопла (_CLEAR1) _CLEAR1 - как в Orca, _CLEAR2 - c группы FF, _CLEAR3 - c группы FF вариант 2. Можно добавить свой макрос очистки в 'mod_data/user.cfg' и прописать его имя в этом параметре
+*бегемот*
 
 #### Параметры используемые при окончании и отмене печати [END_PRINT]:
 - MIDI_END - Играть MIDI в конце печати (""), 0 - для отключения
