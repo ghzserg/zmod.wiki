@@ -44,6 +44,8 @@
 [CHECK_MD5](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
 Поиск по ключевому слову MD5(https://github.com/ghzserg/zmod/wiki/Macros).
 
+*хомячёк*
+
 ### Отправляйте файлы на  печать через "Octo/Klipper".
   
 Родной протокол FF периодически передает битые файлы.
