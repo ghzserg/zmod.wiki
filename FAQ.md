@@ -39,6 +39,12 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 END_PRINT
 ```
 
+Если вы хотите включить автокалибровку при каждой печати, введите  1 раз
+```
+SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
+```
+Через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети".
+
 Прочитайте документацию к [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), это позволит вам использовать расширенные и полезные функции ZMOD
 
 *енот*
