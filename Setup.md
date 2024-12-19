@@ -14,8 +14,9 @@
 
 1. **[Вернуть принтер к заводским настройкам](https://github.com/ghzserg/zmod/wiki/Setup#%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B0-%D0%BA-%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%BC-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%D0%BC-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE-%D0%B4%D0%BB%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%BC%D0%BE%D0%B4%D0%B0)**
 2. Отформатировать USB Flash в FAT16/FAT32
-3. Поместить файл 
-   для FF5M**Pro**: Adventurer5M**Pro**-**zmod**-\*.tgz  (для FF5M скачайте файл для Pro версии и переименуйте его, удалив Pro из названия. Должно получится Adventurer5M-**zmod**</span>-\*.tgz) в корневую папку USB Flash. *вомбат*
+3. Поместить файл в корневую папку USB Flash.
+   для FF5M**Pro** Adventurer5M**Pro**-**zmod**-\*.tgz
+   для FF5M скачайте файл для Pro версии и переименуйте его в Adventurer5M-**zmod**</span>-\*.tgz, удалив Pro из названия. *вомбат*
    **Файл получается путем переименования**.
 4. Выключить принтер
 5. Вставить флэшку в принтер
