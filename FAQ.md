@@ -121,7 +121,7 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 
 Также рекомендую прочитать варианты очистки сопла:
 - [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#clear_nozzle) - Очистка сопла как в родной прошивке
-- Параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#preclear) - Дополнительная очистка сопла при снятии карты стола
+- Параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#preclear) - Дополнительная очистка сопла при снятии карты стола. *Не используется, если снятие карты стола производится родным экраном*
 - Параметр [CLEAR](https://github.com/ghzserg/zmod/wiki/Macros#clear) - три алгоритма (можно добавить свой) очистки сопла линией, перед печатью.
 
 ### Почему в документации периодически встречаются названия животных?
