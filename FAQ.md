@@ -25,6 +25,12 @@ M104 S[nozzle_temperature_initial_layer]
 Без этих строчек экран принтера не знает до какой температуры надо греть сопло и стол.
 *бегемот*
 
+### После установки ZMOD мой экран умер, не реагирует на нажатия, будь проклят тот день когда я решил поставить этот ZMOD
+
+Прочитайте [особенности работы](https://github.com/ghzserg/zmod?tab=readme-ov-file#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+
+Вы могли отключить экран. Включите его макросом [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/Macros#display_on)
+
 ### Надо ли менять что-то в стартовом коде
 
 Если работаете с экраном, то ничего менять не надо. 
@@ -143,6 +149,8 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 Именно поэтому необходимо менять стартовый и конечный G код. *лось*
 
 Также, при работе без экрана, принтер не выставляет Z-offset записанный на экране, и его необходимо передавать как параметр в [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print)
+
+Прочитайте [особенности работы без экрана](https://github.com/ghzserg/zmod/blob/main/README.md#%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B1%D0%B5%D0%B7-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0).
 
 И перейти на протокол Octo/Klipper
 
