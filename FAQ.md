@@ -27,9 +27,9 @@ M104 S[nozzle_temperature_initial_layer]
 
 ### После установки ZMOD мой экран умер, не реагирует на нажатия, будь проклят тот день когда я решил поставить этот ZMOD
 
-Прочитайте [особенности работы](https://github.com/ghzserg/zmod?tab=readme-ov-file#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
-
-Вы могли отключить экран. Включите его макросом [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/Macros#display_on)
+- [Установите последнее обновление родной прошивки и ZMOD](https://github.com/ghzserg/zmod/wiki/Recomendations#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B8-%D0%B8-zmod)
+- Прочитайте [особенности работы](https://github.com/ghzserg/zmod?tab=readme-ov-file#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+- Вы могли отключить экран. Включите его макросом [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/Macros#display_on)
 
 ### Надо ли менять что-то в стартовом коде
 
