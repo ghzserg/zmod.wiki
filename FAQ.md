@@ -50,6 +50,14 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 
 *енот*
 
+### Какие есть варианты снятия карты  стола?
+
+Давайте рассмотрим работу с экраном.
+- *Снятие карты стола непосредственно родным экраном*, для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), параметр [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling)
+  ```
+SAVE_ZMOD_DATA PRINT_LEVELING=1
+```
+
 ### Почему в документации периодически встречаются названия животных?
 
 Документацию никто не любит/не хочет и не читает, хотя 90% вопросов в ней решено и описано.
