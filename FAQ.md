@@ -55,13 +55,19 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 Я рекомендую использовать глобальные параметры, которые настраиваются один раз и используются при каждой печати.
 
 При работе с экраном доступен параметр `PRINT_LEVELING`
-- **Снятие карты стола непосредственно родным экраном**, для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), параметр [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling)
+- **Снятие карты стола непосредственно родным экраном**
+
+  Для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), параметр [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling)
+
   ```SAVE_ZMOD_DATA PRINT_LEVELING=1``` *(нужно вводить к консоль Fluidd/Mainsail)*. В этом случае карта  стала будет сниматься при каждой печати.
+
   *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"*
 
 Второй параметр доступен как при работе с экраном, так и без него `USE_KAMP`
 - Можно включить адаптивное снятие карты стола (KAMP), тогда  будет сниматься не весь стол, а только те части, где есть модели для печати.
-  для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), параметр [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling)
+
+  Для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), параметр [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling)
+
   ```SAVE_ZMOD_DATA USE_KAMP=1``` *(нужно вводить к консоль Fluidd/Mainsail)*. В этом случае, будет использоваться адаптивная карта стола везде, где возможно, в том числе и при снятии карты стола родным экраном по сети.
 
 Если вы не хотите пользоваться глобальными параметром, то вам доступны следующие параметры макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print)
@@ -70,11 +76,29 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 - SKIP_LEVELING - не строить карту стола ни при каком условии. Сильнее FORCE_KAMP и FORCE_LEVELING (False)
 - MESH - имя карты стола, которую подгружать, если не задано, то ничего не подгружается, если не существует то будет создана ("")
 
+Примеры:
+
+Снятие полной карты стола:
+```
+M190 S[bed_temperature_initial_layer_single]
+M104 S[nozzle_temperature_initial_layer]
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_LEVELING=True
+```
+
+Снятие адаптивной карты стола
+```
+M190 S[bed_temperature_initial_layer_single]
+M104 S[nozzle_temperature_initial_layer]
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
+```
+
+Если включить глобальный параметр `PRINT_LEVELING` и `FORCE_KAMP` или `FORCE_LEVELING`, то карта  снимется 2 раза, первый раз родным экраном, второй раз макросом `START_PRINT`.
+
 Алгоритм снятия карты стола в макросе [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print):
 1. Если MESH не пустой, то загружается карта с именем записанном в параметре MESH
 2. Если SKIP_LEVELING = True - то карта стола не будет сниматься ни при каких условиях
-2.1. В противном случае, если стоит `FORCE_CAMP=True`, то снимается KAMP
-2.2. В противном случае, если не загружена карта стола (родная голова всегда грузит карту `MESH_DATA`) или если `FORCE_LEVELING=True`, то запускается построение карты стола, но она сама не сохраняется
+3. В противном случае, если стоит `FORCE_CAMP=True`, то снимается KAMP
+4. В противном случае, если не загружена карта стола (родная голова всегда грузит карту `MESH_DATA`) или если `FORCE_LEVELING=True`, то запускается построение карты стола, но она сама не сохраняется
 
 Родной экран использует карту `MESH_DATA` по умолчанию, а после печати удаляет карту `DEFAULT`.
 
@@ -85,11 +109,14 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
    M190 S[bed_temperature_initial_layer_single]
    M104 S[nozzle_temperature_initial_layer]
    ```
+- [KAMP](https://github.com/ghzserg/zmod/wiki/Macros#kamp) - Адаптивная калибровка стола с очисткой сопла
+  ```KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]```
+- BED_MESH_CALIBRATE - снятие карты стола стандартным образом. **Не рекомендуется использовать**, т.к. не производится очистка сопла, а значит результаты будут некорректными. **Адаптивная карта  стола  из Orca, совсем не рекомендуется**, т.к. в ней нет рандомизации снятия точек, а это значит что при печати одинаковых моделей сопло каждый раз будет брать замеры в одних и тех же точках, что приведет к появлению микролунок, и как следствие некорректной карте стола.
 
-
-
-
-
+Также рекомендую прочитать варианты очистки сопла:
+- [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#clear_nozzle) - Очистка сопла как в родной прошивке
+- Параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#preclear) - Дополнительная очистка сопла при снятии карты стола
+- Параметр [CLEAR](https://github.com/ghzserg/zmod/wiki/Macros#clear) - три алгоритма (можно добавить свой) очистки сопла линией, перед печатью.
 
 ### Почему в документации периодически встречаются названия животных?
 
