@@ -100,8 +100,6 @@ M104 S[nozzle_temperature_initial_layer]
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
 ```
 
-Если включить глобальный параметр `PRINT_LEVELING` и `FORCE_KAMP` или `FORCE_LEVELING`, то карта  снимется 2 раза, первый раз родным экраном, второй раз макросом `START_PRINT`.
-
 Алгоритм снятия карты стола в макросе [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print):
 1. Если MESH не пустой, то загружается карта с именем записанном в параметре MESH
 2. Если SKIP_LEVELING = True - то карта стола не будет сниматься ни при каких условиях
