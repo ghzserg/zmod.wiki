@@ -158,6 +158,11 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 
 Нет - все настройки сохраняются
 
+
+### Известные особенности
+
+[Известные особенности](https://github.com/ghzserg/zmod?tab=readme-ov-file#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+
 ### Что такое альтернативная камера?
    
 Родная камера, которая включается с экрана имеет ряд недостатков.
