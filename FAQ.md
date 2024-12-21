@@ -65,6 +65,8 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 
   Для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), параметр [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling)
 
+  *Если этот параметр активен, то любые параметры START_PRINT, относящиеся к построению/использованию карты стола игнорируются(FORCE_LEVELING, FORCE_KAMP, SKIP_LEVELING, MESH).*
+
   ```SAVE_ZMOD_DATA PRINT_LEVELING=1``` *(нужно вводить к консоль Fluidd/Mainsail)*. В этом случае карта  стала будет сниматься при каждой печати.
 
   *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"*
@@ -76,7 +78,7 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 
   ```SAVE_ZMOD_DATA USE_KAMP=1``` *(нужно вводить к консоль Fluidd/Mainsail)*. В этом случае, будет использоваться адаптивная карта стола везде, где возможно, в том числе и при снятии карты стола родным экраном по сети.
 
-Если вы не хотите пользоваться глобальными параметрами, то вам доступны следующие параметры макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print)
+Если вы не хотите пользоваться глобальными параметрами *(SAVE_ZMOD_DATA PRINT_LEVELING=0)*, то вам доступны следующие параметры макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print)
 - FORCE_LEVELING - принудительно строить карту стола, True - строить, False - не строить (False)
 - FORCE_KAMP - запустить построение адаптивной карты стола, True - да, False - нет (False)
 - SKIP_LEVELING - не строить карту стола ни при каком условии. Сильнее FORCE_KAMP и FORCE_LEVELING (False)
