@@ -450,7 +450,7 @@ MOON_PORT- порт который будет использоваться на 
 
 Запуск ssh съедает около 300 килобайт памяти
 
-**Если принтер и сервер находятся в одной сети, то использовать SSH не обязательно. Читайте  файл конфигурации telegram.conf**
+**Если принтер и сервер находятся в одной сети, то использовать SSH не обязательно. Читайте  файл конфигурации [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf)**
 Файл конфигурации можно скачать с принтера mod_data/telegram.
 
 ### Регистрация бота
@@ -480,7 +480,7 @@ mkdir bot1
 cd bot1
 ```
 
-Помещаете  туда  docker-compose.yml
+Помещаете  туда  [docker-compose.yml](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml)
 
 Создаете подкаталоги
 ```
