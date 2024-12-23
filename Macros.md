@@ -470,6 +470,8 @@ MOON_PORT- порт который будет использоваться на 
 #### Установка телеграм бота одной командой на Debian
 
 Установка телеграм бота [одной командой](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.sh) на Debian:
+
+Выполнять под пользователем `root`
 ```
 bash <(wget --cache=off -q -O - https://github.com/ghzserg/ff5m/raw/refs/heads/main/telegram/telegram.sh)
 ```
