@@ -467,8 +467,26 @@ MOON_PORT- порт который будет использоваться на 
 5. Получаете  длинный ID - его нужно будет прописать в настройках бота в параметр bot_token
 
 ### Развертывание сервера
-Очень краткая инструкция
+#### Установка телеграм бота одной командой на Debian
 
+Установка телеграм бота [одной командой](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.sh) на Debian:
+```
+bash <(wget --cache=off -q -O - https://github.com/ghzserg/ff5m/raw/refs/heads/main/telegram/telegram.sh)
+```
+
+Если у вас нет wget
+```
+apt update && apt install wget -y
+```
+Скрипт 
+1. Установит docker
+2. Скачает [docker-compose.yml](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) и [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf). 
+3. Создаст пользователя tbot
+4. Напишет инструкцию по регистрации телеграм бота и запросит bot_token
+5. Напишет инструкцию по получению chat_id и запросит chat_id
+Добавить ssh ключ нужно будет самостоятельно
+
+#### Установка телеграм бота по шагам
 Берете файл [docker-compose.yml](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) из mod_data/telegram c принтера.
 
 Устанавливаете docker, далее инструкция для Debian
@@ -503,14 +521,14 @@ docker-compose up -d
 
 Добавляете пользователя и даем ему право самому запускать docker-compose
 ```
-useradd vasya
-usermod -a -G docker vasya
+useradd tbot
+usermod -a -G docker tbot
 ```
 
 Заходим под пользователем vasya и прописываем ssh ключи
 
 ```
-su - vasya 
+su - tbot
 mkdir  .ssh
 cat >.ssh/authorized_keys
 ```
