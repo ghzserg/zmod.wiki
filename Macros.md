@@ -455,7 +455,7 @@ MOON_PORT- порт который будет использоваться на 
 Запуск ssh съедает около 300 килобайт памяти
 
 **Если принтер и сервер находятся в одной сети, то использовать SSH не обязательно. Читайте  файл конфигурации [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf)**
-Файл конфигурации можно скачать с принтера mod_data/telegram.
+Файл конфигурации можно скачать с принтера `mod/telegram/`.
 
 ### Регистрация бота
 
@@ -489,7 +489,7 @@ apt update && apt install wget -y
 Добавить ssh ключ нужно будет самостоятельно
 
 #### Установка телеграм бота по шагам
-Берете файл [docker-compose.yml](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) из mod_data/telegram c принтера.
+Берете файл [docker-compose.yml](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) из `mod/telegram/` c принтера.
 
 Устанавливаете docker, далее инструкция для Debian
 ```
@@ -512,7 +512,7 @@ mkdir config log timelapse_finished timelapse
 chmod 777 config log timelapse_finished timelapse
 ```
 
-В каталог config помещаете [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf) из [mod_data/telegram](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf) и правите его под себя.
+В каталог config помещаете [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf) из [mod/telegram/](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf) и правите его под себя.
 
 Больше информации о настройке бота можно почитать [тут](https://github.com/nlef/moonraker-telegram-bot/wiki)
 
