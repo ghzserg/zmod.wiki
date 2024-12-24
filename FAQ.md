@@ -160,6 +160,9 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 
 Нет - все настройки сохраняются
 
+### Где хранятся настройки, как вносить изменения в moonraker/klipper/zmod?
+
+[Хранение настроек](https://github.com/ghzserg/zmod?tab=readme-ov-file#%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA)
 
 ### Известные особенности
 
