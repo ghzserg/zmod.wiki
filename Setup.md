@@ -88,5 +88,3 @@
 [update_manager zmod]
 channel: stable
 ```
-
-При обращ
