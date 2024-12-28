@@ -458,14 +458,8 @@ ZSSH_ON SSH_SERVER=remote.server.ru SSH_PORT=22 SSH_USER=tbot VIDEO_PORT=8080 MO
 [Подробнее про работу телеграмм бота](https://github.com/ghzserg/zmod/wiki/Macros#telegram-bot)
 
 SSH запускается через 3 минуты  после  старта  klipper.
-Если у вас не успевает появится интернет на принтере  за это время, то добавьте в `mod_data/user.cfg` следующий код
-```
-[delayed_gcode restart_ssh]
-initial_duration: 600
-gcode:
-    ZSSH_RELOAD
-```
-где 600 - количество секунд после запуска klipper.
+
+Также SSH автоматически перезапускается(если умер) в начале печати в макросе START_PRINT.
 
 ### ZSSH_OFF
 
@@ -477,7 +471,9 @@ gcode:
 
 ### ZSSH_RELOAD
 
-Перезапуск SSH клиента, если он не запущен
+Перезапуск SSH клиента, если он не запущен.
+
+Этот макрос вызывается в начале печати в макросе START_PRINT.
 
 ## Telegram Bot
 ### Описание
