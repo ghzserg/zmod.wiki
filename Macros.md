@@ -23,6 +23,8 @@
 
 *Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE)*
 
+*Во время запуска START_PRINT вызывается [ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Macros#zssh_reload), который восстанавливает SSH подключение, если это требуется*
+
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
 M190 S[bed_temperature_initial_layer_single]
@@ -461,7 +463,7 @@ SSH запускается через 3 минуты  после  старта  
 [delayed_gcode restart_ssh]
 initial_duration: 600
 gcode:
-    ZSSH_RESTART
+    ZSSH_RELOAD
 ```
 где 600 - количество секунд после запуска klipper.
 
@@ -472,6 +474,10 @@ gcode:
 ### ZSSH_RESTART
 
 Перезапуск SSH клиента
+
+### ZSSH_RELOAD
+
+Перезапуск SSH клиента, если он не запущен
 
 ## Telegram Bot
 ### Описание
