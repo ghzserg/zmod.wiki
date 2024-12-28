@@ -385,39 +385,14 @@ Csv файлы находятся там же.
 Сохраняет файлы конфигурации в архив. 
 
 Скачать архив можно в 'Конфигурация' -> 'mod_data' -> config.tar
-### ZSSH_ON
 
-Включить перенаправление SSH
-- SSH_SERVER - IP удаленного SSH сервера
-- SSH_PORT - порт удаленного SSH сервера
-- SSH_USER - имя  пользователя на удаленном сервере
-- VIDEO_PORT - порт на удаленном сервере. который будет использоваться для видео (8080)
-- MOON_PORT - порт на удаленном сервере. который будет использоваться для moonraker (7125)
-- REMOTE_RUN - команда, которую нужно вызывать на удаленном сервере, для перезапуска телеграмм бота. Можно использовать скрипт [ff5m.sh](https://github.com/ghzserg/ff5m/blob/main/telegram/ff5m.sh), записав его вот в таком виде `./ff5m.sh bot1`, где bot1 - каталог в котором  установлен бот.
-Скрипт можно установить следующим образом (если вы не устанавливали бот одной командной)
-```
-su - tbot # сменить пользователя на пользователя под которым запускается сервис бота
-wget --cache=off -q -O ff5m.sh https://raw.githubusercontent.com/ghzserg/ff5m/refs/heads/main/telegram/ff5m.sh
-chmod +x ff5m.sh
-```
+### STOP_ZMOD
 
-SSH запускается через 3 минуты  после  старта  klipper.
-Если у вас не успевает появится интернет на принтере  за это время, то добавьте в `mod_data/user.cfg` следующий код
-```
-[delayed_gcode restart_ssh]
-initial_duration: 600
-gcode:
-    ZSSH_RESTART
-```
-где 600 - количество секунд после запуска klipper.
+Выгрузить из памяти moonraker и fluidd/mainsaill. Телеграм бот тоже  перестанет работать
 
-### ZSSH_OFF
+### START_ZMOD
 
-Выключить SSH клиента
-
-### ZSSH_RESTART
-
-Перезапуск SSH клиента
+Включить обратно moonraker и fluidd/mainsaill после STOP_ZMOD.
 
 ### CHECK_MD5
 
@@ -456,13 +431,47 @@ gcode:
     * С удалением файла:
       CHECK_MD5 DELETE=true
 ```
-### STOP_ZMOD
 
-Выгрузить из памяти moonraker и fluidd/mainsaill. Телеграм бот тоже  перестанет работать
+### ZSSH_ON
 
-### START_ZMOD
+Включить перенаправление SSH
+- SSH_SERVER - IP удаленного SSH сервера
+- SSH_PORT - порт удаленного SSH сервера
+- SSH_USER - имя  пользователя на удаленном сервере
+- VIDEO_PORT - порт на удаленном сервере. который будет использоваться для видео (8080)
+- MOON_PORT - порт на удаленном сервере. который будет использоваться для moonraker (7125)
+- REMOTE_RUN - команда, которую нужно вызывать на удаленном сервере ("NONE"), для перезапуска телеграмм бота. Можно использовать скрипт [ff5m.sh](https://github.com/ghzserg/ff5m/blob/main/telegram/ff5m.sh)(лежит на принтере в папке `mod/telegram/`), записав его вот в таком виде `./ff5m.sh bot1`, где bot1 - каталог в котором  установлен бот.
+Скрипт можно установить следующим образом (если вы не устанавливали бот одной командной)
+```
+su - tbot # сменить пользователя на пользователя под которым запускается сервис бота
+wget --cache=off -q -O ff5m.sh https://raw.githubusercontent.com/ghzserg/ff5m/refs/heads/main/telegram/ff5m.sh
+chmod +x ff5m.sh
+```
 
-Включить обратно moonraker и fluidd/mainsaill после STOP_ZMOD.
+Пример установки, вводить в консоли fluidd/mainsail:
+```
+ZSSH_ON SSH_SERVER=remote.server.ru SSH_PORT=22 SSH_USER=tbot VIDEO_PORT=8080 MOON_PORT=7125 REMOTE_RUN="./ff5m.sh bot1"
+```
+
+[Подробнее про работу телеграмм бота](https://github.com/ghzserg/zmod/wiki/Macros#telegram-bot)
+
+SSH запускается через 3 минуты  после  старта  klipper.
+Если у вас не успевает появится интернет на принтере  за это время, то добавьте в `mod_data/user.cfg` следующий код
+```
+[delayed_gcode restart_ssh]
+initial_duration: 600
+gcode:
+    ZSSH_RESTART
+```
+где 600 - количество секунд после запуска klipper.
+
+### ZSSH_OFF
+
+Выключить SSH клиента
+
+### ZSSH_RESTART
+
+Перезапуск SSH клиента
 
 ## Telegram Bot
 ### Описание
@@ -483,7 +492,8 @@ SSH_SERVER - ip или имя вашего сервера
 SSH_PORT - порт ssh на сервере - обычно 22
 SSH_USER - имя  пользователя на ssh сервере
 VIDEO_PORT - порт который будет использоваться на сервере для приема видеоданных с камеры (8080)
-MOON_PORT- порт который будет использоваться на сервере для приема данных от мунракера.
+MOON_PORT - порт который будет использоваться на сервере для приема данных от moonraker.
+REMOTE_RUN - команда, которую нужно вызывать на удаленном сервере
 
 Запуск ssh съедает около 300 килобайт памяти
 
@@ -500,9 +510,9 @@ MOON_PORT- порт который будет использоваться на 
 5. Получаете  длинный ID - его нужно будет прописать в настройках бота в параметр bot_token
 
 ### Развертывание сервера
-#### Установка телеграм бота одной командой на Debian
+#### Установка телеграмм бота одной командой на Debian
 
-Установка телеграм бота [одной командой](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.sh) на Debian:
+Установка телеграмм бота [одной командой](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.sh) на Debian:
 
 Выполнять под пользователем `root`
 ```
@@ -517,11 +527,12 @@ apt update && apt install wget -y
 1. Установит docker
 2. Скачает [docker-compose.yml](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) и [telegram.conf](https://github.com/ghzserg/ff5m/blob/main/telegram/telegram.conf). 
 3. Создаст пользователя tbot
-4. Напишет инструкцию по регистрации телеграм бота и запросит bot_token
+4. Напишет инструкцию по регистрации телеграмм бота и запросит bot_token
 5. Напишет инструкцию по получению chat_id и запросит chat_id
+6. Установит [ff5m.sh](https://github.com/ghzserg/ff5m/blob/main/telegram/ff5m.sh)
 Добавить ssh ключ нужно будет самостоятельно
 
-#### Установка телеграм бота по шагам
+#### Установка телеграмм бота по шагам
 Берете файл [docker-compose.yml](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) из `mod/telegram/` c принтера.
 
 Устанавливаете docker, далее инструкция для Debian
@@ -560,7 +571,7 @@ useradd tbot
 usermod -a -G docker tbot
 ```
 
-Заходим под пользователем vasya и прописываем ssh ключи
+Заходим под пользователем tbot и прописываем ssh ключи
 
 ```
 su - tbot
