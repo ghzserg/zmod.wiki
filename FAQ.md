@@ -276,6 +276,33 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 
 Если не помогает, то использовать другой браузер: Firefox, Chrome, Yandex, Opera и т.д.
 
+### В ZMOD входит Entware - как им воспользоваться?
+
+Нужно зайти по SSH на принтер (root:root порт 22)
+
+Выполнить команду
+`
+export PATH="$PATH:/opt/bin/"
+`
+
+Далее можно запустить `mc` или `opkg`
+
+- Обновление базы пакетов: `opkg update`
+- Установка пакета: `opkg install mc`
+
+Каталоги которые создаются и используются entware:
+- /opt/bin
+- /opt/etc
+- /opt/home
+- /opt/lib
+- /opt/libexec
+- /opt/root
+- /opt/sbin
+- /opt/share
+- /opt/tmp
+- /opt/usr
+- /opt/var
+
 ## Помочь разработке
 
 [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a)
