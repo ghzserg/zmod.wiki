@@ -315,7 +315,7 @@ export PATH="$PATH:/opt/bin/"
 
 Если вы хотите поменять параметры отката по умолчанию в прошивке:
 
-Через Fluidd. Конфигурация -> mod_data -> user.cfg
+Через Fluidd. `Конфигурация` -> `mod_data` -> `user.cfg`
 ```
 [firmware_retraction]
 retract_length: 0.9
