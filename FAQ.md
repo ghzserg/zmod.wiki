@@ -54,6 +54,12 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 
 Прочитайте документацию к [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), это позволит вам использовать расширенные и полезные функции ZMOD
 
+Если хотите воспользоваться откатом из прошивки, то прочитайте [документацию](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BE%D1%82%D0%BA%D0%B0%D1%82-%D0%B8%D0%B7-%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B8) и добавьте 
+`Профиль прутка` -> `Дополнительно` -> `Стартовый G-код прутка`
+```
+SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
+```
+
 *енот*
 
 ### Какие есть варианты снятия карты стола?
