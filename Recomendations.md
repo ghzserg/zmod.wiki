@@ -47,13 +47,15 @@
 [CHECK_MD5](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
 Поиск по ключевому слову [MD5](https://github.com/ghzserg/zmod/wiki/Macros).
 
-Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) он лежит в папке `mod` на принтере. 
 
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. 
 
 `Профиль процесса` -> `Прочее` -> `Скрипты пост обработки`. 
 
 ```С:\путь_до_файла\addMD5.bat;```
+
+[Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
 
 *хомячёк*
 
