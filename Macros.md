@@ -451,6 +451,16 @@ Csv файлы находятся там же.
 - Заменить ее на `LOOKAHEAD_FLUSH_TIME = 0.250`
 - Сохранить файл на принтере
 - Перезагрузить принтер
+
+https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017
+
+How to fix E0017 on FlashForge 5M:
+- Set [root](https://t.me/c/2000598629/12695/186253)
+- Log in via [winscp](https://winscp.net/eng/download.php) via ssh and edit the file `/opt/klipper/klippy/toolhead.py`
+- Find the line `LOOKAHEAD_FLUSH_TIME = 0.5` in the file
+- Replace it with `LOOKAHEAD_FLUSH_TIME = 0.250`
+- Save the file on the printer
+- Restart the printer
 ##### LED
 
 Яркость LED при включении (50)
