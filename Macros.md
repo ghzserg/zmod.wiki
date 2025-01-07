@@ -355,8 +355,8 @@ Csv файлы находятся там же.
 - 1 ставит параметр как в оригинальном клиппере
 
 Как исправить на стоке:
-- Поставить root
-- Зайти через winscp по ssh и отредактировать файл `/opt/klipper/klippy/toolhead.py` 
+- Поставить [root](https://t.me/c/2000598629/12695/186253)
+- Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/toolhead.py` 
 - Найти в файле строчку `LOOKAHEAD_FLUSH_TIME = 0.5`
 - Заменить ее на `LOOKAHEAD_FLUSH_TIME = 0.250`
 - Сохранить файл на принтере
