@@ -452,8 +452,6 @@ Csv файлы находятся там же.
 - Сохранить файл на принтере
 - Перезагрузить принтер
 
-https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017
-
 How to fix E0017 on FlashForge 5M:
 - Set [root](https://t.me/c/2000598629/12695/186253)
 - Log in via [winscp](https://winscp.net/eng/download.php) via ssh and edit the file `/opt/klipper/klippy/toolhead.py`
