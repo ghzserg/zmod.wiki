@@ -447,8 +447,8 @@ Csv файлы находятся там же.
 Как исправить на стоке:
 - Отформатируйте USB в FAT32
 - Сохраните на usb flash файл:
-  - [Adventurer5M-e0017-1.tgz](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-1.tgz) для FlashForge 5M
-  - [Adventurer5MPro-e0017-1.tgz](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-1.tgz) для FlashForge 5M Pro
+  - [Adventurer5M-e0017-1.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-1.tgz) для FlashForge 5M
+  - [Adventurer5MPro-e0017-1.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-1.tgz) для FlashForge 5M Pro
 - Выключите принтер
 - Вставьте usb flash в принтер
 - Включите принтер
@@ -467,8 +467,8 @@ Csv файлы находятся там же.
 How to fix E0017 on FlashForge 5M:
 - Format USB to FAT32
 - Save the file to usb flash:
- - [Adventurer5M-e0017-1.tgz](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD %D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-1.tgz ) for FlashForge 5M
- - [Adventurer5MPro-e0017-1.tgz](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_ %D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-1.tgz) for FlashForge 5M Pro
+ - [Adventurer5M-e0017-1.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-1.tgz) for FlashForge 5M
+ - [Adventurer5MPro-e0017-1.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-1.tgz) for FlashForge 5M Pro
 - Turn off the printer - Insert the USB flash drive into the printer
 - Turn on the printer
 - Wait until it reboots
