@@ -213,6 +213,8 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 
 ### Чем отличается работа с экраном и без экрана
    
+** Не отключайте экран, если вы четко не понимаете как работает карта стола, z-offset и макросы START_PRINT и END_PRINT**
+
 В нашем принтере  128 мегабайт памяти, половину ест система, а 20 мегабайт съедает управление родным экраном. 
 
 Если [отключить родной экран](https://github.com/ghzserg/zmod/wiki/Macros#display_off), то мы экономим память. 
