@@ -87,7 +87,7 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 Если вы хотите использовать другую карту при печати:
 - укажите ее через параметр `MESH` макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print). `START_PRINT MESH=moya_karta_na_80_gradusov`.
 - загрузите в любом удобном месте (например в профиле прутка) через команду `BED_MESH_PROFILE LOAD=moya_karta_na_80_gradusov`
-- снимите заранее карту стола через макрос [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Macros#auto_full_bed_level)(https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-%D0%B2%D0%BE-fluidd). `AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=moya_karta_na_80_gradusov`.
+- снимите заранее карту стола через макрос [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-%D0%B2%D0%BE-fluidd). `AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=moya_karta_na_80_gradusov`.
 
 #### Через глобальные параметры
 Я рекомендую использовать глобальные параметры, которые настраиваются один раз и используются при каждой печати. Менять стартовый и конечный G-код в этом случае нет необходимости.
