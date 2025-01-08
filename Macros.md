@@ -439,16 +439,16 @@ Csv файлы находятся там же.
 
 Исправить ошибку E0017, при изменении параметра  принтер перезагрузится. 0-нет, 1-да (1)
 
-В файле `/opt/klipper/klippy/toolhead.py` в стоке параметр `LOOKAHEAD_FLUSH_TIME = 0.5`, в оригинальном клиппере `LOOKAHEAD_FLUSH_TIME = 0.250`
+В файле `/opt/klipper/klippy/toolhead.py` в стоке параметр `LOOKAHEAD_FLUSH_TIME = 0.5`, в оригинальном клиппере `LOOKAHEAD_FLUSH_TIME = 0.250`, наше чудо хорошо работает с `LOOKAHEAD_FLUSH_TIME = 0.150`
 
 - 0 ставит параметр как в стоке
-- 1 ставит параметр как в оригинальном клиппере
+- 1 ставит параметр 0.150
 
 Как исправить на стоке:
 - Отформатируйте USB в FAT32
 - Сохраните на usb flash файл:
-  - [Adventurer5M-e0017-3.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-3.tgz) для FlashForge 5M
-  - [Adventurer5MPro-e0017-3.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-3.tgz) для FlashForge 5M Pro
+  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) для FlashForge 5M
+  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) для FlashForge 5M Pro
 - Выключите принтер
 - Вставьте usb flash в принтер
 - Включите принтер
@@ -460,15 +460,15 @@ Csv файлы находятся там же.
 - Поставить [root](https://t.me/c/2000598629/12695/186253)
 - Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/toolhead.py` 
 - Найти в файле строчку `LOOKAHEAD_FLUSH_TIME = 0.5`
-- Заменить ее на `LOOKAHEAD_FLUSH_TIME = 0.250`
+- Заменить ее на `LOOKAHEAD_FLUSH_TIME = 0.150`
 - Сохранить файл на принтере
 - Перезагрузить принтер
 
 How to fix E0017 on FlashForge 5M:
 - Format USB to FAT32
 - Save the file to usb flash:
- - [Adventurer5M-e0017-3.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-3.tgz) for FlashForge 5M
- - [Adventurer5MPro-e0017-3.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-3.tgz) for FlashForge 5M Pro
+ - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M
+ - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
 - Turn off the printer - Insert the USB flash drive into the printer
 - Turn on the printer
 - Wait until it reboots
@@ -479,7 +479,7 @@ How to fix E0017 on FlashForge 5M manually:
 - Set [root](https://t.me/c/2000598629/12695/186253)
 - Log in via [winscp](https://winscp.net/eng/download.php) via ssh and edit the file `/opt/klipper/klippy/toolhead.py`
 - Find the line `LOOKAHEAD_FLUSH_TIME = 0.5` in the file
-- Replace it with `LOOKAHEAD_FLUSH_TIME = 0.250`
+- Replace it with `LOOKAHEAD_FLUSH_TIME = 0.150`
 - Save the file on the printer
 - Restart the printer
 ##### LED
