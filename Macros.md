@@ -136,7 +136,7 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 - [DISABLE_PRIMING](https://github.com/ghzserg/zmod/wiki/Macros#disable_priming) - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
 - [FORCE_MD5](https://github.com/ghzserg/zmod/wiki/Macros#force_md5) - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/ff5m/blob/main/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) для Mac/Linux* он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
-- DISABLE_SKEW_CORRECT - запретить SKEW коррекцию, если 0, то грузит профиль `skew_profile`(1)
+- DISABLE_SKEW_CORRECT - 1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
 - AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да (0).
 - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да медленно, 2-да быстро *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> **включить ползунок** "Только локальные сети"* (0).
 - STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1).
@@ -395,7 +395,7 @@ Csv файлы находятся там же.
 
 ##### DISABLE_SKEW_CORRECT
 
-Запретить SKEW коррекцию, если 0, то грузит профиль skew_profile (1)
+1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
 
 ##### LOAD_ZOFFSET
 
