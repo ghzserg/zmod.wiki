@@ -395,6 +395,8 @@ Csv файлы находятся там же.
 
 1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
 
+[Подробнее](https://www.klipper3d.org/Skew_Correction.html)
+
 ##### LOAD_ZOFFSET
 
 Загружать Z-offset из глобальных параметров, сохраненных ранее через SET_GCODE_OFFSET. 1 - да, 0 -нет (1)
