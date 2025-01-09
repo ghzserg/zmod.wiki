@@ -75,9 +75,9 @@ M104 S[nozzle_temperature_initial_layer]
 
 При работе без экрана (при желании при работе с экраном) заменить весь стартовый код на
 ```
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
 А конечный код на:
 ```
