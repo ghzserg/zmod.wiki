@@ -64,7 +64,7 @@
         - [NEW_SAVE_CONFIG](#new_save_config-1)
         - [USE_SWAP](#use_swap)
         - [IGNORE_CELL_ERROR](#ignore_cell_error)
-        - [CELL_WEIGTH](#cell_weight)
+        - [CELL_WEIGTH](#cell_weigth)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
