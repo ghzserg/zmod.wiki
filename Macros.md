@@ -63,6 +63,7 @@
         - [MIDI_ON](#midi_on)
         - [NEW_SAVE_CONFIG](#new_save_config-1)
         - [USE_SWAP](#use_swap)
+        - [IGNORE_CELL_ERROR](#ignore_cell_error)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
