@@ -64,7 +64,7 @@
         - [NEW_SAVE_CONFIG](#new_save_config-1)
         - [USE_SWAP](#use_swap)
         - [IGNORE_CELL_ERROR](#ignore_cell_error)
-        - [CELL_WEIGTH](#cell_weigth)
+        - [CELL_WEIGHT](#cell_weight)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
@@ -512,7 +512,7 @@ How to fix E0017 on FlashForge 5M manually:
 Нужно только тем, у кого появляется "Ошибка сброса тензодатчиков".
 
 При сбросе тензодатчиков выполняется следующий алгоритм:
-1. Проверяется, что текущий вес больше [CELL_WEIGTH](#cell_weight)
+1. Проверяется, что текущий вес больше [CELL_WEIGHT](#cell_weight)
 2. Запрашивается состояние пина `check_level_pin`, обычно оно `RELEASED`
 3. Происходит сброс пина `level_h1`
   ```
@@ -532,7 +532,7 @@ SET_PIN PIN=level_clear VALUE=1
 - Игнорировать ошибку сброса тензодатчиков: `SAVE_ZMOD_DATA IGNORE_CELL_ERROR=1` пишется один раз в консоли Fluidd/Mainsail
 - Не игнорировать ошибку сброса тензодатчиков: `SAVE_ZMOD_DATA IGNORE_CELL_ERROR=0` пишется один раз в консоли Fluidd/Mainsail
 
-##### CELL_WEIGTH
+##### CELL_WEIGHT
 
 При каком весе в граммах не сбрасывать тензодатчики (30).
 
