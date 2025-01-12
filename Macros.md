@@ -503,7 +503,27 @@ How to fix E0017 on FlashForge 5M manually:
 - 1 - да, на EMMC
 - 2 - да, по возможности на USB FLASH
 
-Пример использования: `SAVE_ZMOD_DATA PRECLEAR=1` - включить предочистку сопла
+##### IGNORE_CELL_ERROR
+
+Игнорировать ошибку сброса тензодатчиков. 0-нет, 1-да (0)
+
+При сбросе тензодатчиков выполняется следующий алгоритм:
+1. Проверяется, что текущий вес больше 60
+2. Запрашивается состояние пина `check_level_pin`, обычно оно `RELEASED`
+3. Происходит сброс пина `level_h1`
+  ```
+SET_PIN PIN=level_h1 VALUE=0
+SET_PIN PIN=level_h1 VALUE=1
+SET_PIN PIN=level_h1 VALUE=0
+SET_PIN PIN=level_h1 VALUE=1
+  ```
+4. Проверяется состояние пина `check_level_pin`, если PRESSED то сброс считается удачным, иначе шаги 3,4 повторяются
+5. Если сброс удачный, то состояние веса фиксируется
+   ```
+SET_PIN PIN=level_clear VALUE=0
+SET_PIN PIN=level_clear VALUE=1
+   ```
+6. Если сброс не удачный и IGNORE_CELL_ERROR=1 и вес=0, то фиксируется состояние пина, иначе выводится сообщение "Ошибка сброса веса тензодатчиков."
 
 ### SHUTDOWN
 
