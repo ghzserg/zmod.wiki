@@ -309,6 +309,7 @@ M104 S[nozzle_temperature_initial_layer]
   *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"*
 - Использовать [автоматическую перезагрузку принтера после печати](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1` или автоматический перезапуск прошивки при работе без экрана `SAVE_ZMOD_DATA AUTO_REBOOT=2`)
 - [Игнорировать ошибки сброса тензодатчиков](https://github.com/ghzserg/zmod/wiki/Macros#ignore_cell_error) (`SAVE_ZMOD_DATA IGNORE_CELL_ERROR=1`)
+- [Изменить параметр CELL_WEIGTH](https://github.com/ghzserg/zmod/wiki/Macros#cell_weigth) (`SAVE_ZMOD_DATA CELL_WEIGTH=60`)
 
 Ошибка может появляться снова после печати. Делайте перезагрузку и чистите сопло. *бабуин*
 
