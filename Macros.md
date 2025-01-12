@@ -516,13 +516,13 @@ SET_PIN PIN=level_h1 VALUE=0
 SET_PIN PIN=level_h1 VALUE=1
 SET_PIN PIN=level_h1 VALUE=0
 SET_PIN PIN=level_h1 VALUE=1
-  ```
+```
 4. Проверяется состояние пина `check_level_pin`, если PRESSED то сброс считается удачным, иначе шаги 3,4 повторяются
 5. Если сброс удачный, то состояние веса фиксируется
    ```
 SET_PIN PIN=level_clear VALUE=0
 SET_PIN PIN=level_clear VALUE=1
-   ```
+```
 6. Если сброс не удачный и IGNORE_CELL_ERROR=1 и вес=0, то фиксируется состояние пина, иначе выводится сообщение "Ошибка сброса веса тензодатчиков."
 
 ### SHUTDOWN
