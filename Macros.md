@@ -534,10 +534,10 @@ SET_PIN PIN=level_clear VALUE=1
 ```
 6. Если сброс не удачный, а `ALTER_CELL_TARE=1` и `вес=0`, то фиксируется состояние пина, иначе выводится сообщение "Ошибка сброса веса тензодатчиков."
 
-Примеры использования:
-- Не игнорировать ошибку сброса тензодатчиков: `SAVE_ZMOD_DATA ALTER_CELL_TARE=0` пишется один раз в консоли Fluidd/Mainsail
-- Игнорировать ошибку сброса тензодатчиков: `SAVE_ZMOD_DATA ALTER_CELL_TARE=1` пишется один раз в консоли Fluidd/Mainsail
-- Использовать реализацию от Igor Polunovskiy: `SAVE_ZMOD_DATA ALTER_CELL_TARE=2` пишется один раз в консоли Fluidd/Mainsail
+Примеры использования (пишется один раз в консоли Fluidd/Mainsail):
+- Не игнорировать ошибку сброса тензодатчиков: `SAVE_ZMOD_DATA ALTER_CELL_TARE=0`
+- Игнорировать ошибку сброса тензодатчиков: `SAVE_ZMOD_DATA ALTER_CELL_TARE=1`
+- Использовать реализацию от Igor Polunovskiy: `SAVE_ZMOD_DATA ALTER_CELL_TARE=2`
 
 ##### CELL_WEIGHT
 
