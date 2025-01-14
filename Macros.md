@@ -65,6 +65,7 @@
         - [USE_SWAP](#use_swap)
         - [ALTER_CELL_TARE](#alter_cell_tare)
         - [CELL_WEIGHT](#cell_weight)
+        - [CHINA_CLOUD](#china_cloud)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
@@ -552,8 +553,18 @@ SET_PIN PIN=level_clear VALUE=1
 
 Внимание! Если вы укажите  в этом параметре  большое  значение, например 1000, то стол будет ударять по соплу  с силой 1 кг, поэтому не рекомендуется указывать значение этого параметра больше чем 250 грамм.
 
-
 PS: Вес отображается в параметре `WeightValue` во Fluidd/Mainsail и перед любой командой `PROBE`, `PROBE_ACCURACY`, `SCREWS_TILT_CALCULATE`, `BED_MESH_CALIBRATE` должен быть близок к 0.
+
+#### CHINA_CLOUD
+
+Включить китайские облака 0 - нет, 1 - да (0)
+
+[Отключите китайские облака](https://github.com/ghzserg/zmod/wiki/Recomendations#%D0%BE%D1%82%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D0%B5-%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B5-%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0)
+
+Даже, если у вас все выключено с экрана. Притер все равно пытается отправлять фото, видео телеметрию на китайские сервера.
+
+Установка этого параметра в 0 частично отключает такие полезные для производителя функции.
+
 ### SHUTDOWN
 
 Выключить принтер
