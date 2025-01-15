@@ -73,7 +73,7 @@ M104 S[nozzle_temperature_initial_layer]
 
 Если работаете с экраном, то ничего менять не надо. 
 
-При работе без экрана (при желании при работе с экраном) заменить весь стартовый код на
+При работе без экрана (а также  рекомендуется и при работе с экраном) заменить весь стартовый код на
 ```
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 M190 S[bed_temperature_initial_layer_single]
@@ -84,7 +84,7 @@ M104 S[nozzle_temperature_initial_layer]
 END_PRINT
 ```
 
-Если вы хотите включить автокалибровку при каждой печати, введите  1 раз
+Если вы хотите включить авто калибровку при каждой печати, введите  1 раз в консоль Fluidd/Mainsail
 ```
 SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 ```
