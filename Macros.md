@@ -555,7 +555,7 @@ SET_PIN PIN=level_clear VALUE=1
 
 PS: Вес отображается в параметре `WeightValue` во Fluidd/Mainsail и перед любой командой `PROBE`, `PROBE_ACCURACY`, `SCREWS_TILT_CALCULATE`, `BED_MESH_CALIBRATE` должен быть близок к 0.
 
-#### CHINA_CLOUD
+##### CHINA_CLOUD
 
 Включить китайские облака 0 - нет, 1 - да (0)
 
