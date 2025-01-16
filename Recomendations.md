@@ -56,6 +56,7 @@
 `Настройки` -> `Вкладка облако` -> Выключить `"FlashCloud"` и `"Polar3d"`. 
 
 Вместо этого лучше использовать [Телеграм бот](https://github.com/ghzserg/zmod/wiki/Macros).
+### MD5
 ### Включите  контроль [MD5]
 
 [CHECK_MD5](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
