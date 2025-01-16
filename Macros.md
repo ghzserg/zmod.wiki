@@ -39,6 +39,7 @@
     - [M600](#m600)
   - [Система](#система)
     - [CAMERA_ON](#camera_on)
+    - [CAMERA_RESTART](#camera_restart)
     - [CAMERA_OFF](#camera_off)
     - [GET_ZMOD_DATA](#get_zmod_data)
     - [SAVE_ZMOD_DATA](#save_zmod_data)
@@ -349,6 +350,10 @@ Csv файлы находятся там же.
 - HEIGHT - высота изображения (480)
 - FPS - кадров в секунду (20)
 - VIDEO - устройство видео (video0)
+
+### CAMERA_RESTART
+
+Перезапустить альтернативную реализацию камеры
 
 ### GET_ZMOD_DATA
 
