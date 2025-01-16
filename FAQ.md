@@ -411,6 +411,17 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 `GET_RETRACTION`: запрашивает текущие параметры, используемые при откате, и отображает их на терминале.
 
+### help
+### Как обратиться в поддержку к разработчику
+
+0. [Обновить zmod до последней версии](https://github.com/ghzserg/zmod/wiki/Setup#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0)
+1. Четко сформулировать проблему. Скрины, фото, текстовое описание.
+2. Вызвать [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#clear_emmc) для очистки логов
+3. Сгенерировать проблему
+4. Выполнить [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros#tar_config) - сохранить лог файлы
+5. Выложить одно сообщение с описанием и файлом `config.tar`
+6. Тегнуть `@zedserg`
+
 ## Помочь разработке
 
 [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a)
