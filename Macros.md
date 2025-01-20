@@ -854,10 +854,3 @@ cat >.ssh/authorized_keys
 После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) c необходимыми параметрами.
 
 После  каждой перезагрузки ssh, будет запускаться автоматически через 3 минуты.
-
-## Помочь разработке
-
-[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a)
-
-<a href="https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a"><img src="https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/VTB.jpg" width="100" alt="QR"></a>
-
