@@ -67,6 +67,7 @@
         - [ALTER_CELL_TARE](#alter_cell_tare)
         - [CELL_WEIGHT](#cell_weight)
         - [CHINA_CLOUD](#china_cloud)
+        - [KLIPPER12](#klipper12)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
@@ -571,6 +572,10 @@ PS: Вес отображается в параметре `WeightValue` во Flu
 Даже, если у вас все выключено с экрана. Притер все равно пытается отправлять фото, видео телеметрию на китайские сервера.
 
 Установка этого параметра в 0 частично отключает такие полезные для производителя функции.
+
+##### KLIPPER12
+
+Использовать альтернативную реализацию Klipper 12 из zmod. 0 - нет, 1 - да (0)
 
 ### SHUTDOWN
 
