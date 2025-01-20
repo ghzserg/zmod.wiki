@@ -421,9 +421,3 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 4. Выполнить [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros#tar_config) - сохранить лог файлы
 5. Выложить одно сообщение с описанием и файлом `config.tar`
 6. Тегнуть `@zedserg`
-
-## Помочь разработке
-
-[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a)
-
-<a href="https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a"><img src="https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/VTB.jpg" width="100" alt="QR"></a>
