@@ -31,6 +31,7 @@
 - Реализация LOAD_CELL_TARE от [Alexander K](https://github.com/drA1ex)
 - Реализация EXCLUDE_OBJECT_DEFINE от Igor Polunovskiy
 - В случае повторной печати моторы не отключаются и принтер не перезагружается, даже если это указано в глобальных параметрах
+- В макросе TEST_EMMC выводится износ EMMC карты
 
 ### Версия 1.1.0
 - Обновлен moonraker
