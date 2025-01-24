@@ -27,7 +27,7 @@
 - Исправлена проблема с порядком, если обратный вызов блокируется в обработчике кнопок [#6440](https://github.com/Klipper3d/klipper/pull/6440) найденное [Alexander K](https://github.com/drA1ex) - теперь [LOAD_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Macros#load_cell_tare) работает как надо.
 - Удалены глобальные параметры: `ALTER_CELL_TARE`, `IGNORE_CELL_TARE`, `CELL_WEIGHT`
 - Увеличен таймаут zsend. Выводятся дополнительные сообщения.
-- G28 теперь паркует сначала Z
+- G28 теперь паркует сначала Z, потом X и Y
 - Новый макрос [CAMERA_RESTART](https://github.com/ghzserg/zmod/wiki/Macros#camera_restart) - Перезапустить альтернативную реализацию камеры
 - Исправлен код отмены печати без экрана
 - Реализация EXCLUDE_OBJECT_DEFINE от Igor Polunovskiy
