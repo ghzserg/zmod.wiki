@@ -24,11 +24,12 @@
 ## История версий
 
 ### Версия 1.1.1
+- Исправлена проблема с порядком, если обратный вызов блокируется в обработчике кнопок [#6440](https://github.com/Klipper3d/klipper/pull/6440) найденное [Alexander K](https://github.com/drA1ex) - теперь LOAD_CELL_TARE работает как надо.
+- Удалены глобальные параметры: `ALTER_CELL_TARE`, `IGNORE_CELL_TARE`, `CELL_WEIGHT`
 - Увеличен таймаут zsend. Выводятся дополнительные сообщения.
 - G28 теперь паркует сначала Z
 - Новый макрос [CAMERA_RESTART](https://github.com/ghzserg/zmod/wiki/Macros#camera_restart) - Перезапустить альтернативную реализацию камеры
 - Исправлен код отмены печати без экрана
-- Реализация LOAD_CELL_TARE от [Alexander K](https://github.com/drA1ex)
 - Реализация EXCLUDE_OBJECT_DEFINE от Igor Polunovskiy
 - В случае повторной печати моторы не отключаются и принтер не перезагружается, даже если это указано в глобальных параметрах
 - В макросе [TEST_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#test_emmc) выводится износ EMMC карты
