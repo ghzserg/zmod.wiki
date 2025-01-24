@@ -288,6 +288,7 @@ M104 S[nozzle_temperature_initial_layer]
 ### Ошибка сброса тензодатчиков.
 
 Как лечить:
+- Обновить zmod. В версии 1.1.1 проблема была решена Igor Polunovskiy и Alexander K.
 - Очистить сопло
 - Очистить стол
 - Перезагрузиться
@@ -302,8 +303,6 @@ M104 S[nozzle_temperature_initial_layer]
 
   *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку `Настройки` -> `Иконка WiFi` -> `Сетевой режим` -> включить ползунок `Только локальные сети`*
 
-- [Игнорировать ошибки сброса тензодатчиков](https://github.com/ghzserg/zmod/wiki/Macros#alter_cell_tare) (`SAVE_ZMOD_DATA ALTER_CELL_TARE=1`)
-- [Изменить параметр CELL_WEIGHT](https://github.com/ghzserg/zmod/wiki/Macros#cell_weight) (`SAVE_ZMOD_DATA CELL_WEIGHT=60`)
 - Использовать [автоматическую перезагрузку принтера после печати](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1` или автоматический перезапуск прошивки при работе без экрана `SAVE_ZMOD_DATA AUTO_REBOOT=2`)
 
 Ошибка может появляться снова после печати. Делайте перезагрузку и чистите сопло. *бабуин*
