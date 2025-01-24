@@ -83,6 +83,7 @@
     - [STOP_ZMOD](#stop_zmod)
     - [START_ZMOD](#start_zmod)
     - [CHECK_MD5](#check_md5)
+    - [UPDATE_MCU](#update_mcu)
     - [ZSSH_ON](#zssh_on)
     - [ZSSH_OFF](#zssh_off)
     - [ZSSH_RESTART](#zssh_restart)
@@ -654,6 +655,12 @@ chmod +x zfs.sh
       CHECK_MD5 DELETE=true
   г) Если используется макрос START_PRINT, то добавлять CHECK_MD5 в стартовый код нет необходимости. По умолчанию проверка проводится автоматически.
 ```
+
+### UPDATE_MCU
+
+Обновить MCU в принтере.
+
+- KLIPPER12 - если 1, то будет загружено MCU для Klipper12, 0 - родное MCU (0)
 
 ### ZSSH_ON
 
