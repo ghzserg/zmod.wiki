@@ -537,9 +537,9 @@ How to fix E0017 on FlashForge 5M manually:
 
 Удалить zmod.
 
-- FULL 0 - оставить папку `/opt/config/mod_data`, 1 - удалить папку `/opt/config/mod_data` (0)
+- FULL: 0 - оставить папку `/opt/config/mod_data`, 1 - удалить папку `/opt/config/mod_data` (0)
 
-Папка `/opt/config/mod_data` - в ней хранятся настройки zmod, fluidd, moonraker, mainsail. 
+В папке `/opt/config/mod_data` хранятся настройки `zmod`, `fluidd`, `moonraker`, `mainsail`. 
 
 Она не удаляется по умолчанию, т.к. часто люди по ошибке вызывают макрос `REMOVE_ZMOD`
 ### SKIP_ZMOD
