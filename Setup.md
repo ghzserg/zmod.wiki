@@ -83,6 +83,16 @@
 - [REMOVE_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#remove_zmod) - макрос удаления мода
 - [SOFT_REMOVE](https://github.com/ghzserg/zmod/wiki/Macros#soft_remove) - макрос удаляет мод, но не удаляет audio, root
 
+Удаление мода  через флешку:
+- Отформатируйте флешку в FAT32
+- Поместите файл [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/flashforge_init.sh) на эту флешку
+- Выключите принтер
+- Вставьте флешку в принтер
+- Включите принтер
+- Принтер 3 раза перезагрузится
+- Извлеките флешку и пользуйтесь стоковой прошивкой
+
+
 ## Как обновлять сток?
 
 Если пришло обновление стока и у вас последняя версия zmod, то после обновления стока и перезагрузки все будет в порядке.
