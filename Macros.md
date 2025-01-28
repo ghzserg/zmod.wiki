@@ -66,7 +66,6 @@
         - [NEW_SAVE_CONFIG](#new_save_config-1)
         - [USE_SWAP](#use_swap)
         - [CHINA_CLOUD](#china_cloud)
-        - [KLIPPER12](#klipper12)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
@@ -595,11 +594,6 @@ How to fix E0017 on FlashForge 5M manually:
 - Включите принтер
 - Принтер 1 раз перезагрузится
 - Извлеките флешку и пользуйтесь стоковой прошивкой
-
-
-##### KLIPPER12
-
-Использовать альтернативную реализацию Klipper 12 из zmod. 0 - нет, 1 - да (0)
 
 ### SHUTDOWN
 
