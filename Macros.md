@@ -34,6 +34,7 @@
     - [PID_TUNE_BED](#pid_tune_bed)
     - [PID_TUNE_EXTRUDER](#pid_tune_extruder)
     - [ZSHAPER](#zshaper)
+    - [NOIZZLE_CONTROL](#nozzle_control)
   - [Филамент](#филамент)
     - [COLDPULL](#coldpull)
     - [M600](#m600)
@@ -309,6 +310,14 @@ Cброс веса тензодатчиков. Вызывается при ка�
 Csv файлы находятся там же. 
 
 [Программа для построения графиков](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
+
+### NOZZLE_CONTRIOL
+
+Контроль отрыва детали или удара сопла о стол.
+
+Аварийно отключает принтер если зафиксифировано превышение веса.
+
+WEIGHT - вес в граммах (1500)
 ## Филамент
 ### COLDPULL
 
