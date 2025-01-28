@@ -311,7 +311,7 @@ Csv файлы находятся там же.
 
 [Программа для построения графиков](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
 
-### NOZZLE_CONTRIOL
+### NOZZLE_CONTROL
 
 Контроль отрыва детали или удара сопла о стол.
 
