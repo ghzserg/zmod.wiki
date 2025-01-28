@@ -34,7 +34,7 @@
     - [PID_TUNE_BED](#pid_tune_bed)
     - [PID_TUNE_EXTRUDER](#pid_tune_extruder)
     - [ZSHAPER](#zshaper)
-    - [NOIZZLE_CONTROL](#nozzle_control)
+    - [NOZZLE_CONTROL](#nozzle_control)
   - [Филамент](#филамент)
     - [COLDPULL](#coldpull)
     - [M600](#m600)
