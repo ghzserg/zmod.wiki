@@ -60,6 +60,7 @@
         - [AUTO_REBOOT](#auto_reboot)
       - [Общесистемные параметры:](#общесистемные-параметры)
         - [FIX_E0017](#fix_e0017)
+        - [FIX_E0011](#fix_e0011)
         - [LED](#led-1)
         - [MIDI_ON](#midi_on)
         - [NEW_SAVE_CONFIG](#new_save_config-1)
@@ -497,6 +498,43 @@ How to fix E0017 on FlashForge 5M manually:
 - Replace it with `LOOKAHEAD_FLUSH_TIME = 0.150`
 - Save the file on the printer
 - Restart the printer
+
+##### FIX_E0011
+
+**Это экспериментальный параметр**
+
+Исправить ошибку E0011, а также `Communication timeout during homing`, при изменении параметра  принтер перезагрузится. 0-нет, 1-да (0)
+
+Ошибка «Communication timeout during homing» в может возникать из-за высокой задержки связи между хост-компьютером и микроконтроллерами. Обычно время в пути должно быть постоянно меньше 10 мс. Высокая задержка даже на короткие периоды может привести к сбоям при настройке.
+
+`TRSYNC_TIMEOUT` — это параметр в Klipper, который по умолчанию имеет значение 0.025 секунды. Он позволяет компенсировать задержки в работе системы.
+
+В файле `/opt/klipper/klippy/mcu.py` в стоке параметр `TRSYNC_TIMEOUT = 0.025`, патч исправляет значение `TRSYNC_TIMEOUT = 0.05`
+
+- 0 оставляет параметр как в стоке 0.025
+- 1 ставит параметр в 0.05
+
+Как исправить на стоке:
+- Отформатируйте USB в FAT32
+- Сохраните на usb flash файл `flashforge_init.sh`:
+  - [Для исправления параметра](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0011/fix/flashforge_init.sh)
+  - [Для восстановления параметра как на стоке](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0011/orig/flashforge_init.sh)
+- Выключите принтер
+- Вставьте usb flash в принтер
+- Включите принтер
+- Принтер будет громко пищать
+- Дождитесь когда  он перезагрузится
+- Вытащите usb flash
+- Напечатайте проблемный файл еще раз, ошибка E0011 больше не должна вас беспокоить.
+
+Как исправить на стоке в ручную:
+- Поставить [root](https://t.me/c/2000598629/12695/186253)
+- Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/mcu.py` 
+- Найти в файле строчку `TRSYNC_TIMEOUT = 0.025`
+- Заменить ее на `TRSYNC_TIMEOUT = 0.05`
+- Сохранить файл на принтере
+- Перезагрузить принтер
+
 ##### LED
 
 Яркость LED при включении (50)
