@@ -86,6 +86,7 @@
     - [START_ZMOD](#start_zmod)
     - [CHECK_MD5](#check_md5)
     - [UPDATE_MCU](#update_mcu)
+    - [CHECK_SYSTEM](#check_system)
     - [ZSSH_ON](#zssh_on)
     - [ZSSH_OFF](#zssh_off)
     - [ZSSH_RESTART](#zssh_restart)
@@ -755,6 +756,10 @@ chmod +x zfs.sh
 ### UPDATE_MCU
 
 Обновить MCU в принтере.
+
+## CHECK_SYSTEM
+
+Проверить операционную систему принтера на предмет повреждений файлов.
 
 ### ZSSH_ON
 
