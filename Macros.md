@@ -67,6 +67,7 @@
         - [NEW_SAVE_CONFIG](#new_save_config-1)
         - [USE_SWAP](#use_swap)
         - [CHINA_CLOUD](#china_cloud)
+        - [NICE](#nice)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
@@ -607,6 +608,21 @@ How to fix E0017 on FlashForge 5M manually:
 - Принтер 1 раз перезагрузится
 - Извлеките флешку и пользуйтесь стоковой прошивкой
 
+##### NICE
+
+Установить приоритет процесса Klipper, 1 - минимальный приоритет, 40 - максимальный (20).
+
+Чем выше приоритет у Klipper, тем больше у него ресурсов, но тем чаще отваливается Moonraker и камера.
+
+Для тех кто знает linux:
+```
+NICE=20
+grep -q "^nice = " /opt/config/mod_data/variables.cfg && NICE=$(grep "^nice = " /opt/config/mod_data/variables.cfg | cut -d "=" -f2| awk '{print $1}')
+NICE=$((20-$NICE))
+[ $NICE -ge 20 ]  && NICE=19
+[ $NICE -lt -20 ] && NICE=-20
+renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
+```
 ### SHUTDOWN
 
 Выключить принтер
