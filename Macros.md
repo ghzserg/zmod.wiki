@@ -761,17 +761,7 @@ chmod +x zfs.sh
 
 Проверить операционную систему принтера на предмет повреждений файлов.
 
-Вот этот вывод не является повреждением файлов:
-```
-/opt/PROGRAM/control/2.2.3/
-// md5sum: can't open './Update': No such file or directory
-// md5sum: WARNING: 1 of 7 computed checksums did NOT match
-// ./Update: FAILED
-```
-
-Файл `/opt/PROGRAM/control/2.2.3/Update` удаляется принтером после обновления MCU.
-
-Если есть другие сообщения, перейдите по [ссылке](https://github.com/ghzserg/zmod/tree/main/stock), там можно скачать не поврежденную копию файла.
+Если найдены ошибки - перейдите по [ссылке](https://github.com/ghzserg/zmod/tree/main/stock), там можно скачать не поврежденную копию файла.
 
 ### ZSSH_ON
 
