@@ -1,6 +1,6 @@
 # Changelog
 - [История версий](#история-версий)
-  - [Версия 1.1.1](#версия-111)
+  - [Версия 1.1.2](#версия-112)
   - [Версия 1.1.0](#версия-110)
   - [Версия 1.0.5](#версия-105)
   - [Версия 1.0.4](#версия-104)
@@ -22,6 +22,15 @@
   - [Версия 0.0.9](#версия-009)
 
 ## История версий
+
+### Версия 1.1.2
+- Новый макрос [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros#check_system) - Проверить операционную систему принтера на предмет повреждений файлов.
+- Новый макрос [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control) - Аварийное отключение принтера если зафиксирован отрыв детали или удар сопла о стол.
+- Новый макрос [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/Macros#update_mcu) - Обновить MCU в принтере.
+- Новый глобальный флаг [NICE](https://github.com/ghzserg/zmod/wiki/Macros#nice) - Установить приоритет процесса Klipper, 1 - минимальный приоритет, 40 - максимальный (20).
+- Новый глобальный флаг [FIX_E0011](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0011) - Исправить ошибку E0011, а также `Communication timeout during homing`
+- Очистка файловой системы принтера от удаленных файлов, ускоряет работу EMMC.
+- Куча мелких фиксов
 
 ### Версия 1.1.1
 - Исправлена проблема с порядком, если обратный вызов блокируется в обработчике кнопок [#6440](https://github.com/Klipper3d/klipper/pull/6440) найденное [Alexander K](https://github.com/drA1ex) - теперь [LOAD_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Macros#load_cell_tare) работает как надо.
