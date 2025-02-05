@@ -60,8 +60,9 @@
         - [STOP_MOTOR](#stop_motor)
         - [AUTO_REBOOT](#auto_reboot)
       - [Общесистемные параметры:](#общесистемные-параметры)
-        - [FIX_E0017](#fix_e0017)
+        - [FIX_SCV](#fix_scv)
         - [FIX_E0011](#fix_e0011)
+        - [FIX_E0017](#fix_e0017)
         - [LED](#led-1)
         - [MIDI_ON](#midi_on)
         - [NEW_SAVE_CONFIG](#new_save_config-1)
@@ -483,57 +484,29 @@ WEIGHT - вес в граммах (1500)
 
 Пример: `SAVE_ZMOD_DATA AUTO_REBOOT=0`
 #### Общесистемные параметры:
-##### FIX_E0017
+##### FIX_SCV
 
-Исправить ошибку E0017, при изменении параметра  принтер перезагрузится. 0-нет, 1-да (1)
+Исправить некорректный SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) при отрисовке графиков ускорений.
 
-В файле `/opt/klipper/klippy/toolhead.py` в стоке параметр `LOOKAHEAD_FLUSH_TIME = 0.5`, в оригинальном клиппере `LOOKAHEAD_FLUSH_TIME = 0.250`, наше чудо хорошо работает с `LOOKAHEAD_FLUSH_TIME = 0.150`
+- 0 оставляет параметр как в стоке 5
+- 1 использовать `square_corner_velocity` из `mod_data/user.cfg` или `printer.base.cfg`
 
-- 0 ставит параметр как в стоке
-- 1 ставит параметр 0.150
+Пример: `SAVE_ZMOD_DATA FIX_SCV=1`
 
-Пример: `SAVE_ZMOD_DATA FIX_E0017=1`
+В нашем принтере `square_corner_velocity: 25`, а расчеты графика шейперов и ускорений ведутся для `SCV = 5`.
 
-Как исправить на стоке:
-- Отформатируйте USB в FAT32
-- Сохраните на usb flash файл:
-  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) для FlashForge 5M
-  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) для FlashForge 5M Pro
-- Выключите принтер
-- Вставьте usb flash в принтер
-- Включите принтер
-- Принтер будет громко пищать
-- Дождитесь когда  он перезагрузится
-- Вытащите usb flash
-- Напечатайте проблемный файл еще раз, ошибка E0017 больше не должна вас беспокоить.
+По большому счету это влияет только на выводимые ускорения и расчетные уровни сглаживания.
+`shaper_type_x`, `shaper_freq_x`, `shaper_type_y`, `shaper_freq_y` не меняются.
 
-Как исправить на стоке в ручную:
-- Поставить [root](https://t.me/c/2000598629/12695/186253)
-- Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/toolhead.py` 
-- Найти в файле строчку `LOOKAHEAD_FLUSH_TIME = 0.5`
-- Заменить ее на `LOOKAHEAD_FLUSH_TIME = 0.150`
-- Сохранить файл на принтере
-- Перезагрузить принтер
+С другой стороны, если считать корректно - то расчетные ускорения падают примерно в 2 раза.
 
-How to fix E0017 on FlashForge 5M:
-- Format USB to FAT32
-- Save the file to usb flash:
- - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M
- - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
-- Turn off the printer - Insert the USB flash drive into the printer
-- Turn on the printer
-- The printer will beep loudly.
-- Wait until it reboots
-- Remove the USB flash drive
-- Print the problematic file again, the E0017 error should no longer bother you.
+Поэтому рекомендация, прописать в `mod_data/user.cfg`:
+```
+[printer]
+square_corner_velocity: 5
+```
 
-How to fix E0017 on FlashForge 5M manually:
-- Set [root](https://t.me/c/2000598629/12695/186253)
-- Log in via [winscp](https://winscp.net/eng/download.php) via ssh and edit the file `/opt/klipper/klippy/toolhead.py`
-- Find the line `LOOKAHEAD_FLUSH_TIME = 0.5` in the file
-- Replace it with `LOOKAHEAD_FLUSH_TIME = 0.150`
-- Save the file on the printer
-- Restart the printer
+Это уменьшит скорости в поворотах, и в общем улучшит качество печати, за счет небольшого снижения скорости
 
 ##### FIX_E0011
 
@@ -586,6 +559,58 @@ How to fix E0017 on FlashForge 5M manually:
 - Заменить ее на `TRSYNC_TIMEOUT = 0.05`
 - Сохранить файл на принтере
 - Перезагрузить принтер
+
+##### FIX_E0017
+
+Исправить ошибку E0017, при изменении параметра  принтер перезагрузится. 0-нет, 1-да (1)
+
+В файле `/opt/klipper/klippy/toolhead.py` в стоке параметр `LOOKAHEAD_FLUSH_TIME = 0.5`, в оригинальном клиппере `LOOKAHEAD_FLUSH_TIME = 0.250`, наше чудо хорошо работает с `LOOKAHEAD_FLUSH_TIME = 0.150`
+
+- 0 ставит параметр как в стоке
+- 1 ставит параметр 0.150
+
+Пример: `SAVE_ZMOD_DATA FIX_E0017=1`
+
+Как исправить на стоке:
+- Отформатируйте USB в FAT32
+- Сохраните на usb flash файл:
+  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) для FlashForge 5M
+  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) для FlashForge 5M Pro
+- Выключите принтер
+- Вставьте usb flash в принтер
+- Включите принтер
+- Принтер будет громко пищать
+- Дождитесь когда  он перезагрузится
+- Вытащите usb flash
+- Напечатайте проблемный файл еще раз, ошибка E0017 больше не должна вас беспокоить.
+
+Как исправить на стоке в ручную:
+- Поставить [root](https://t.me/c/2000598629/12695/186253)
+- Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/toolhead.py` 
+- Найти в файле строчку `LOOKAHEAD_FLUSH_TIME = 0.5`
+- Заменить ее на `LOOKAHEAD_FLUSH_TIME = 0.150`
+- Сохранить файл на принтере
+- Перезагрузить принтер
+
+How to fix E0017 on FlashForge 5M:
+- Format USB to FAT32
+- Save the file to usb flash:
+ - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M
+ - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
+- Turn off the printer - Insert the USB flash drive into the printer
+- Turn on the printer
+- The printer will beep loudly.
+- Wait until it reboots
+- Remove the USB flash drive
+- Print the problematic file again, the E0017 error should no longer bother you.
+
+How to fix E0017 on FlashForge 5M manually:
+- Set [root](https://t.me/c/2000598629/12695/186253)
+- Log in via [winscp](https://winscp.net/eng/download.php) via ssh and edit the file `/opt/klipper/klippy/toolhead.py`
+- Find the line `LOOKAHEAD_FLUSH_TIME = 0.5` in the file
+- Replace it with `LOOKAHEAD_FLUSH_TIME = 0.150`
+- Save the file on the printer
+- Restart the printer
 
 ##### LED
 
