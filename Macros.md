@@ -486,7 +486,8 @@ WEIGHT - вес в граммах (1500)
 #### Общесистемные параметры:
 ##### FIX_SCV
 
-Исправить некорректный SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) при отрисовке графиков ускорений.
+Исправить некорректный SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) при отрисовке графиков ускорений и расчете 
+ шейперов.
 
 - 0 оставляет параметр как в стоке 5
 - 1 использовать `square_corner_velocity` из `mod_data/user.cfg` или `printer.base.cfg`
