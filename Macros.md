@@ -72,7 +72,6 @@
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
-    - [SOFT_REMOVE](#soft_remove)
     - [DISPLAY_ON](#display_on)
     - [DISPLAY_OFF](#display_off)
     - [MEM](#mem)
@@ -703,9 +702,6 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 ### SKIP_ZMOD
 
 Перезагрузка в оригинальную систему. Без запуска zmod.
-### SOFT_REMOVE
-
-Удалить zmod. Не удалять root, audio
 ### DISPLAY_ON
 
 Включить стандартный экран и перезагрузить принтер.
