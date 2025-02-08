@@ -39,7 +39,7 @@
    
    Разница между KlipperMod и ZMOD:
   - Klippermod использует собственный клиппер, ZMOD использует стандартный из родной прошивки.
-  - Klippermod может работать без экрана или с KlipperScreen или с Guppyscreen, ZMOD работает без экрана или с родным экраном
+  - Klippermod может работать без экрана/KlipperScreen/GuppyScreen, ZMOD работает без экрана/с родным экраном/GuppyScreen.
   - Klippermod использует Moonraker-timelapse, ZMOD использует moonraker-telegram-bot на ВНЕШНЕМ хосте с поддержкой таймлапс.
 
 Разная философия.
@@ -48,7 +48,7 @@ Klippermod - по сути альтернативная реализация п�
 
 Именно по этому, в ZMOD не будет G17, G18, G19 - хотя  это просто. Не будет обновлений родного клиппера, не будет переименований или изменений стандартных макросов, настроек, названия пинов и т.д.
  
-ZMOD добавляет moonraker, fluuidd/mainsaill, альтернативную камеру, телеграм бот, построение графика шейперов, KAMP, регулировку винтов стола в родную прошивку.
+ZMOD добавляет moonraker, fluuidd/mainsaill, GuppyScreen, альтернативную камеру, телеграм бот, построение графика шейперов, KAMP, регулировку винтов стола в родную прошивку.
 
 Также по умолчанию:
 - [Отключаются китайские облака](https://github.com/ghzserg/zmod/wiki/Macros#china_cloud)
@@ -76,7 +76,7 @@ M104 S[nozzle_temperature_initial_layer]
 
 Если работаете с экраном, то ничего менять не надо. 
 
-При работе без экрана (а также  рекомендуется и при работе с экраном) заменить весь стартовый код на
+При работе без экрана/Guppy (а также  рекомендуется и при работе с экраном) заменить весь стартовый код на
 ```
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 M190 S[bed_temperature_initial_layer_single]
