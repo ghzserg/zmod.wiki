@@ -26,13 +26,14 @@
 
 ### Версия 1.3.0
 - Поддержка [GuppyScreen](https://github.com/ghzserg/zmod/wiki/Macros#display_off)
-- Klipper 12, в тестовом режиме (по умолчанию отключен). В нем не работает: нагрев экструдера, температура экструдера, весы.
-- Заменен SSH клиент и SSH сервер dropbear на актуальную версию.
-- Заменен mjpg_streamer на версию с патчем Александра, снижает потребление памяти в 2-4 раза.
+- Klipper 12, [в тестовом режиме](https://github.com/ghzserg/zmod/wiki/Macros#update_mcu) (по умолчанию отключен). В нем не работает: нагрев экструдера, температура экструдера, весы.
+- Заменен SSH клиент и SSH сервер `dropbear` на актуальную версию.
+- Заменен `mjpg_streamer` на версию с патчем Александра, снижает потребление памяти в 2-4 раза.
 - Исправлено исключение объектов от Igor Polunovskiy (теперь учитываются поддержки).
-- Построение графиков шейперов с учетом SCV (square_corner_velocity) [FIX_SCV](https://github.com/ghzserg/zmod/wiki/Macros#fix_scv).
+- Построение графиков шейперов с учетом SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) [FIX_SCV](https://github.com/ghzserg/zmod/wiki/Macros#fix_scv).
 - [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros#check_system) - Добавлена проверка прав на файлы и каталоги, проверка ссылок и восстановление.
 - Удален макрос SOFT_REMOVE.
+- Обновлен Moonraker, Fluidd, Mainsail
 
 ### Версия 1.1.2
 - Новый макрос [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros#check_system) - Проверить операционную систему принтера на предмет повреждений файлов.
