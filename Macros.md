@@ -435,7 +435,7 @@ WEIGHT - вес в граммах (1500)
 
 Загружать Z-offset из глобальных параметров, сохраненных ранее через SET_GCODE_OFFSET. 1 - да, 0 -нет (1)
 
-При работе с экраном должно быть 0, при работе без экрана можно установить 1, если вы понимаете  зачем вам это нужно
+[Как работает Z-Offset](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-z-offset)
 
 Пример: `SAVE_ZMOD_DATA LOAD_ZOFFSET=0`
 ##### DISABLE_PRIMING
