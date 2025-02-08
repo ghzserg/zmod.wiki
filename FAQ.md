@@ -110,7 +110,7 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 Смещение Z из fluidd влияет **только до перезагрузки** и менять его без понимая, куда движется сопло не стоит.
 
-Любой вызов `SET_GCODE_OFFSET` (а он автоматически вызывается и при изменении смещения Z из fluidd) сохраняет текущий z-offset в глобальные параметры мода. Но это сохраненное значение используется только в том случае, если указан глобальный параметр [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Macros#load_zoffset)(`SAVE_ZMOD_DATA LOAD_ZOFFSET=1`), который по умолчанию отключен и используется макрос [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print).
+Любой вызов `SET_GCODE_OFFSET` (а он автоматически вызывается и при изменении смещения Z из Fluid/Mainsail/GuppyScreen) сохраняет текущий z-offset в глобальные параметры мода. Но это сохраненное значение используется только в том случае, если указан глобальный параметр [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Macros#load_zoffset) и не используется родной экран(`SAVE_ZMOD_DATA LOAD_ZOFFSET=1`), который по умолчанию отключен и используется макрос [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print).
 
 Также для задания Z-offset можно использовать параметры [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print)
 - Z_OFFSET - Установить Z офсет (0.0)
