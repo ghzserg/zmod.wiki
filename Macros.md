@@ -716,7 +716,7 @@ GuppyScreen - альтернативная реализация экрана:
 - Не поддерживает восстановление прерванной печати
 - Не поддерживает откат из прошивки
 - Не поддерживает исключение объектов
-- Базируется на [форке](https://github.com/ghzserg/guppyscreen_ff5m) [оригинального репозитория](https://github.com/ballaswag/guppyscreen)
+- Собирается из [форка](https://github.com/ghzserg/guppyscreen_ff5m), который базируется на [оригинальном репозитории](https://github.com/ballaswag/guppyscreen) и другом [форке](https://github.com/consp/guppyscreen/tree/flashforge_ad5m).
 
 **Не отключайте экран, если вы четко не понимаете как работает карта стола, z-offset и макросы START_PRINT и END_PRINT**
 
