@@ -31,6 +31,7 @@
 - Заменен mjpg_streamer на версию с патчем Александра, снижает потребление памяти в 2-4 раза.
 - Исправлено исключение объектов от Igor Polunovskiy (теперь учитываются поддержки).
 - Построение графиков шейперов с учетом SCV (square_corner_velocity) [FIX_SCV](https://github.com/ghzserg/zmod/wiki/Macros#fix_scv).
+- [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros#check_system) - Добавлена проверка прав на файлы и каталоги, проверка ссылок и восстановление.
 - Удален макрос SOFT_REMOVE.
 
 ### Версия 1.1.2
