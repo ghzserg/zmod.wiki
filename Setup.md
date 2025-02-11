@@ -10,7 +10,7 @@
 
 0. [Удалить KlipperMod](https://github.com/xblax/flashforge_ad5m_klipper_mod/blob/master/docs/UNINSTALL.md), если он был установлен
 1. Сбросить принтер до настроек по умолчанию
-2. Отформатировать USB Flash в FAT16/FAT32
+2. Отформатировать USB Flash в FAT/FAT16/FAT32
 3. Поместить файл из папки [Родная_прошивка](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0) в корневую папку USB Flash
    - `Adventurer5M-3.1.3-2.2.3-20250107-Factory.tgz` для FF5m 
    - `Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz` для FF5m**Pro** версии 
@@ -24,7 +24,7 @@
 ## Установка мода
 
 1. **[Вернуть принтер к заводским настройкам](https://github.com/ghzserg/zmod/wiki/Setup#%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B0-%D0%BA-%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%BC-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%D0%BC-%D0%BD%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE-%D0%B4%D0%BB%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-%D0%BC%D0%BE%D0%B4%D0%B0)**
-2. Отформатировать USB Flash в FAT16/FAT32
+2. Отформатировать USB Flash в FAT/FAT16/FAT32
 3. Поместить файл в корневую папку USB Flash.
    - для FF5M**Pro** Adventurer5M**Pro**-**zmod**-\*.tgz
    - для FF5M скачайте файл для Pro версии и **переименуйте его** в Adventurer5M-**zmod**-\*.tgz, удалив Pro из названия. *вомбат*
@@ -58,7 +58,7 @@
 - через Fluidd показывает новую версию 1.**3**.4 (изменилась 2-я цифра) или **2**.0.0 (изменилась 1-я цифра), то надо обновляться через флешку.
 
 Обновление через флешку:
-1. Отформатировать USB Flash в FAT
+1. Отформатировать USB Flash в FAT/FAT16/FAT32
 2. Поместить файл в корневую папку USB Flash.
    - для FF5M Adventurer5M-**zmod**-\*.tgz
    - для FF5M**Pro** скачайте файл для обычной версии и **переименуйте его** в Adventurer5M**Pro**-**zmod**-\*.tgz, добавив Pro в название. *вомбат*
@@ -84,7 +84,7 @@
 - [REMOVE_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#remove_zmod) - макрос удаления мода
 
 Удаление мода  через флешку:
-- Отформатируйте флешку в FAT32
+- Отформатируйте флешку в FAT/FAT16/FAT32
 - Поместите файл [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/rem_zmod/flashforge_init.sh) на эту флешку
 - Выключите принтер
 - Вставьте флешку в принтер
