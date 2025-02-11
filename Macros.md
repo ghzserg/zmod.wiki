@@ -69,6 +69,7 @@
         - [USE_SWAP](#use_swap)
         - [CHINA_CLOUD](#china_cloud)
         - [NICE](#nice)
+        - [DISPLAY_OFF_TIMEOUT](#display_off_timeout)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
@@ -112,6 +113,7 @@
 - FORCE_KAMP - запустить построение адаптивной карты стола (False) *Рекомендуется также поставить `SAVE_ZMOD_DATA CLEAR=LINE_PURGE`, что позволит использовать место для очистки, там где снята карта стола.*
 - Z_OFFSET - Установить Z офсет (0.0)
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset, т.к. его устанавливает родной экран (True - для родного экрана / False - работа без экрана)
+- INTERNAL - Для PRO версии при работе без экрана, 0 - включить внешний забор воздуха, 1 - включить внутреннюю рециркуляцию (1)
 
 *Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE)*
 
@@ -686,6 +688,15 @@ NICE=$((20-$NICE))
 [ $NICE -lt -20 ] && NICE=-20
 renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 ```
+
+##### DISPLAY_OFF_TIMEOUT
+
+Устанавливает время в секундах, когда  отключается родной экран при работе без экрана.
+
+Учтите, что родной экран должен успеть настроить WiFi.
+
+Пример: `SAVE_ZMOD_DATA DISPLAY_OFF_TIMEOUT=120`
+
 ### SHUTDOWN
 
 Выключить принтер
