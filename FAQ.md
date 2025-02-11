@@ -123,7 +123,7 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 ```
 
-Родной экран использует карты:
+Родной экран использует карты (всегда, это не исправляется, даже если вам не надо):
 - `MESH_DATA` - по умолчанию
 - `DEFAULT` - если установлена галочка `leveling` (построение карты стола перед печатью), а после печати карта `DEFAULT` всегда  удаляется. 
 
