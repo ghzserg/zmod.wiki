@@ -29,6 +29,7 @@
 - Контроль сопла работает теперь только при печати
 - BELTS_SHAPER_CALIBRATION
 - Улучшена работа без экрана
+- Улучшена работа медленного закрытия окон и NEW_SAVE_CONFIG
 
 ### Версия 1.3.0
 - Поддержка [GuppyScreen](https://github.com/ghzserg/zmod/wiki/Macros#display_off)
