@@ -55,6 +55,29 @@ ZMOD добавляет moonraker, fluuidd/mainsaill, GuppyScreen, альтер�
 - [Выполняется FIX ошибки E0017](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017)
 - Исправляет работу вентиляторов обдува драйверов. Они автоматически включаются при работе моторов. На родной прошивке - только при печати.
 
+Что есть в KlipperMod и чего нет в ZMOD:
+- [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера
+- [Ustreamer](https://github.com/pikvm/ustreamer) - поддержка видеокамер, в zmod используется mjpg-streamer
+- [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в zmod используется Телеграм бот
+- Настройка сети через [iwd](https://iwd.wiki.kernel.org/) - в zmod настройка сети через родной экран.
+- Автоматическое подключение USB-Flash. В zmod работа с флэшками возможно только через родной экран. Запросов на реализацию работы с флэшками без экрана не поступало.
+
+Что есть в ZMOD и чего нет в KlipperMod:
+- Работа с родным экраном
+- [Автоматическая остановка печати при отрыве детали или ударе сопла о стол](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control).
+- Адаптивное снятие карты стола [KAMP](https://github.com/ghzserg/zmod/wiki/Macros#kamp)
+- [Снятие шейперов c генерацией графиков](https://github.com/ghzserg/zmod/wiki/Macros#zshaper) с учетом [SCV](https://github.com/ghzserg/zmod/wiki/Macros#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)).
+- [Регулировка винтов стола](https://github.com/ghzserg/zmod/wiki/Macros#bed_level_screws_tune)
+- Калибровка PID [экструдера](https://github.com/ghzserg/zmod/wiki/Macros#pid_tune_extruder) и [стола](https://github.com/ghzserg/zmod/wiki/Macros#pid_tune_bed) в том числе через GuppyScreen.
+- [Контроль MD5](https://github.com/ghzserg/zmod/wiki/Macros#check_md5), при передаче файла по сети 
+- Автоматическое обновление `Fluidd`/`Mainsail`/`Moonraker` и ZMOD по сети
+- Реализован [COLDPULL/Колдпул](https://github.com/ghzserg/zmod/wiki/Macros#coldpull) (очистка сопла) без насилия. Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
+- [Entware](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%B2-zmod-%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82-entware---%D0%BA%D0%B0%D0%BA-%D0%B8%D0%BC-%D0%B2%D0%BE%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F)
+- Исправлена ошибка [E0011](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0011)
+- Исправлена ошибка [E0017](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017)
+- [Проверка и восстановление файлов/прав/символических ссылок родной файловой системы](https://github.com/ghzserg/zmod/wiki/Macros#check_system)
+- Дополнительно GuppyScreen поддерживает: Калибровка PID, управление заслонкой, откат из прошивки, очистка сопла, сброс тензодатчиков, регулировка винтов, ColdPull, доработана карта стола
+
 ### Я использую вариант с экраном. Отправляю файл на печать, а на экране температура 0 0 и печать не идет.
 
 Добавьте в стартовый код в самое начало 2 строчки
