@@ -55,14 +55,14 @@ ZMOD добавляет moonraker, fluuidd/mainsaill, GuppyScreen, альтер�
 - [Выполняется FIX ошибки E0017](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017)
 - Исправляет работу вентиляторов обдува драйверов. Они автоматически включаются при работе моторов. На родной прошивке - только при печати.
 
-Что есть в KlipperMod и чего нет в ZMOD:
+#### Что есть в KlipperMod и чего нет в ZMOD:
 - [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера
 - [Ustreamer](https://github.com/pikvm/ustreamer) - поддержка видеокамер, в zmod используется mjpg-streamer
 - [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в zmod используется Телеграм бот
 - Настройка сети через [iwd](https://iwd.wiki.kernel.org/) - в zmod настройка сети через родной экран.
 - Автоматическое подключение USB-Flash. В zmod работа с флэшками возможно только через родной экран. Запросов на реализацию работы с флэшками без экрана не поступало.
 
-Что есть в ZMOD и чего нет в KlipperMod:
+#### Что есть в ZMOD и чего нет в KlipperMod:
 - Работа с родным экраном
 - [Автоматическая остановка печати при отрыве детали или ударе сопла о стол](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control).
 - Адаптивное снятие карты стола [KAMP](https://github.com/ghzserg/zmod/wiki/Macros#kamp)
