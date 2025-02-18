@@ -60,6 +60,7 @@
         - [STOP_MOTOR](#stop_motor)
         - [AUTO_REBOOT](#auto_reboot)
       - [Общесистемные параметры:](#общесистемные-параметры)
+        - [MOTION_SENSOR](#motion_sensor)
         - [FIX_SCV](#fix_scv)
         - [FIX_E0011](#fix_e0011)
         - [FIX_E0017](#fix_e0017)
@@ -506,6 +507,15 @@ WEIGHT - вес в граммах (1500)
 
 Пример: `SAVE_ZMOD_DATA AUTO_REBOOT=0`
 #### Общесистемные параметры:
+##### MOTION_SENSOR
+
+Использовать вместо датчика наличия филамента, [датчик движения филамента](https://aliexpress.ru/item/1005007480443587.html) (0)
+
+0 - нет
+1 - да
+
+При использовании датчика движения филамента, отключите его на родном экране, иначе печать будет останавливаться.
+
 ##### FIX_SCV
 
 Исправить некорректный SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) при отрисовке графиков ускорений и расчете 
