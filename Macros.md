@@ -295,7 +295,7 @@ M104 S[nozzle_temperature_initial_layer]
 ## Калибровки
 ### BED_LEVEL_SCREWS_TUNE
 
-Калибровка винтов стола
+Калибровка винтов стола ([инструкция](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe))
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
 
