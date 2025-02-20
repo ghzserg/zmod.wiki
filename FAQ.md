@@ -451,7 +451,6 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 3. Выключить принтер
 4. Включить принтер
 5. Сгенерировать проблему
-6. Записать в отдельный файл, то что выводится в консоль Fluidd/Mainsail, т.к. последние версии версии родного экрана, не пишут консоль.
-7. Выполнить [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros#tar_config) - сохранить лог файлы
-8. Выложить одно сообщение с описанием и файлом `config.tar`
-9. Тегнуть `@zedserg`
+6. Выполнить [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros#tar_config) - сохранить лог файлы
+7. Выложить одно сообщение с описанием и файлом `config.tar`
+8. [Добавить сообщение об ошибке](https://github.com/ghzserg/zmod/issues)
