@@ -670,6 +670,9 @@ How to fix E0017 on FlashForge 5M manually:
 Яркость LED при включении (50)
 
 Пример: `SAVE_ZMOD_DATA LED=50`
+
+Вызов макроса [LED](#led) меняет это значение.
+
 ##### MIDI_ON 
 
 Играть MIDI при включении (""), 0 - для отключения
