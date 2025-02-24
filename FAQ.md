@@ -227,6 +227,15 @@ M104 S[nozzle_temperature_initial_layer]
   ```KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]```
 - BED_MESH_CALIBRATE - снятие карты стола стандартным макросом klipper. **Не рекомендуется использовать**, т.к. не производится очистка сопла, а значит результаты будут некорректными. **Адаптивная карта  стола  из Orca, совсем не рекомендуется**, т.к. в ней нет рандомизации снятия точек, а это значит что при печати одинаковых моделей сопло каждый раз будет брать замеры в одних и тех же точках, что приведет к появлению микролунок, и как следствие к некорректной карте стола.
 
+#### Используя стандартные команды KLIPPER
+
+Для работы с MESH, есть стандартные макросы Klipper:
+- [BED_MESH_CALIBRATE](https://www.klipper3d.org/G-Codes.html#bed_mesh_calibrate) - снять карту стола
+- [BED_MESH_OUTPUT](https://www.klipper3d.org/G-Codes.html#bed_mesh_output) - вывести карту стола
+- [BED_MESH_PROFILE](https://www.klipper3d.org/G-Codes.html#bed_mesh_profile) - загрузить, удалить, сохранить карту стола
+
+Если вы загружаете карту, через команды KLIPPER в профиле прутка, убедитесь что у вас используется одна и таже карта в `START_PRINT` и профиле прутка, или отключайте очистку сопла в START_PRINT и запускайте ее отдельно через профиль прутка.
+
 Настоятельно рекомендуется прочитать варианты очистки сопла:
 - [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#clear_nozzle) - Очистка сопла как в родной прошивке
 - Параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#preclear) - Дополнительная очистка сопла при снятии карты стола.
