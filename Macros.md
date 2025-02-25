@@ -36,6 +36,9 @@
     - [PID_TUNE_EXTRUDER](#pid_tune_extruder)
     - [ZSHAPER](#zshaper)
     - [NOZZLE_CONTROL](#nozzle_control)
+  - [Пауза на слое](#пауза-на-слое)
+    - [SET_PAUSE_NEXT_LAYER](#set_pause_next_layer)
+    - [SET_PAUSE_AT_LAYER](#set_pause_at_layer)
   - [Филамент](#филамент)
     - [COLDPULL](#coldpull)
     - [M600](#m600)
@@ -374,6 +377,32 @@ WEIGHT - вес в граммах (1500)
 ### AIR_CIRCULATION_STOP
 
 Выключить циркуляцию
+
+## Пауза на слое
+
+Чтобы эти функции работали, нужно в стартовый код добавить:
+```
+SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
+```
+
+В код смены слоя добавить:
+```
+SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
+```
+
+### SET_PAUSE_NEXT_LAYER
+
+Установить паузу/вызвать макрос на следующем слое
+- ENABLE - 0 - выключить, 1 - включить (1)
+- MACRO - макрос, для вызова (`PAUSE`)
+
+### SET_PAUSE_AT_LAYER
+
+Включить/Выключить паузу на конкретном номере слоя
+
+- ENABLE - 0 - выключить, 1 - включить (1)
+- MACRO - макрос, для вызова (`PAUSE`)
+- LAYER - номер слоя (0)
 
 ## Филамент
 ### COLDPULL
