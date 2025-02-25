@@ -105,10 +105,16 @@ M104 S[nozzle_temperature_initial_layer]
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
+SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
 ```
 А конечный код на:
 ```
 END_PRINT
+```
+
+Чтобы корректно считались слои во Fluidd, в код смены слоя прописать:
+```
+SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 ```
 
 Если вы хотите включить авто калибровку при каждой печати, введите  1 раз в консоль Fluidd/Mainsail
@@ -194,9 +200,9 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 
 Снятие полной карты стола:
 ```
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_LEVELING=True
 M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_LEVELING=True
 ```
 
 Снятие адаптивной карты стола
