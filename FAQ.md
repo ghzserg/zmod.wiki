@@ -98,9 +98,9 @@ M104 S[nozzle_temperature_initial_layer]
 
 ### Надо ли менять что-то в стартовом коде
 
-Если работаете с экраном, то ничего менять не надо. 
+Если работаете с родным экраном, то ничего менять не надо. 
 
-При работе без экрана/Guppy (а также  рекомендуется и при работе с экраном) заменить весь стартовый код на
+При работе без экрана/Guppy (а также  рекомендуется и при работе с экраном) заменить весь стартовый код:
 ```
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 M190 S[bed_temperature_initial_layer_single]
