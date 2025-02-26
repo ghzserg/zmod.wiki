@@ -64,7 +64,7 @@ ZMOD добавляет moonraker, fluuidd/mainsaill, GuppyScreen, альтер�
 
 #### Что есть в ZMOD и чего нет в KlipperMod:
 - Работа с родным экраном
-- [Восстановление печати при сборе питания](https://github.com/ghzserg/zmod/wiki/Macros#zrestore)
+- [Восстановление печати при сбое питания](https://github.com/ghzserg/zmod/wiki/Macros#zrestore)
 - [Автоматическая остановка печати при отрыве детали или ударе сопла о стол](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control).
 - Адаптивное снятие карты стола [KAMP](https://github.com/ghzserg/zmod/wiki/Macros#kamp)
 - [Снятие шейперов c генерацией графиков](https://github.com/ghzserg/zmod/wiki/Macros#zshaper) с учетом [SCV](https://github.com/ghzserg/zmod/wiki/Macros#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)).
