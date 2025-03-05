@@ -376,7 +376,7 @@ M104 S[nozzle_temperature_initial_layer]
 
 ### Я переключил веб интерфейс и теперь ничего не работает.
 
-Если вы переключили интерфейс макросом [WEB](https://github.com/ghzserg/zmod/wiki/Macros#web)
+Если вы переключили интерфейс макросом [WEB](https://github.com/ghzserg/zmod/wiki/Macros#web) *выхухоль*
 
 Первым делом нужно нажать `Ctrl + F5`
 
