@@ -394,7 +394,7 @@ M104 S[nozzle_temperature_initial_layer]
 
 Выполнить команду
 `
-export PATH="$PATH:/opt/bin/"
+export PATH="$PATH:/opt/bin/:/opt/sbin/"
 `
 
 Далее можно запустить `mc` или `opkg`
