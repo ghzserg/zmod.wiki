@@ -75,6 +75,7 @@
         - [CHINA_CLOUD](#china_cloud)
         - [NICE](#nice)
         - [DISPLAY_OFF_TIMEOUT](#display_off_timeout)
+        - [PRO_POWEROFF_TIMEOUT](#pro_poweroff_timeout)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
@@ -790,6 +791,12 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 Учтите, что родной экран должен успеть настроить WiFi, минимальное время 5 секунд.
 
 Пример: `SAVE_ZMOD_DATA DISPLAY_OFF_TIMEOUT=120`
+
+##### PRO_POWEROFF_TIMEOUT
+
+Устанавливает время в минутах, через которое FF5m Pro отключит питание. (0)
+
+Пример: `SAVE_ZMOD_DATA PRO_POWEROFF_TIMEOUT=10`
 
 ### SHUTDOWN
 
