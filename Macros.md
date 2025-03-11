@@ -76,6 +76,7 @@
         - [NICE](#nice)
         - [DISPLAY_OFF_TIMEOUT](#display_off_timeout)
         - [PRO_POWEROFF_TIMEOUT](#pro_poweroff_timeout)
+        - [SAVE_MOONRAKER](#save_moonraker)
     - [SHUTDOWN](#shutdown)
     - [REMOVE_ZMOD](#remove_zmod)
     - [SKIP_ZMOD](#skip_zmod)
@@ -797,6 +798,16 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 Устанавливает время в минутах, через которое FF5m Pro отключит питание. (0)
 
 Пример: `SAVE_ZMOD_DATA PRO_POWEROFF_TIMEOUT=10`
+
+##### SAVE_MOONRAKER
+
+0 - Загружает расположение кнопок макросов из ZMOD (по умолчанию)
+1 - Разрешает локально сохранять изменения кнопок макросов в Fluidd/Moonraker.
+
+При локальном сохранении макросов, новые макросы попадают в отдельный раздел.
+
+Пример: `SAVE_ZMOD_DATA SAVE_MOONRAKER=1`
+
 
 ### SHUTDOWN
 
