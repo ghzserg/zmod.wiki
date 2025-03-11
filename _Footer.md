@@ -3,7 +3,7 @@
 - [Часто задаваемые вопросы](https://github.com/ghzserg/zmod/wiki/FAQ)
 - [Рекомендации по повышению стабильности работы принтера](https://github.com/ghzserg/zmod/wiki/Recomendations)
 - [Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros)
-- [Установка/Обновление/Удаление мода](https://github.com/ghzserg/zmod/wiki/Setup)
+- [Установка/Обновление/Удаление мода/Восстановление загрузки](https://github.com/ghzserg/zmod/wiki/Setup)
 
 [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a)
 
