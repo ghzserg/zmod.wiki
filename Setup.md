@@ -79,7 +79,7 @@
 
 [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a)
 
-<a href="https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a"><img src="https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/VTB.jpg" width="100" alt="QR"></a>
+[[/images/VTB.jpg]]
 
 ## Удаление - временное отключение мода
 
