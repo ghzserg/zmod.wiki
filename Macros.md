@@ -527,7 +527,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 Пример: `SAVE_ZMOD_DATA DISABLE_PRIMING=0`
 ##### CLEAR
 
-Выбрать алгоритм очистки сопла (LINE_PURGE) 
+Выбрать алгоритм очистки сопла выдавливанием (LINE_PURGE) 
 - _CLEAR1 - как в Orca, _c KAMP может поцарапать стол_
 - _CLEAR2 - c группы FF, _c KAMP может поцарапать стол_
 - _CLEAR3 - c группы FF вариант 2, _c KAMP может поцарапать стол_
