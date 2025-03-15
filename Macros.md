@@ -53,6 +53,7 @@
         - [PRECLEAR](#preclear)
         - [PRINT_LEVELING](#print_leveling)
         - [USE_KAMP](#use_kamp)
+        - [MESH_TEST](#mesh_test)
         - [FORCE_MD5](#force_md5)
         - [DISABLE_SKEW_CORRECT](#disable_skew_correct)
         - [LOAD_ZOFFSET](#load_zoffset)
@@ -513,6 +514,13 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 *Позволяет использовать KAMP при leveling с родного экрана по сети*
 
 Пример: `SAVE_ZMOD_DATA USE_KAMP=1`
+
+##### MESH_TEST
+
+Тестировать карту стола перед печатью 0-нет, 1-да (1).
+
+Пример: `SAVE_ZMOD_DATA MESH_TEST=0`
+
 ##### FORCE_MD5
 
 Проверять MD5 сумму файла, при ошибке - удалять файл. 0-не проверять, 1 - проверять (1)
