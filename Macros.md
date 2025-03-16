@@ -294,13 +294,14 @@ M104 S[nozzle_temperature_initial_layer]
 
 ### NEW_SAVE_CONFIG
 
-Вызывает SAVE_CONFIG с родного экрана. Можно использовать для перезагрузки клиппера без зависания родного экрана.
+Вызывает `SAVE_CONFIG` с родного экрана. Можно использовать для перезагрузки клиппера без зависания родного экрана.
 
 Реализация: @darksimpson
 
 Работает около минуты.
 
 Иногда  может приводить к некорректной работе родного экрана
+
 ## Калибровки
 ### BED_LEVEL_SCREWS_TUNE
 
@@ -748,7 +749,7 @@ How to fix E0017 on FlashForge 5M manually:
 Пример: `SAVE_ZMOD_DATA MIDI_ON=Pain-Shut-your-mouth.mid`
 ##### NEW_SAVE_CONFIG
 
-Использовать альтернативный NEW_SAVE_CONFIG при калибровке PID 0-нет, 1-да (0)
+Использовать альтернативный `NEW_SAVE_CONFIG` при калибровке PID 0-нет, 1-да (0)
 
 Пример: `SAVE_ZMOD_DATA NEW_SAVE_CONFIG=0`
 ##### USE_SWAP
