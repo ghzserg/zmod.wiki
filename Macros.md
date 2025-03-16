@@ -759,7 +759,7 @@ How to fix E0017 on FlashForge 5M manually:
 Пример: `SAVE_ZMOD_DATA MIDI_ON=Pain-Shut-your-mouth.mid`
 ##### NEW_SAVE_CONFIG
 
-Использовать альтернативный `NEW_SAVE_CONFIG` при калибровке PID 0-нет, 1-да (0)
+Использовать альтернативный SAVE_CONFIG(вызывает `SAVE_CONFIG` без зависания родного экрана) [NEW_SAVE_CONFIG](#new-save-config) при калибровке PID 0-нет, 1-да (0)
 
 Пример: `SAVE_ZMOD_DATA NEW_SAVE_CONFIG=0`
 ##### USE_SWAP
