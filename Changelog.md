@@ -129,8 +129,8 @@
 - Новый макрос [TEST_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#test_emmc) - Записывает SIZE Мб на EMMC и пишет скорость чтения записи.
 - Новый макрос [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#clear_emmc) - Очищает EMMC.
 - Автоматический [рестарт бота при работе по SSH](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on)
-- [Автоматическая очистка](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) видео старше 10 дней в боте.
-- Установка [нужной временной зоны](https://github.com/ghzserg/ff5m/blob/main/telegram/docker-compose.yml) в боте
+- [Автоматическая очистка](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/docker-compose.yml) видео старше 10 дней в боте.
+- Установка [нужной временной зоны](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/docker-compose.yml) в боте
 - Автоматический переход с очистки KAMP [LINE_PURGE](https://github.com/ghzserg/zmod/wiki/Macros#clear) на _CLEAR2, если объекты не найдены
 - Исправлена работа [SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#skip_zmod)
 - Обновление fluidd/mainsail теперь не требует перезагрузки
@@ -170,7 +170,7 @@
 - Асинхронный алгоритм воспроизведения MIDI файлов
 - Исправление установки
 - Исправлен SHUTDOWN из главного меню
-- Новый скрипт [addMD5.sh](https://github.com/ghzserg/ff5m/blob/main/addMD5.sh) - контроль md5 для MacOS/Linux - спасибо Alexander
+- Новый скрипт [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.sh) - контроль md5 для MacOS/Linux - спасибо Alexander
 - Новый параметр [STOP_MOTOR](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - автоматически выключать моторы после печати/отмены печати через 25 секунд.
 - Новый параметр [AUTO_REBOOT](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - автоматически перезапускать принтер через 1.5 минуты после печати.
 - Новый параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - использовать предочистку сопла в START_PRINT
