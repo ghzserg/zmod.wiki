@@ -15,6 +15,7 @@
 3. Поместить файл из папки [Родная_прошивка](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0) в корневую папку USB Flash
    - `Adventurer5M-3.1.3-2.2.3-20250107-Factory.tgz` для FF5m 
    - `Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz` для FF5m**Pro** версии 
+   - `AD5X-1.0.2-1.0.2-20250120-Factory.tgz` для AD5X
 4. Выключить принтер
 5. Вставить флешку в принтер
 6. Включить принтер
@@ -28,7 +29,8 @@
 2. Отформатировать USB Flash в FAT/FAT16/FAT32
 3. Поместить [файл](https://github.com/ghzserg/zmod/releases/) в корневую папку USB Flash.
    - для FF5M: Adventurer5M-**zmod**-\*.tgz
-   - для FF5MPro: скачайте файл для обычной версии и **переименуйте его** в Adventurer5M**Pro**-**zmod**-\*.tgz, добавив Pro в название. *вомбат*
+   - для FF5MPro: Adventurer5MPro-**zmod**-\*.tgz
+   - для AD5X: AD5X-**zmod**-\*.tgz
 4. Выключить принтер
 5. Вставить флешку в принтер
 6. Включить принтер
@@ -63,8 +65,9 @@
 Обновление через флешку:
 1. Отформатировать USB Flash в FAT/FAT16/FAT32
 2. Поместить [файл](https://github.com/ghzserg/zmod/releases/) в корневую папку USB Flash.
-   - для FF5M Adventurer5M-**zmod**-\*.tgz
-   - для FF5M**Pro** скачайте файл для обычной версии и **переименуйте его** в Adventurer5M**Pro**-**zmod**-\*.tgz, добавив Pro в название. *вомбат*
+   - для FF5M: Adventurer5M-**zmod**-\*.tgz
+   - для FF5MPro: Adventurer5MPro-**zmod**-\*.tgz
+   - для AD5X: AD5X-**zmod**-\*.tgz
 3. Выключить принтер
 4. Вставить флешку в принтер
 5. Включить принтер
