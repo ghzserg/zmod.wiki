@@ -33,7 +33,7 @@
 - Изменена цветовая схема Fluidd
 - Добавлен глобальный параметр [SAVE_MOONRAKER](https://github.com/ghzserg/zmod/wiki/Macros#save_moonraker) - разрешает использовать пользовательсткое расположение кнопок макросов
 - В AD5X работает GuppyScreen
-- D AD5X новый макрос [COLOR](https://github.com/ghzserg/zmod/wiki/Macros#color) Управление типом пластика, цветом пластика, загрузкой и выгрузкой филамента из цветных катушек.
+- В AD5X новый макрос [COLOR](https://github.com/ghzserg/zmod/wiki/Macros#color) Управление типом пластика, цветом пластика, загрузкой и выгрузкой филамента из цветных катушек.
 - Изменен алгоритм тестирования стола  перед печатью, введен новый глобальный параметр [MESH_TEST](https://github.com/ghzserg/zmod/wiki/Macros#mesh_test)
 - Исправлена ошибка [#13](https://github.com/ghzserg/zmod/issues/13) (Печать в воздухе после KAMP)
 - Исправлена ошибка [#14](https://github.com/ghzserg/zmod/issues/14) (Восстановление печати на родном экране)
