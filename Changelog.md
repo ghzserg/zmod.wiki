@@ -28,9 +28,20 @@
 
 ## История версий
 ### Версия 1.4.2
-- Доработан функционал [контроля удара  сопла о стол](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control), теперь можно [использовать паузу](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control) вместо завершения работы. Задача [#23]
-- Исправлена ошибка [#13] (печать в воздухе после KAMP)
-- Исправлена ошибка [#14] (восстановление печати на родном экране)
+- Доработан функционал [контроля удара  сопла о стол](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control), теперь можно [использовать паузу](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control) вместо завершения работы. Задача [#23](https://github.com/ghzserg/zmod/issues/23)
+- Улучшена функция проверки системы.
+- Изменена цветовая схема Fluidd
+- Добавлен глобальный параметр [SAVE_MOONRAKER](https://github.com/ghzserg/zmod/wiki/Macros#save_moonraker) - разрешает использовать пользовательсткое расположение кнопок макросов
+- В AD5X работает GuppyScreen
+- D AD5X новый макрос [COLOR](https://github.com/ghzserg/zmod/wiki/Macros#color) Управление типом пластика, цветом пластика, загрузкой и выгрузкой филамента из цветных катушек.
+- Изменен алгоритм тестирования стола  перед печатью, введен новый глобальный параметр [MESH_TEST](https://github.com/ghzserg/zmod/wiki/Macros#mesh_test)
+- Исправлена ошибка [#13](https://github.com/ghzserg/zmod/issues/13) (Печать в воздухе после KAMP)
+- Исправлена ошибка [#14](https://github.com/ghzserg/zmod/issues/14) (Восстановление печати на родном экране)
+- Исправлена ошибка [#31](https://github.com/ghzserg/zmod/issues/27) (Фризы в GuppyScreen)
+- Исправлена ошибка [#25](https://github.com/ghzserg/zmod/issues/25) (AD5X. Неправильно работает калибровка стола)
+- Исправлена ошибка [#26](https://github.com/ghzserg/zmod/issues/26) (AD5X. Нет спектрограммы ремней)
+- Исправлена ошибка [#27](https://github.com/ghzserg/zmod/issues/27) (AD5X. Ошибка инсталлятора)
+
 
 
 ### Версия 1.4.1
