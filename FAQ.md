@@ -53,7 +53,7 @@ ZMOD добавляет moonraker, fluuidd/mainsaill, GuppyScreen, альтер�
 
 ZMOD не основан на KlipperMod, и не является его развитием. При этом в ZMOD используются некоторые макросы и скрипты из KlipperMod, а также использовались наработки из KlipperMod. Но не стоит ожидать от ZMOD поведения аналогичного KlipperMod.
 
-*ZMOD бинарно не совместим к KlipperMod.*
+**ZMOD бинарно не совместим к KlipperMod.**
 
 Также по умолчанию:
 - [Отключаются китайские облака](https://github.com/ghzserg/zmod/wiki/Macros#china_cloud)
