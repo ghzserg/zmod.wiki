@@ -39,9 +39,12 @@
 ### Чем ZMOD отличается от KlipperMod/родной прошивки
    
    Разница между KlipperMod и ZMOD:
-  - KlipperMod использует собственный клиппер, ZMOD использует стандартный из родной прошивки.
-  - KlipperMod может работать без экрана/KlipperScreen/GuppyScreen, ZMOD работает без экрана/с родным экраном/GuppyScreen.
-  - KlipperMod использует Moonraker-timelapse, ZMOD использует moonraker-telegram-bot на ВНЕШНЕМ хосте с поддержкой таймлапс.
+  - KlipperMod использует собственный клиппер
+  - ZMOD использует стандартный Klipper из родной прошивки
+  - KlipperMod работает с KlipperScreen/GuppyScreen и без экрана
+  - ZMOD работает с родным экраном/GuppyScreen и без экрана.
+  - KlipperMod использует Moonraker-timelapse
+  - ZMOD использует moonraker-telegram-bot на ВНЕШНЕМ хосте с поддержкой таймлапс
 
 Разная философия.
 
@@ -52,7 +55,7 @@
  
 ZMOD добавляет moonraker, fluuidd/mainsaill, GuppyScreen, альтернативную камеру, телеграм бот, построение графика шейперов, KAMP, регулировку винтов стола в родную прошивку.
 
-ZMOD не основан на KlipperMod, и не является его развитием. При этом в ZMOD используются некоторые макросы и скрипты из KlipperMod, а также использовались наработки из KlipperMod. Но не стоит ожидать от ZMOD поведения аналогичного KlipperMod.
+ZMOD НЕ основан на KlipperMod, и НЕ является его развитием. При этом в ZMOD используются некоторые макросы и скрипты из KlipperMod, а также использовались наработки из KlipperMod. Но не стоит ожидать от ZMOD поведения аналогичного KlipperMod.
 
 **ZMOD бинарно не совместим к KlipperMod.**
 
