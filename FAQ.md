@@ -39,26 +39,28 @@
 ### Чем ZMOD отличается от KlipperMod/родной прошивки
    
    Разница между KlipperMod и ZMOD:
-  - Klippermod использует собственный клиппер, ZMOD использует стандартный из родной прошивки.
-  - Klippermod может работать без экрана/KlipperScreen/GuppyScreen, ZMOD работает без экрана/с родным экраном/GuppyScreen.
-  - Klippermod использует Moonraker-timelapse, ZMOD использует moonraker-telegram-bot на ВНЕШНЕМ хосте с поддержкой таймлапс.
+  - KlipperMod использует собственный клиппер, ZMOD использует стандартный из родной прошивки.
+  - KlipperMod может работать без экрана/KlipperScreen/GuppyScreen, ZMOD работает без экрана/с родным экраном/GuppyScreen.
+  - KlipperMod использует Moonraker-timelapse, ZMOD использует moonraker-telegram-bot на ВНЕШНЕМ хосте с поддержкой таймлапс.
 
 Разная философия.
 
-Klippermod - по сути альтернативная реализация прошивки, ZMOD минимальное вмешательство в родную прошивку. Все функции родной прошивки сохранены.
+KlipperMod - по сути альтернативная реализация прошивки, ZMOD минимальное вмешательство в родную прошивку. Все функции родной прошивки сохранены.
 
 Именно по этому, в ZMOD не будет G17, G18, G19 - хотя  это просто. Не будет обновлений родного клиппера, не будет переименований или изменений стандартных макросов, настроек, названия пинов и т.д.
  
 ZMOD добавляет moonraker, fluuidd/mainsaill, GuppyScreen, альтернативную камеру, телеграм бот, построение графика шейперов, KAMP, регулировку винтов стола в родную прошивку.
 
+ZMOD не основан на KlipperMod, и не является его развитием. При этом в ZMOD используются некоторые макросы и скрипты из KlipperMod, а также использовались наработки из KlipperMod. Но не стоит ожидать от ZMOD поведения аналогичного KlipperMod.
+
 Также по умолчанию:
 - [Отключаются китайские облака](https://github.com/ghzserg/zmod/wiki/Macros#china_cloud)
 - [Выполняется FIX ошибки E0017](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017)
-- Исправляет работу вентиляторов обдува драйверов. Они автоматически включаются при работе моторов. На родной прошивке - только при печати.
+- Исправлена работа вентиляторов обдува драйверов. Они автоматически включаются при работе моторов. На родной прошивке - только при печати.
 
 #### Что есть в KlipperMod и чего нет в ZMOD:
-- [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера. В zmod вместо KlipperScreen родной экран.
-- [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в zmod используется Телеграм бот
+- [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера. В ZMOD вместо KlipperScreen родной экран.
+- [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в ZMOD используется Телеграм бот
 - Настройка сети через [iwd](https://iwd.wiki.kernel.org/) - в zmod настройка сети через родной экран.
 - Автоматическое подключение USB-Flash. В zmod работа с флэшками возможна только через родной экран. Запросов на реализацию работы с флэшками без экрана не поступало.
 
