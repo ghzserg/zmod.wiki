@@ -5,6 +5,4 @@
 - [Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros)
 - [Установка/Обновление/Удаление мода/Восстановление загрузки](https://github.com/ghzserg/zmod/wiki/Setup)
 
-[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a)
-
-[[/images/VTB.jpg]]
+[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=0efce2b8-c321-4cb1-a6f9-5b7a9d34e34f)
