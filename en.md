@@ -1,24 +1,23 @@
 ## Version History  
-[Changelog](https://github.com/ghzserg/zmod/wiki/en/Changelog)  
+[Version History](https://github.com/ghzserg/zmod/wiki/Changelog_en)  
 
 ## Frequently Asked Questions  
-[Must-read](https://github.com/ghzserg/zmod/wiki/en/FAQ)  
+[Must-read](https://github.com/ghzserg/zmod/wiki/FAQ_en)  
 
-## Recommendations for Printer Stability  
-[Read if something isn’t working](https://github.com/ghzserg/zmod/wiki/en/Recomendations)  
+## Recommendations for Improving Printer Stability  
+[Read if something isn’t working](https://github.com/ghzserg/zmod/wiki/Recomendations)  
 
 ## Macro List  
 All functionality works through macros.  
 
-[Macro List](https://github.com/ghzserg/zmod/wiki/en/Macros)  
+[Macro List](https://github.com/ghzserg/zmod/wiki/Macros_en)  
 
-## Installation/Update/Removal/Restoration of the Mod  
-[Installation/Update/Removal Guide](https://github.com/ghzserg/zmod/wiki/en/Setup)  
+## Installation/Update/Removal of the Mod/Restoring Bootloader  
+[Installation/Update/Removal of the Mod](https://github.com/ghzserg/zmod/wiki/Setup_en)  
 
----
-
-**Key changes:**  
-- All `wiki/` links replaced with `wiki/en/`.  
-- Markdown formatting preserved (headers, links, lists).  
-- Section titles translated accurately while retaining context.  
-- Added clarifications for consistency (e.g., "Restoration" in the last section).
+---  
+**Changes applied:**  
+- All specified `wiki/...` links replaced with `wiki/..._en`.  
+- Formatting (headers, links, line breaks) preserved.  
+- Translated section titles while retaining context.  
+- Adjusted phrasing for clarity (e.g., "Восстановление загрузки" → "Restoring Bootloader").
