@@ -262,133 +262,6 @@ Example:
 ```  
 SAVE_ZMOD_DATA CLOSE_DIALOGS=2  
 ```  
-
----
-
-### SHUTDOWN  
-Power off the printer.  
-
-### REMOVE_ZMOD  
-Uninstall ZMOD.  
-
-### SKIP_ZMOD  
-Reboot without starting Moonraker/Fluidd.  
-
----
-
-### DISPLAY_ON  
-Enable native screen.  
-
-### DISPLAY_OFF  
-Disable native screen (saves RAM).  
-
----
-
-### MEM  
-Show memory usage.  
-
-### TEST_EMMC  
-Test EMMC/USB/SWAP performance.  
-
-### CLEAR_EMMC  
-Clear logs/GCODE.  
-
----
-
-### DATE_GET  
-Show current time.  
-
-### DATE_SET  
-Set system time.  
-
----
-
-### WEB  
-Switch between Fluidd and Mainsail.  
-
-### SET_TIMEZONE  
-Configure timezone.  
-
----
-
-### TAR_CONFIG  
-Backup logs and configs.  
-
-### ZFLASH  
-Update ZMOD via USB.  
-
----
-
-### STOP_ZMOD  
-Stop Moonraker/Fluidd.  
-
-### START_ZMOD  
-Start Moonraker/Fluidd.  
-
----
-
-### CHECK_MD5  
-Validate file checksums.  
-
-### UPDATE_MCU  
-Update MCU firmware.  
-
-### CHECK_SYSTEM  
-Verify OS file integrity.  
-
----
-
-### ZSSH_ON  
-Enable SSH server.  
-- **SSH_SERVER**: SSH server IP.  
-- **SSH_PORT**: SSH port.  
-- **SSH_USER**: SSH username.  
-- **VIDEO_PORT**: Camera port.  
-- **MOON_PORT**: Moonraker port.  
-
-### ZSSH_OFF  
-Disable SSH server.  
-
-### ZSSH_RESTART  
-Restart SSH server.  
-
-### ZSSH_RELOAD  
-Reload SSH configuration.  
-
----
-
-## Telegram Bot  
-### Description  
-Remote control via Telegram.  
-
-### Bot Setup  
-1. Create a bot using [@BotFather](https://t.me/BotFather).  
-2. Note the bot token and chat ID.  
-
-### Server Deployment  
-#### One-Command Install (Debian):  
-```  
-curl -sL https://raw.githubusercontent.com/ghzserg/zmod_ff5m/1.4/telegram/install.sh | sudo bash -s
-```  
-
-#### Manual Setup:  
-1. Install Docker:  
-   ```  
-   sudo apt update && sudo apt install docker.io  
-   ```  
-2. Deploy the bot:  
-   ```  
-   git clone https://github.com/ghzserg/zmod_ff5m  
-   cd zmod_ff5m/telegram  
-   docker-compose up -d  
-   ```  
-
-#### SSH Keys  
-Add your SSH public key to `authorized_keys` on the printer.  
-
-#### Start ZSSH  
-Run `ZSSH_ON` on the printer.  
-
 ### Parameters Used During Print Start and Bed Leveling [START_PRINT]  
 #### MIDI_START  
 Play MIDI at print start (""). Use `0` to disable.  
@@ -564,6 +437,132 @@ Custom macro button layouts:
 **Example:** `SAVE_ZMOD_DATA SAVE_MOONRAKER=1`  
 
 ---
+
+---
+
+### SHUTDOWN  
+Power off the printer.  
+
+### REMOVE_ZMOD  
+Uninstall ZMOD.  
+
+### SKIP_ZMOD  
+Reboot without starting Moonraker/Fluidd.  
+
+---
+
+### DISPLAY_ON  
+Enable native screen.  
+
+### DISPLAY_OFF  
+Disable native screen (saves RAM).  
+
+---
+
+### MEM  
+Show memory usage.  
+
+### TEST_EMMC  
+Test EMMC/USB/SWAP performance.  
+
+### CLEAR_EMMC  
+Clear logs/GCODE.  
+
+---
+
+### DATE_GET  
+Show current time.  
+
+### DATE_SET  
+Set system time.  
+
+---
+
+### WEB  
+Switch between Fluidd and Mainsail.  
+
+### SET_TIMEZONE  
+Configure timezone.  
+
+---
+
+### TAR_CONFIG  
+Backup logs and configs.  
+
+### ZFLASH  
+Update ZMOD via USB.  
+
+---
+
+### STOP_ZMOD  
+Stop Moonraker/Fluidd.  
+
+### START_ZMOD  
+Start Moonraker/Fluidd.  
+
+---
+
+### CHECK_MD5  
+Validate file checksums.  
+
+### UPDATE_MCU  
+Update MCU firmware.  
+
+### CHECK_SYSTEM  
+Verify OS file integrity.  
+
+---
+
+### ZSSH_ON  
+Enable SSH server.  
+- **SSH_SERVER**: SSH server IP.  
+- **SSH_PORT**: SSH port.  
+- **SSH_USER**: SSH username.  
+- **VIDEO_PORT**: Camera port.  
+- **MOON_PORT**: Moonraker port.  
+
+### ZSSH_OFF  
+Disable SSH server.  
+
+### ZSSH_RESTART  
+Restart SSH server.  
+
+### ZSSH_RELOAD  
+Reload SSH configuration.  
+
+---
+
+## Telegram Bot  
+### Description  
+Remote control via Telegram.  
+
+### Bot Setup  
+1. Create a bot using [@BotFather](https://t.me/BotFather).  
+2. Note the bot token and chat ID.  
+
+### Server Deployment  
+#### One-Command Install (Debian):  
+```  
+curl -sL https://raw.githubusercontent.com/ghzserg/zmod_ff5m/1.4/telegram/install.sh | sudo bash -s
+```  
+
+#### Manual Setup:  
+1. Install Docker:  
+   ```  
+   sudo apt update && sudo apt install docker.io  
+   ```  
+2. Deploy the bot:  
+   ```  
+   git clone https://github.com/ghzserg/zmod_ff5m  
+   cd zmod_ff5m/telegram  
+   docker-compose up -d  
+   ```  
+
+#### SSH Keys  
+Add your SSH public key to `authorized_keys` on the printer.  
+
+#### Start ZSSH  
+Run `ZSSH_ON` on the printer.  
 
 ### SHUTDOWN  
 Power off the printer.  
