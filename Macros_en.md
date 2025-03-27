@@ -629,40 +629,91 @@ Reload SSH config (called automatically during prints).
 ---
 
 ## Telegram Bot  
-### Setup  
-1. Create a bot via [@BotFather](https://t.me/BotFather).  
-2. Deploy the bot on a remote server using [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/docker-compose.yml).  
-3. Add SSH keys from `mod_data/ssh.pub.txt` to the server's `~/.ssh/authorized_keys`.  
-4. Run `ZSSH_ON` with your server details.  
-
-**One-command install (Debian):**  
-```bash
-bash <(wget -qO- https://github.com/ghzserg/zmod_ff5m/raw/main/telegram/telegram.sh)
-```  
-
-[Full bot configuration guide](https://github.com/nlef/moonraker-telegram-bot/wiki)  
-## Telegram Bot  
 ### Description  
-Remote control via Telegram.  
+Due to the printer's limited hardware resources (slow CPU and low RAM), running moonraker-telegram-bot directly on the printer is impractical. Instead, the bot is deployed on an external server.  
 
-### Bot Setup  
-1. Create a bot using [@BotFather](https://t.me/BotFather).  
-2. Note the bot token and chat ID.  
+**Requirements:**  
+- A server (physical/virtual) accessible via SSH from the printer.  
+
+**Automatic SSH Key Generation:**  
+ZMOD automatically creates SSH keys for passwordless authentication:  
+- Public key: `/mod_data/ssh.pub.txt` → Add to server's `~/.ssh/authorized_keys`.  
+- Private key: `/mod_data/ssh.key` → Used by the printer for SSH connections.  
+
+**Setup via Macro:**  
+Use the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#zssh_on) macro with these parameters:  
+- `SSH_SERVER`: Server IP/hostname.  
+- `SSH_PORT`: SSH port (usually 22).  
+- `SSH_USER`: Server username.  
+- `VIDEO_PORT`: Camera stream port (default: 8080).  
+- `MOON_PORT`: Moonraker API port (default: 7125).  
+- `REMOTE_RUN`: Command to execute on the server (e.g., `./ff5m.sh bot1`).  
+
+**Note:** SSH consumes ~300KB of memory. If the printer and server are on the same LAN, SSH tunneling is optional. Configure directly via [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/telegram.conf) (located in `mod/telegram/` on the printer).  
+
+---
+
+### Bot Registration  
+1. Visit [@BotFather](https://t.me/BotFather) on Telegram.  
+2. Send `/newbot`.  
+3. Choose a display name (e.g., "My Printer Bot").  
+4. Choose a bot username ending with `_bot` (e.g., `ff5msuper_bot`).  
+5. Copy the provided `bot_token` for server configuration.  
+
+---
 
 ### Server Deployment  
-#### One-Command Install (Debian):  
+#### One-Command Install (Debian)  
+Run as `root`:  
+```bash  
+bash <(wget --cache=off -qO- https://github.com/ghzserg/zmod_ff5m/raw/main/telegram/telegram.sh)  
 ```  
-curl -sL https://raw.githubusercontent.com/ghzserg/zmod_ff5m/1.4/telegram/install.sh | sudo bash -s
-```  
+**Script Actions:**  
+1. Installs Docker.  
+2. Downloads `docker-compose.yml` and `telegram.conf`.  
+3. Creates `tbot` user.  
+4. Guides through bot setup (requires `bot_token` and `chat_id`).  
+5. Installs [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/ff5m.sh).  
 
-#### Manual Setup:  
+*Manually add the SSH public key from `mod_data/ssh.pub.txt` to the server.*  
+
+#### Manual Setup  
 1. Install Docker:  
+   ```bash  
+   apt update && apt install docker.io docker-compose -y  
    ```  
-   sudo apt update && sudo apt install docker.io  
+2. Create bot directory:  
+   ```bash  
+   mkdir bot1 && cd bot1  
    ```  
-2. Deploy the bot:  
-   ```  
-   git clone https://github.com/ghzserg/zmod_ff5m  
-   cd zmod_ff5m/telegram  
+3. Add [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/docker-compose.yml) and [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/telegram.conf).  
+4. Configure `telegram.conf` with your `bot_token` and `chat_id`.  
+5. Start the bot:  
+   ```bash  
    docker-compose up -d  
    ```  
+6. Create a dedicated user:  
+   ```bash  
+   useradd tbot && usermod -aG docker tbot  
+   ```  
+
+#### SSH Key Configuration  
+1. Switch to `tbot` user:  
+   ```bash  
+   su - tbot  
+   ```  
+2. Add public key:  
+   ```bash  
+   mkdir -p .ssh  
+   echo "PASTE_PUBLIC_KEY_HERE" > .ssh/authorized_keys  
+   ```  
+
+---
+
+### Printer Configuration  
+Run the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#zssh_on) macro on the printer with your server details. SSH tunnels automatically restart 3 minutes after reboots.  
+
+**Example:**  
+```  
+ZSSH_ON SSH_SERVER=192.168.1.100 SSH_USER=tbot VIDEO_PORT=8080 MOON_PORT=7125 REMOTE_RUN="./ff5m.sh bot1"  
+```  
