@@ -5,7 +5,7 @@
 [Must-read](https://github.com/ghzserg/zmod/wiki/FAQ_en)  
 
 ## Recommendations for Improving Printer Stability  
-[Read if something isn’t working](https://github.com/ghzserg/zmod/wiki/Recomendations)  
+[Read if something isn’t working](https://github.com/ghzserg/zmod/wiki/Recomendations_en)  
 
 ## Macro List  
 All functionality works through macros.  
