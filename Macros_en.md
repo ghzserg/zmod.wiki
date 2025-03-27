@@ -531,33 +531,6 @@ Restart SSH server.
 Reload SSH configuration.  
 
 ---
-
-## Telegram Bot  
-### Description  
-Remote control via Telegram.  
-
-### Bot Setup  
-1. Create a bot using [@BotFather](https://t.me/BotFather).  
-2. Note the bot token and chat ID.  
-
-### Server Deployment  
-#### One-Command Install (Debian):  
-```  
-curl -sL https://raw.githubusercontent.com/ghzserg/zmod_ff5m/1.4/telegram/install.sh | sudo bash -s
-```  
-
-#### Manual Setup:  
-1. Install Docker:  
-   ```  
-   sudo apt update && sudo apt install docker.io  
-   ```  
-2. Deploy the bot:  
-   ```  
-   git clone https://github.com/ghzserg/zmod_ff5m  
-   cd zmod_ff5m/telegram  
-   docker-compose up -d  
-   ```  
-
 #### SSH Keys  
 Add your SSH public key to `authorized_keys` on the printer.  
 
@@ -668,3 +641,28 @@ bash <(wget -qO- https://github.com/ghzserg/zmod_ff5m/raw/main/telegram/telegram
 ```  
 
 [Full bot configuration guide](https://github.com/nlef/moonraker-telegram-bot/wiki)  
+## Telegram Bot  
+### Description  
+Remote control via Telegram.  
+
+### Bot Setup  
+1. Create a bot using [@BotFather](https://t.me/BotFather).  
+2. Note the bot token and chat ID.  
+
+### Server Deployment  
+#### One-Command Install (Debian):  
+```  
+curl -sL https://raw.githubusercontent.com/ghzserg/zmod_ff5m/1.4/telegram/install.sh | sudo bash -s
+```  
+
+#### Manual Setup:  
+1. Install Docker:  
+   ```  
+   sudo apt update && sudo apt install docker.io  
+   ```  
+2. Deploy the bot:  
+   ```  
+   git clone https://github.com/ghzserg/zmod_ff5m  
+   cd zmod_ff5m/telegram  
+   docker-compose up -d  
+   ```  
