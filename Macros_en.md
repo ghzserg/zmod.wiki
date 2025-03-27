@@ -389,3 +389,283 @@ Add your SSH public key to `authorized_keys` on the printer.
 #### Start ZSSH  
 Run `ZSSH_ON` on the printer.  
 
+### Parameters Used During Print Start and Bed Leveling [START_PRINT]  
+#### MIDI_START  
+Play MIDI at print start (""). Use `0` to disable.  
+**Example:** `SAVE_ZMOD_DATA MIDI_START=Pain-Shut-your-mouth.mid`  
+
+#### PRECLEAR  
+Enable nozzle pre-cleaning in [CLEAR_NOZZLE](#clear_nozzle).  
+- `0` = Disabled (default)  
+- `1` = Enabled  
+**Example:** `SAVE_ZMOD_DATA PRECLEAR=0`  
+
+#### PRINT_LEVELING  
+Always build a bed mesh before printing (using the native screen if enabled).  
+- `0` = Disabled (default)  
+- `1` = Enabled  
+*To use native screen bed leveling, enable "Local Network Only" in printer settings:  
+`Settings` → `WiFi icon` → `Network Mode` → Toggle "Local Network Only`.*  
+**Example:** `SAVE_ZMOD_DATA PRINT_LEVELING=1`  
+
+#### USE_KAMP  
+Use adaptive bed mesh (KAMP) instead of full mesh where possible.  
+- `0` = Disabled (default)  
+- `1` = Enabled  
+*Recommended to set `SAVE_ZMOD_DATA CLEAR=LINE_PURGE` to use the purge area for mesh calibration.*  
+**Example:** `SAVE_ZMOD_DATA USE_KAMP=1`  
+
+#### MESH_TEST  
+Test bed mesh before printing.  
+- `0` = Disabled  
+- `1` = Enabled (default)  
+Probes the bed to verify the loaded mesh matches the physical setup. Triggers a warning if deviations exceed ±0.21mm.  
+**Example:** `SAVE_ZMOD_DATA MESH_TEST=0`  
+
+#### FORCE_MD5  
+Validate file integrity using MD5 checksums. Corrupted files are deleted.  
+- `0` = Disabled  
+- `1` = Enabled (default)  
+*Add [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.bat) (Windows) or [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.sh) (Linux) to post-processing scripts in your slicer.*  
+**Example:** `SAVE_ZMOD_DATA FORCE_MD5=1`  
+
+#### DISABLE_SKEW_CORRECT  
+Disable skew correction.  
+- `0` = Load `skew_profile` (default)  
+- `1` = Disabled  
+[Learn more](https://www.klipper3d.org/Skew_Correction.html)  
+**Example:** `SAVE_ZMOD_DATA DISABLE_SKEW_CORRECT=1`  
+
+#### LOAD_ZOFFSET  
+Load saved Z-offset from `SET_GCODE_OFFSET`.  
+- `0` = Disabled  
+- `1` = Enabled (default)  
+[How Z-offset works](https://github.com/ghzserg/zmod/wiki/FAQ_en#how-does-z-offset-work)  
+**Example:** `SAVE_ZMOD_DATA LOAD_ZOFFSET=0`  
+
+#### DISABLE_PRIMING  
+Disable nozzle priming extrusion.  
+- `0` = Enabled (default)  
+- `1` = Disabled  
+**Example:** `SAVE_ZMOD_DATA DISABLE_PRIMING=0`  
+
+#### CLEAR  
+Select nozzle purge method:  
+- `_CLEAR1`: Orca-style (may scratch bed with KAMP)  
+- `_CLEAR2`: FF group variant 1 (may scratch bed)  
+- `_CLEAR3`: FF group variant 2 (may scratch bed)  
+- `_CLEAR4`: Top-right to bottom-left wipe  
+- `_CLEAR_TRAP`: Brush-assisted wipe (top-right)  
+- `LINE_PURGE`: KAMP purge (default)  
+*Custom purge macros can be added to `mod_data/user.cfg`.*  
+**Example:** `SAVE_ZMOD_DATA CLEAR=LINE_PURGE`  
+
+---
+
+### Parameters Used During Print End/Cancel [END_PRINT]  
+#### MIDI_END  
+Play MIDI at print end (""). Use `0` to disable.  
+**Example:** `SAVE_ZMOD_DATA MIDI_END=Pain-Shut-your-mouth.mid`  
+
+#### CLOSE_DIALOGS  
+Auto-close print completion dialogs.  
+- `0` = Disabled (default)  
+- `1` = Slow close  
+- `2` = Fast close  
+*Enable "Local Network Only" for fast closing.*  
+**Example:** `SAVE_ZMOD_DATA CLOSE_DIALOGS=2`  
+
+#### STOP_MOTOR  
+Disable motors 25 seconds after print/cancel.  
+- `0` = Disabled  
+- `1` = Enabled (default)  
+**Example:** `SAVE_ZMOD_DATA STOP_MOTOR=1`  
+
+#### AUTO_REBOOT  
+Auto-reboot after print:  
+- `0` = Disabled (default)  
+- `1` = Full reboot (`REBOOT`)  
+- `2` = Firmware restart (`FIRMWARE_RESTART` for headless mode)  
+**Example:** `SAVE_ZMOD_DATA AUTO_REBOOT=0`  
+
+---
+
+### System-Wide Parameters  
+#### MOTION_SENSOR  
+Use [filament motion sensor](https://aliexpress.ru/item/1005007480443587.html) instead of filament runout sensor.  
+- `0` = Disabled (default)  
+- `1` = Enabled  
+*Disable native filament sensor on the screen.*  
+**Example:** `SAVE_ZMOD_DATA MOTION_SENSOR=1`  
+
+#### FIX_SCV  
+Correct [square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer) in shaper graphs.  
+- `0` = Stock value (`5`, default)  
+- `1` = Use value from `mod_data/user.cfg`  
+*Recommended: Add `square_corner_velocity: 9` to `mod_data/user.cfg` for better print quality.*  
+**Example:** `SAVE_ZMOD_DATA FIX_SCV=1`  
+
+#### FIX_E0011  
+**Experimental** - Fix "Communication timeout" errors by increasing `TRSYNC_TIMEOUT` from 0.025s to 0.05s.  
+- `0` = Disabled (stock)  
+- `1` = Enabled  
+**Example:** `SAVE_ZMOD_DATA FIX_E0011=1`  
+
+#### FIX_E0017  
+Fix "LOOKAHEAD_FLUSH_TIME" errors by reducing it from 0.5s to 0.15s.  
+- `0` = Stock value  
+- `1` = 0.15s (default)  
+**Example:** `SAVE_ZMOD_DATA FIX_E0017=1`  
+
+#### LED  
+LED brightness at startup (50%).  
+**Example:** `SAVE_ZMOD_DATA LED=50`  
+
+#### MIDI_ON  
+Play MIDI at printer startup (""). Use `0` to disable.  
+**Example:** `SAVE_ZMOD_DATA MIDI_ON=Pain-Shut-your-mouth.mid`  
+
+#### NEW_SAVE_CONFIG  
+Use non-freezing `SAVE_CONFIG` for PID calibration.  
+- `0` = Disabled (default)  
+- `1` = Enabled  
+**Example:** `SAVE_ZMOD_DATA NEW_SAVE_CONFIG=0`  
+
+#### USE_SWAP  
+Enable swap memory:  
+- `0` = Disabled (requires 256MB RAM)  
+- `1` = Use EMMC (default)  
+- `2` = Prefer USB flash  
+**Example:** `SAVE_ZMOD_DATA USE_SWAP=1`  
+
+#### CHINA_CLOUD  
+Enable Chinese cloud services.  
+- `0` = Disabled (default)  
+- `1` = Enabled  
+*Disabling blocks firmware updates.*  
+**Example:** `SAVE_ZMOD_DATA CHINA_CLOUD=0`  
+
+#### NICE  
+Set Klipper process priority (1-40, higher = more resources). Default: `20`.  
+**Example:** `SAVE_ZMOD_DATA NICE=20`  
+
+#### DISPLAY_OFF_TIMEOUT  
+Native screen timeout in headless mode (seconds). Default: `180`.  
+**Example:** `SAVE_ZMOD_DATA DISPLAY_OFF_TIMEOUT=120`  
+
+#### PRO_POWEROFF_TIMEOUT  
+Auto-poweroff timer for FF5M Pro (minutes). `0` = Disabled.  
+**Example:** `SAVE_ZMOD_DATA PRO_POWEROFF_TIMEOUT=10`  
+
+#### SAVE_MOONRAKER  
+Custom macro button layouts:  
+- `0` = Use ZMOD defaults (default)  
+- `1` = Allow user-defined layouts  
+**Example:** `SAVE_ZMOD_DATA SAVE_MOONRAKER=1`  
+
+---
+
+### SHUTDOWN  
+Power off the printer.  
+
+### REMOVE_ZMOD  
+Uninstall ZMOD.  
+- `FULL=0`: Keep `/opt/config/mod_data` (default).  
+- `FULL=1`: Delete all configs.  
+
+### SKIP_ZMOD  
+Reboot into stock firmware (disables ZMOD services).  
+
+### DISPLAY_ON  
+Enable native screen and reboot.  
+
+### DISPLAY_OFF  
+Disable native screen to save RAM.  
+- `GUPPY=0`: Disable GuppyScreen.  
+- `GUPPY=1`: Enable GuppyScreen (default).  
+
+### MEM  
+Show memory usage.  
+
+### TEST_EMMC  
+Test storage performance.  
+- `SIZE`: Data size in MB (100).  
+- `SYNC`: Sync mode (1 = enabled).  
+- `FLASH`: Test target (`0`=EMMC, `1`=USB, `2`=RAM).  
+- `RANDOM`: Use random data (`0`=off).  
+
+### CLEAR_EMMC  
+Clear logs/files.  
+- `LOG=1`: Clear logs (default).  
+- `ANY=1`: Clear all non-log files.  
+
+### DATE_GET  
+Show current time.  
+
+### DATE_SET  
+Set system time (format: `YYYY.MM.DD-HH:MM:SS`).  
+**Example:** `DATE_SET DT=2024.01.01-00:00:00`  
+
+### WEB  
+Switch between Fluidd and Mainsail.  
+
+### SET_TIMEZONE  
+Set timezone.  
+**Example:** `SET_TIMEZONE ZONE=Asia/Yekaterinburg`  
+
+### TAR_CONFIG  
+Backup configs to `mod_data/config.tar`.  
+
+### ZFLASH  
+Update ZMOD via USB.  
+
+### STOP_ZMOD  
+Stop Moonraker/Fluidd services.  
+
+### START_ZMOD  
+Restart Moonraker/Fluidd.  
+
+### CHECK_MD5  
+Validate G-code MD5 checksums.  
+- `DELETE=yes`: Delete corrupted files.  
+
+### UPDATE_MCU  
+**Experimental** - Update MCU firmware (Klipper v12).  
+
+### CHECK_SYSTEM  
+Verify OS file integrity.  
+- `RESTORE=1`: Auto-repair files.  
+
+### ZSSH_ON  
+Enable SSH tunneling to remote server.  
+- `SSH_SERVER`: Server IP/hostname.  
+- `SSH_PORT`: SSH port (22).  
+- `SSH_USER`: Remote username.  
+- `VIDEO_PORT`: Camera port (8080).  
+- `MOON_PORT`: Moonraker port (7125).  
+- `REMOTE_RUN`: Command to execute on server (e.g., `./ff5m.sh bot1`).  
+
+### ZSSH_OFF  
+Disable SSH tunneling.  
+
+### ZSSH_RESTART  
+Restart SSH tunnel.  
+
+### ZSSH_RELOAD  
+Reload SSH config (called automatically during prints).  
+
+---
+
+## Telegram Bot  
+### Setup  
+1. Create a bot via [@BotFather](https://t.me/BotFather).  
+2. Deploy the bot on a remote server using [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/docker-compose.yml).  
+3. Add SSH keys from `mod_data/ssh.pub.txt` to the server's `~/.ssh/authorized_keys`.  
+4. Run `ZSSH_ON` with your server details.  
+
+**One-command install (Debian):**  
+```bash
+bash <(wget -qO- https://github.com/ghzserg/zmod_ff5m/raw/main/telegram/telegram.sh)
+```  
+
+[Full bot configuration guide](https://github.com/nlef/moonraker-telegram-bot/wiki)  
