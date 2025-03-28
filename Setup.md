@@ -91,9 +91,7 @@
 
 ## Помочь разработке
 
-[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=f274b4b2-cc14-4164-ae60-ca0f7c384f0a)
-
-[[/images/VTB.jpg]]
+[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=0efce2b8-c321-4cb1-a6f9-5b7a9d34e34f)
 
 ## Удаление - временное отключение мода
 
