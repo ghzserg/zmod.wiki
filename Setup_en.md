@@ -19,7 +19,7 @@
    - `Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz` for FF5M **Pro**  
    - `AD5X-1.0.2-1.0.2-20250120-Factory.tgz` for AD5X  
 4. Power off the printer.  
-5. Insert the USB drive.  
+5. Insert the usb drive into printer usb port.  
 6. Power on the printer.  
 7. Wait for the stock firmware installation to complete.  
 8. Configure Wi-Fi *new beaver*  
