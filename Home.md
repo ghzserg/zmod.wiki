@@ -1,3 +1,5 @@
+[На русском](https://github.com/ghzserg/zmod/wiki/Home_ru)
+
 ## Version History  
 [Version History](https://github.com/ghzserg/zmod/wiki/Changelog_en)  
 
