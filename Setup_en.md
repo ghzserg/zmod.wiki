@@ -32,9 +32,9 @@
 1. **[Restore the printer to factory settings](https://github.com/ghzserg/zmod/wiki/Setup_en#restoring-printer-to-factory-settings-required-for-mod-installation).**  
 2. Format a USB drive to FAT/FAT16/FAT32.  
 3. Copy the [mod file](https://github.com/ghzserg/zmod/releases/) to the USB root directory:  
-   - For FF5M: `Adventurer5M-**zmod**-*.tgz`  
-   - For FF5M Pro: `Adventurer5MPro-**zmod**-*.tgz`  
-   - For AD5X: `AD5X-**zmod**-*.tgz`  
+   - For FF5M: Adventurer5M-**zmod**-*.tgz  
+   - For FF5M Pro: Adventurer5MPro-**zmod**-\*.tgz  
+   - For AD5X: AD5X-**zmod**-*.tgz  
 4. Power off the printer.  
 5. Insert the USB drive.  
 6. Power on the printer.  
