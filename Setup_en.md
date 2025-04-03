@@ -14,7 +14,7 @@
 0. [Uninstall KlipperMod](https://github.com/xblax/flashforge_ad5m_klipper_mod/blob/master/docs/UNINSTALL.md) if previously installed.  
 1. Reset the printer to default settings.  
 2. Format a USB drive to FAT/FAT16/FAT32.  
-3. Copy the appropriate file from the [Stock_Firmware](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0) folder to the USB root directory:  
+3. Copy the appropriate file from the [Native firmware](https://github.com/ghzserg/zmod/releases/tag/R) to the USB root directory:  
    - `Adventurer5M-3.1.3-2.2.3-20250107-Factory.tgz` for FF5M  
    - `Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz` for FF5M **Pro**  
    - `AD5X-1.0.2-1.0.2-20250120-Factory.tgz` for AD5X  
