@@ -401,16 +401,93 @@ Correct [square_corner_velocity](https://www.klipper3d.org/Config_Reference.html
 **Example:** `SAVE_ZMOD_DATA FIX_SCV=1`  
 
 #### FIX_E0011  
-**Experimental** - Fix "Communication timeout" errors by increasing `TRSYNC_TIMEOUT` from 0.025s to 0.05s.  
-- `0` = Disabled (stock)  
-- `1` = Enabled  
-**Example:** `SAVE_ZMOD_DATA FIX_E0011=1`  
+**This is an experimental parameter**  
+
+**Global causes of E0011 error:**  
+- Host did not respond within allotted time (0.025 sec)  
+- MCU did not respond within allotted time (0.025 sec)  
+
+**Specific causes:**  
+- Frozen Nations MCU mainboard or eboard (`Lost communication with MCU 'mcu'`).  
+  **Fix:** Reboot. Replace mainboard (`mcu`) or extruder board (`eboard`).  
+- Host processor overload (shaper calculations/graph generation).  
+- EMMC overload (git operations, backups, large file uploads during printing).  
+- Insufficient RAM. **Fix:** Re-solder CPU and upgrade RAM to 256 MB.  
+- Damaged extruder cable. **Fix:** Replace/adjust cable.  
+- Extruder head board connector issues. **Fix:** Replace extruder board.  
+- SWAP data loading (SWAP on EMMC with 10 MB/s speed; SWAP usage during shaper generation reaches 25 MB).  
+  **Fix:** Disable SWAP if using 256 MB RAM: `SAVE_ZMOD_DATA USE_SWAP=0`.  
+- MCU firmware failure. **Fix:** Reflash MCU via [factory reset](https://github.com/ghzserg/zmod/wiki/Setup_en#restoring-printer-to-factory-settings-required-for-mod-installation) or use mod [UPDATE_MCU](#update_mcu).  
+
+**Fix E0011 and `Communication timeout during homing`:**  
+Printer reboots when changing parameter. 0=No, 1=Yes (default: 0)  
+- `0` keeps stock value: **0.025**  
+- `1` sets value to: **0.05**  
+
+Example: `SAVE_ZMOD_DATA FIX_E0011=1`  
+
+**About `Communication timeout during homing`:**  
+Occurs due to high latency between host and MCUs. Round-trip time should consistently stay below 10 ms. Short latency spikes can cause homing failures.  
+
+**TRSYNC_TIMEOUT** (Klipper parameter):  
+- Stock value: `0.025` sec (file: `/opt/klipper/klippy/mcu.py`)  
+- Patched value: `0.05` sec  
+
+**Stock firmware fix:**  
+1. Format USB as FAT32.  
+2. Save to USB flash:  
+   - **[Fix parameter](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0011/fix/flashforge_init.sh)**  
+   - **[Restore stock parameter](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0011/orig/flashforge_init.sh)**  
+3. Power off printer.  
+4. Insert USB into printer.  
+5. Power on printer (loud beeping will occur).  
+6. Wait for reboot.  
+7. Remove USB.  
+8. Reprint problematic file — E0011 should resolve.  
+
+**Manual stock firmware fix:**  
+1. Install [root](https://t.me/c/2000598629/12695/186253).  
+2. Connect via [WinSCP](https://winscp.net/eng/download.php) over SSH.  
+3. Edit `/opt/klipper/klippy/mcu.py`.  
+4. Find line: `TRSYNC_TIMEOUT = 0.025`.  
+5. Replace with: `TRSYNC_TIMEOUT = 0.05`.  
+6. Save file.  
+7. Reboot printer.  
 
 #### FIX_E0017  
-Fix "LOOKAHEAD_FLUSH_TIME" errors by reducing it from 0.5s to 0.15s.  
-- `0` = Stock value  
-- `1` = 0.15s (default)  
-**Example:** `SAVE_ZMOD_DATA FIX_E0017=1`  
+
+Fix E0017 error - printer will reboot when changing parameter. 0=No, 1=Yes (1)
+
+In file `/opt/klipper/klippy/toolhead.py`:  
+Stock parameter `LOOKAHEAD_FLUSH_TIME = 0.5`, original Klipper uses `LOOKAHEAD_FLUSH_TIME = 0.250`.  
+Our modification works well with `LOOKAHEAD_FLUSH_TIME = 0.150`
+
+- 0 sets parameter to stock value
+- 1 sets parameter to 0.150
+
+Example: `SAVE_ZMOD_DATA FIX_E0017=1`
+
+**Stock firmware fix:**  
+- Format USB as FAT32  
+- Save to USB flash:  
+  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M  
+  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro  
+- Power off printer  
+- Insert USB into printer  
+- Power on printer  
+- Printer will beep loudly  
+- Wait for automatic reboot  
+- Remove USB flash  
+- Reprint problematic file - E0017 error should be resolved
+
+**Manual stock firmware fix:**  
+- Install [root](https://t.me/c/2000598629/12695/186253)  
+- Connect via [WinSCP](https://winscp.net/eng/download.php) over SSH  
+- Edit file `/opt/klipper/klippy/toolhead.py`  
+- Find line: `LOOKAHEAD_FLUSH_TIME = 0.5`  
+- Replace with: `LOOKAHEAD_FLUSH_TIME = 0.150`  
+- Save file to printer  
+- Reboot printer  
 
 #### LED  
 LED brightness at startup (50%).  
@@ -434,11 +511,41 @@ Enable swap memory:
 **Example:** `SAVE_ZMOD_DATA USE_SWAP=1`  
 
 #### CHINA_CLOUD  
-Enable Chinese cloud services.  
-- `0` = Disabled (default)  
-- `1` = Enabled  
-*Disabling blocks firmware updates.*  
-**Example:** `SAVE_ZMOD_DATA CHINA_CLOUD=0`  
+##### CHINA_CLOUD  
+Enable Chinese cloud services: 0=No, 1=Yes (default: 0)  
+
+Example: `SAVE_ZMOD_DATA CHINA_CLOUD=0`  
+
+[Disabling Chinese clouds (recommended)](https://github.com/ghzserg/zmod/wiki/Recomendations_en#disable-chinese-cloud-services)
+
+**Important:**  
+Even if all cloud-related options are disabled via the printer interface, the device may still attempt to send photos, videos, and telemetry to Chinese servers. Setting this parameter to `0` partially blocks these manufacturer-background activities.  
+
+⚠️ **WARNING:**  
+Disabling Chinese clouds **stops automatic firmware updates**. To update stock firmware:  
+1. Re-enable cloud services: `SAVE_ZMOD_DATA CHINA_CLOUD=1`  
+2. Reboot the printer  
+3. Perform firmware update  
+
+### **Stock firmware configuration**  
+
+#### To **disable** Chinese clouds:  
+1. Format USB drive as FAT32  
+2. Download file:  
+   [flashforge_init.sh (disable cloud)](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/cloud/rem/flashforge_init.sh)  
+3. Copy the file to the USB drive  
+4. Power off the printer  
+5. Insert USB into the printer  
+6. Power on the printer  
+7. Wait for 1 reboot cycle  
+8. Remove USB drive  
+
+#### To **enable** Chinese clouds:  
+1. Format USB drive as FAT32  
+2. Download file:  
+   [flashforge_init.sh (enable cloud)](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/cloud/orig/flashforge_init.sh)  
+3. Copy the file to the USB drive  
+4. Follow steps 4-8 above  
 
 #### NICE  
 Set Klipper process priority (1-40, higher = more resources). Default: `20`.  
