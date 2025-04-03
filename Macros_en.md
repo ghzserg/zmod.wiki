@@ -217,11 +217,11 @@ When operating without the stock screen, it restarts Klipper since configuration
 
 Everything works automatically, but the following macros are also available for use in Gcode:  
 
-- ZCONTROL_ON - activate monitoring  
-- ZCONTROL_OFF - deactivate monitoring  
-- ZCONTROL_STATUS - check function status  
-- ZCONTROL_PAUSE - trigger pause on detection (pause executes only after command queue clears; avoid enabling on first layers)  
-- ZCONTROL_ABORT - trigger KLIPPER shutdown on detection  
+- `ZCONTROL_ON` - activate monitoring  
+- `ZCONTROL_OFF` - deactivate monitoring  
+- `ZCONTROL_STATUS` - check function status  
+- `ZCONTROL_PAUSE` - trigger pause on detection (pause executes only after command queue clears; avoid enabling on first layers)  
+- `ZCONTROL_ABORT` - trigger KLIPPER shutdown on detection  
 
 To enable nozzle monitoring on first layers, add `ZCONTROL_PAUSE` via the slicer at the layer where pause should replace abort.  
 
