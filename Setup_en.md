@@ -22,7 +22,7 @@
 5. Insert the usb drive into printer usb port.  
 6. Power on the printer.  
 7. Wait for the stock firmware installation to complete.  
-8. Configure Wi-Fi *new beaver*  
+8. Configure Wi-Fi or Lan *new beaver*  
 9. Install the latest printer updates.  
 
 ---
