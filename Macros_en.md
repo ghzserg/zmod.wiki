@@ -211,6 +211,8 @@ Settings persist after reboot.
 
 Set `NOZZLE_CONTROL WEIGHT=0` to disable this feature.  
 
+*Control is disabled until the first macro call.*
+
 When using the stock screen, executing the macro reboots the printer.  
 
 When operating without the stock screen, it restarts Klipper since configuration files are modified.  
