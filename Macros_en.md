@@ -571,27 +571,28 @@ Custom macro button layouts:
 
 ### SHUTDOWN  
 Power off the printer.  
+---
 
 ### REMOVE_ZMOD  
 
-Удалить zmod.  
+Remove zmod.  
 
-- **FULL**: 0 — оставить папку `/opt/config/mod_data`, 1 — удалить папку `/opt/config/mod_data` (0)  
+- **FULL**: 0 – keep the `/opt/config/mod_data` folder, 1 – delete the `/opt/config/mod_data` folder (0)  
 
-В папке `/opt/config/mod_data` хранятся настройки `zmod`, `fluidd`, `moonraker`, `mainsail`.  
+The `/opt/config/mod_data` folder stores configurations for `zmod`, `fluidd`, `moonraker`, and `mainsail`.  
 
-Она не удаляется по умолчанию, так как часто пользователи по ошибке вызывают макрос `REMOVE_ZMOD`.  
+By default, it is not deleted because users often accidentally run the `REMOVE_ZMOD` macro.  
 
 ---
 
 ### SKIP_ZMOD  
 
-Перезагрузка в оригинальную систему без запуска zmod.  
+Reboot into the original system without launching zmod.  
 
-Отключаются файлы конфигурации ZMOD, Moonraker, Fluidd.  
+Disables configuration files for ZMOD, Moonraker, and Fluidd.  
 
-Остается работать:  
-- Альтернативная камера  
+The following remain active:  
+- Alternative camera  
 - SSH
 
 ---
