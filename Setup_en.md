@@ -41,6 +41,7 @@
 7. Wait for the mod installation to complete.  
 8. Remove the USB drive.  
 9. Power cycle the printer.  
+10. Go to Fluidd/Mainsail → Settings → Software Update. Click Check Updates and install the latest ZMOD updates.
 
 ---
 
