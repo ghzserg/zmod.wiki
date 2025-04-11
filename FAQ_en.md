@@ -14,7 +14,7 @@
     - [What's the difference between using the screen and without the native screen?](#whats-the-difference-between-using-the-screen-and-without-the-native-screen)
     - [I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!](#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
     - [Strain gauge reset error](#strain-gauge-reset-error)
-    - [Can not update MCU](#can-not-update-mcu)
+    - [Can not update MCU](#cannot-update-mcu)
     - [I switched the web interface and now nothing works.](#i-switched-the-web-interface-and-now-nothing-works)
     - [I access the printer via Orca/browser and see "Welcome to Moonraker"](#i-access-the-printer-via-orcabrowser-and-see-welcome-to-moonraker)
     - [What is firmware retraction?](#what-is-firmware-retraction)
