@@ -75,7 +75,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 - [MD5 checksum](https://github.com/ghzserg/zmod/wiki/Macros_en#check_md5) for network file transfers
 - Automatic updates for `Fluidd`/`Mainsail`/`Moonraker` and ZMOD over the network
 - [COLDPULL](https://github.com/ghzserg/zmod/wiki/Macros_en#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
-- [Entware](https://github.com/ghzserg/zmod/wiki/FAQ_en#zmod-includes-entware---how-to-use-it)
+- [Entware](https://github.com/ghzserg/zmod/wiki/FAQ_en##entware-in-zmod-how-to-use-it)
 - Fixed [E0011 error](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_e0011)
 - Fixed [E0017 error](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_e0017)
 - [File/permission/symlink check and repair for the native filesystem](https://github.com/ghzserg/zmod/wiki/Macros_en#check_system)
@@ -327,6 +327,8 @@ If you switched the interface using the [WEB](https://github.com/ghzserg/zmod/wi
 ---
 
 ### Entware in ZMOD: How to Use It  
+
+**Warning! There is no Entware in AD5X**
 
 1. SSH into the printer (`root`:`root`, port `22`).  
 2. Run:  
