@@ -23,7 +23,7 @@
     - [Known issues](#known-issues)
     - [What is an alternative camera?](#what-is-an-alternative-camera)
     - [I installed the latest version, but the developer says I need to update.](#i-installed-the-latest-version-but-the-developer-says-i-need-to-update)
-    - [ZMOD includes Entware - how to use it?](#zmod-includes-entware---how-to-use-it)
+    - [ZMOD includes Entware - how to use it?](#entware-in-zmod-how-to-use-it)
     - [AD5X](#ad5x)
     - [What is a MACRO? How to run, download, and use it.](#what-is-a-macro-how-to-run-download-and-use-it)
 
