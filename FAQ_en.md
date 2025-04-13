@@ -239,6 +239,11 @@ In Fluidd: `Settings` -> `Cameras`. Create a new camera with:
 - Stream URL: `http://your_IP:8080/?action=stream`
 - Snapshot URL: `http://your_IP:8080/?action=snapshot`
 
+In versions up than `1.4.3`, you can also specify:
+- Stream type: `MJPEG stream`
+- Stream URL: `/webcam/?action=stream`
+- Snapshot URL: `/webcam/?action=snapshot`
+
 For advanced features, use [alternative camera](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on). *mole*
 
 Assign a static IP to the printer on your router.
