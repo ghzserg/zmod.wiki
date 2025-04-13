@@ -218,6 +218,21 @@ Without the screen, Z-offset from the screen isn't applied. Use [START_PRINT](ht
 
 Read [features of screenless operation](https://github.com/ghzserg/zmod?tab=readme-ov-file#screenless-version-features).
 
+### What is an alternative camera?
+
+The native camera, which is turned on from the screen, has a number of disadvantages.
+- High RAM consumption
+- Low image quality
+- Only one connection to the camera. Having opened it in the orc, you will no longer see it in the browser
+- Periodic image dumps
+
+The alternative camera uses a patch from Alexander (which reduces RAM consumption), allows you to change the resolution, fps, allow multiple connections, does not overcompress the image, is easily restarted and is configured with a [macro](https://github.com/ghzserg/zmod/wiki/Macros#camera_on). *hare*
+
+- Disable the native camera on the printer screen.
+- Call the macro [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros#camera_on)
+
+Read: [I installed a printer, and ZMOD hid my camera!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
+
 ### I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!
 
 In Fluidd: `Settings` -> `Cameras`. Create a new camera with:
