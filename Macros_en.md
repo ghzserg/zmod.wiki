@@ -10,6 +10,17 @@ It can be called from:
 ---
 
 ## Main  
+### LANG
+
+Set the language for zmod to work in.
+
+- LANG - language, en - English, ru - Russian, de - German, fr - French, it - Italian, es - Spanish (en)
+
+Example:
+```
+LANG LANG=en
+```
+
 ### START_PRINT  
 Replaces the native start G-code (if using the screen, add M140/M190 for bed temp and M109/M104 for extruder temp).  
 - **EXTRUDER_TEMP**: Extruder temperature (245).  
