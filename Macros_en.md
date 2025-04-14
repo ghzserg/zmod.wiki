@@ -459,7 +459,7 @@ Occurs due to high latency between host and MCUs. Round-trip time should consist
 8. Reprint problematic file — E0011 should resolve.  
 
 **Manual stock firmware fix:**  
-1. Install [root](https://t.me/c/2000598629/12695/186253).  
+1. Install [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root).  
 2. Connect via [WinSCP](https://winscp.net/eng/download.php) over SSH.  
 3. Edit `/opt/klipper/klippy/mcu.py`.  
 4. Find line: `TRSYNC_TIMEOUT = 0.025`.  
@@ -494,7 +494,7 @@ Example: `SAVE_ZMOD_DATA FIX_E0017=1`
 - Reprint problematic file - E0017 error should be resolved
 
 **Manual stock firmware fix:**  
-- Install [root](https://t.me/c/2000598629/12695/186253)  
+- Install [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root)  
 - Connect via [WinSCP](https://winscp.net/eng/download.php) over SSH  
 - Edit file `/opt/klipper/klippy/toolhead.py`  
 - Find line: `LOOKAHEAD_FLUSH_TIME = 0.5`  
