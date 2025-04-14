@@ -730,7 +730,7 @@ square_corner_velocity: 9
 - Напечатайте проблемный файл еще раз, ошибка E0011 больше не должна вас беспокоить.
 
 Как исправить на стоке руками:
-- Поставить [root](https://t.me/c/2000598629/12695/186253)
+- Поставить [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root)
 - Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/mcu.py` 
 - Найти в файле строчку `TRSYNC_TIMEOUT = 0.025`
 - Заменить ее на `TRSYNC_TIMEOUT = 0.05`
@@ -762,7 +762,7 @@ square_corner_velocity: 9
 - Напечатайте проблемный файл еще раз, ошибка E0017 больше не должна вас беспокоить.
 
 Как исправить на стоке в ручную:
-- Поставить [root](https://t.me/c/2000598629/12695/186253)
+- Поставить [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root)
 - Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/toolhead.py` 
 - Найти в файле строчку `LOOKAHEAD_FLUSH_TIME = 0.5`
 - Заменить ее на `LOOKAHEAD_FLUSH_TIME = 0.150`
@@ -782,7 +782,7 @@ How to fix E0017 on FlashForge 5M:
 - Print the problematic file again, the E0017 error should no longer bother you.
 
 How to fix E0017 on FlashForge 5M manually:
-- Set [root](https://t.me/c/2000598629/12695/186253)
+- Set [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root)
 - Log in via [winscp](https://winscp.net/eng/download.php) via ssh and edit the file `/opt/klipper/klippy/toolhead.py`
 - Find the line `LOOKAHEAD_FLUSH_TIME = 0.5` in the file
 - Replace it with `LOOKAHEAD_FLUSH_TIME = 0.150`
