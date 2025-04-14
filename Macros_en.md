@@ -14,7 +14,7 @@ It can be called from:
 
 Set the language for zmod to work in.
 
-- LANG - language, en - English, ru - Russian, de - German, fr - French, it - Italian, es - Spanish (en)
+- LANG - language, en - English, ru - Russian, de - German, fr - French, it - Italian, es - Spanish, zh - Chinese, ja - Japanese, ko - Korean (en)
 
 Example:
 ```
