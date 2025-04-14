@@ -403,17 +403,40 @@ Use `GET_RETRACTION` to view current settings.
 
 ### AD5X Specifics  
 
-- `CLOSE_DIALOGS` is slow — use `FAST_CLOSE_DIALOGS`.  
-- `NEW_SAVE_CONFIG` is unsupported.  
-- Sound is unavailable.  
-- Color mapping is only available in screen mode (use [COLOR](https://github.com/ghzserg/zmod/wiki/Macros_en#color) macro).  
+### AD5X
 
-**For printing via Fluidd:**  
-1. Select a file and click "Print".  
-2. Map physical spool colors to the G-code file’s colors.  
+Features of AD5X operation:
+* No Entware, therefore:
+  * Slow closing of dialogs `CLOSE_DILALOGS` does not work, use `FAST_CLOSE_DILAOGS`
+  * `NEW_SAVE_CONFIG` does not work
+* No PID calibration of the table, because the table is 220 volts and is not controlled by PID
+* No strain gauges, as a result there is no table protection (`NOZZLE_CONTROL`) and strain gauge reset (`LOAD_CELL_TARE`).
+* When activating the camera, specify VIDEO3
+* No filament presence/movement sensor available from the clipper
+* Sound does not work
+* In the mode without a native screen, it is not possible to match colors with plastic in the spools, the color control unit is not available
 
-**Note:** Orca numbers only colors used in the model. Remove unused spools to avoid confusion.  
+In the mode with a native screen, the [COLOR] macro is used to match physical spools and colors (https://github.com/ghzserg/zmod/wiki/Macros#color)
 
+To send for printing from Fluid, you just need to select the file and click "Print", then the color matching menu will open:
+
+You need to match the colors of the spools loaded into the printer with the colors from the file with gcode.
+
+**Attention!!! Orca numbers only those colors that are used in the model.**
+
+It does not matter how many types of rod you have filled in, Orca will number in order only those that are used.
+
+**It is recommended to remove unnecessary rods**, since there are some nuances.
+
+For example, you have rods with numbers 1, 2, 3, 4.
+
+You use 1 and 3, in the file they will be designated as 1 and 2.
+
+Accordingly, in the menu for selecting and comparing rods, you need to operate with those designated:
+* "In the file: 1 - In the coil..."
+* "In the File: 2 - In the coil...".
+
+Before writing a ticket that the colors are selected incorrectly, remember what you pressed.
 ---
 
 ### How to Contact Support  
