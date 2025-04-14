@@ -66,7 +66,7 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 
 #### Что есть в ZMOD и чего нет в KlipperMod:
 - Поддержка AD5X
-- Поддержка [следующих языков](https://github.com/ghzserg/zmod/wiki/Macros#lang): Английский, Немецкий, Французский, Итальянский, Испанский
+- Поддержка [следующих языков](https://github.com/ghzserg/zmod/wiki/Macros#lang): Английский, Немецкий, Французский, Итальянский, Испанский, Китайский, Японский, Корейский 
 - Работа с родным экраном
 - [Восстановление печати при сбое питания](https://github.com/ghzserg/zmod/wiki/Macros#zrestore)
 - [Автоматическая остановка печати при отрыве детали или ударе сопла о стол](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control).
