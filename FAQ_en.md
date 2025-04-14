@@ -65,7 +65,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 #### What's in ZMOD but not in KlipperMod:
 - AD5X support
-- Support for the [following languages](https://github.com/ghzserg/zmod/wiki/Macros_en#lang): English, German, French, Italian, Spanish
+- Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Macros#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
 - Native screen support
 - [Print recovery after power loss](https://github.com/ghzserg/zmod/wiki/Macros_en#zrestore)
 - [Automatic print stop on part detachment or nozzle collision](https://github.com/ghzserg/zmod/wiki/Macros_en#nozzle_control)
