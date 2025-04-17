@@ -1,6 +1,7 @@
 # Changelog  
 - [Version History](#version-history)  
-  - [Version 1.4.3](#version-143)  
+  - [Version 1.5.0](#version-150)
+  - [Version 1.4.3](#version-143)
   - [Version 1.4.2](#version-142)  
   - [Version 1.4.1](#version-141)  
   - [Version 1.4.0](#version-140)  
@@ -30,6 +31,11 @@
 ---
 
 ## Version History  
+### Version 1.5.0
+Interface language support:
+- ZMOD - English, German, French, Italian, Spanish, Chinese, Japanese, Korean
+- GuppyScreen - English, German, French, Italian, Spanish
+
 ### Version 1.4.3  
 - Automatic webcam configuration.  
 - Notification when switching web interfaces.  
