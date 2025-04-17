@@ -39,6 +39,8 @@
 
 ### Version 1.4.2  
 - Enhanced [nozzle collision detection](https://github.com/ghzserg/zmod/wiki/Macros_en#nozzle_control) with optional pause instead of shutdown. Issue [#23](https://github.com/ghzserg/zmod/issues/23).  
+> [!Note>]
+- Nozzle Control does not work on AD5X see here  [#75] (https://github.com/ghzserg/zmod/discussions/75#discussion-8196449)
 - Improved system check functionality.  
 - Updated Fluidd color scheme.  
 - Added global parameter [SAVE_MOONRAKER](https://github.com/ghzserg/zmod/wiki/Macros_en#save_moonraker) for custom macro button layouts.  
