@@ -1,4 +1,30 @@
 # FAQ
+- [FAQ](#faq)
+   - [Frequently Asked Questions](#frequently-asked-questions)
+      - [How is ZMOD different from KlipperMod/native firmware?](#how-is-zmod-different-from-klippermodnative-firmware)
+      - [What's in KlipperMod but not in ZMOD:](#whats-in-klippermod-but-not-in-zmod)
+      - [What's in ZMOD but not in KlipperMod:](#whats-in-zmod-but-not-in-klippermod)
+      - [What's in ZMOD but not in native firmware:](#whats-in-zmod-but-not-in-native-firmware)
+      - [What is a MACRO? How to Run, Download, and Use It](#what-is-a-macro-how-to-run-download-and-use-it)
+      - [I'm using the screen version. I send a file to print, but the screen shows temperature 0 0 and printing doesn't start.](#im-using-the-screen-version-i-send-a-file-to-print-but-the-screen-shows-temperature-0-0-and-printing-doesnt-start)
+      - [Do I need to change anything in the start code?](#do-i-need-to-change-anything-in-the-start-code)
+      - [How does Z-Offset work?](#how-does-z-offset-work)
+      - [What options are available for bed leveling?](#what-options-are-available-for-bed-leveling)
+         - [Via global parameters](#via-global-parameters)
+         - [By modifying the start code and START_PRINT macro](#by-modifying-the-start-code-and-start_print-macro)
+         - [Via macros and buttons in Fluidd](#via-macros-and-buttons-in-fluidd)
+      - [Why are animal names periodically mentioned in the documentation?](#why-are-animal-names-periodically-mentioned-in-the-documentation)
+      - [Where are settings stored? How to make changes to moonraker/klipper/zmod?](#where-are-settings-stored-how-to-make-changes-to-moonrakerklipperzmod)
+      - [What's the difference between using the screen and without the native screen?](#whats-the-difference-between-using-the-screen-and-without-the-native-screen)
+      - [What is an alternative camera?](#what-is-an-alternative-camera)
+      - [I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!](#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
+      - [I have 2 cameras / how to disable/turn the camera](#i-have-2-cameras-how-to-disableturn-the-camera)
+      - [Strain Gauge Reset Error](#strain-gauge-reset-error)
+      - [Known features](#known-features)
+      - [AD5X Specifics](#ad5x-specifics)
+      - [AD5X](#ad5x)
+      - [How to Contact Support](#how-to-contact-support)
+
 ## Frequently Asked Questions
 
 > [!Note]
