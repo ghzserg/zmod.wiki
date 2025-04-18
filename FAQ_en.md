@@ -482,7 +482,7 @@ Features of AD5X operation:
 * Sound does not work
 * In the mode without a native screen, it is not possible to match colors with plastic in the spools, the color control unit is not available
 
-In the mode with a native screen, the [COLOR] macro is used to match physical spools and colors (https://github.com/ghzserg/zmod/wiki/Macros#color)
+In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Macros#color) macro is used to match physical spools and colors 
 
 To send for printing from Fluid, you just need to select the file and click "Print", then the color matching menu will open:
 
