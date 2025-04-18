@@ -210,7 +210,9 @@ Belt resonance analysis.
 
 ---
 
-### NOZZLE_CONTROL  
+### NOZZLE_CONTROL
+
+*Doesn't work on AD5X*
 
 Detects part detachment or nozzle collision with the bed.  
 
