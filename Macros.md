@@ -721,8 +721,8 @@ square_corner_velocity: 9
 Как исправить на стоке:
 - Отформатируйте USB в FAT32
 - Сохраните на usb flash файл `flashforge_init.sh`:
-  - [Для исправления параметра](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0011/fix/flashforge_init.sh)
-  - [Для восстановления параметра как на стоке](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0011/orig/flashforge_init.sh)
+  - [Для исправления параметра](https://github.com/ghzserg/zmod/blob/main/Native_firmware/e0011/fix/flashforge_init.sh)
+  - [Для восстановления параметра как на стоке](https://github.com/ghzserg/zmod/blob/main/Native_firmware/e0011/orig/flashforge_init.sh)
 - Выключите принтер
 - Вставьте usb flash в принтер
 - Включите принтер
@@ -732,7 +732,7 @@ square_corner_velocity: 9
 - Напечатайте проблемный файл еще раз, ошибка E0011 больше не должна вас беспокоить.
 
 Как исправить на стоке руками:
-- Поставить [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root)
+- Поставить [root](https://github.com/ghzserg/zmod/tree/main/Native_firmware/root)
 - Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/mcu.py` 
 - Найти в файле строчку `TRSYNC_TIMEOUT = 0.025`
 - Заменить ее на `TRSYNC_TIMEOUT = 0.05`
@@ -753,8 +753,8 @@ square_corner_velocity: 9
 Как исправить на стоке:
 - Отформатируйте USB в FAT32
 - Сохраните на usb flash файл:
-  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) для FlashForge 5M
-  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) для FlashForge 5M Pro
+  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5M-e0017-4.tgz) для FlashForge 5M
+  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5MPro-e0017-4.tgz) для FlashForge 5M Pro
 - Выключите принтер
 - Вставьте usb flash в принтер
 - Включите принтер
@@ -764,7 +764,7 @@ square_corner_velocity: 9
 - Напечатайте проблемный файл еще раз, ошибка E0017 больше не должна вас беспокоить.
 
 Как исправить на стоке в ручную:
-- Поставить [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root)
+- Поставить [root](https://github.com/ghzserg/zmod/tree/main/Native_firmware/root)
 - Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/toolhead.py` 
 - Найти в файле строчку `LOOKAHEAD_FLUSH_TIME = 0.5`
 - Заменить ее на `LOOKAHEAD_FLUSH_TIME = 0.150`
@@ -774,8 +774,8 @@ square_corner_velocity: 9
 How to fix E0017 on FlashForge 5M:
 - Format USB to FAT32
 - Save the file to usb flash:
- - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M
- - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
+ - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M
+ - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
 - Turn off the printer - Insert the USB flash drive into the printer
 - Turn on the printer
 - The printer will beep loudly.
@@ -784,7 +784,7 @@ How to fix E0017 on FlashForge 5M:
 - Print the problematic file again, the E0017 error should no longer bother you.
 
 How to fix E0017 on FlashForge 5M manually:
-- Set [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root)
+- Set [root](https://github.com/ghzserg/zmod/tree/main/Native_firmware/root)
 - Log in via [winscp](https://winscp.net/eng/download.php) via ssh and edit the file `/opt/klipper/klippy/toolhead.py`
 - Find the line `LOOKAHEAD_FLUSH_TIME = 0.5` in the file
 - Replace it with `LOOKAHEAD_FLUSH_TIME = 0.150`
@@ -835,7 +835,7 @@ How to fix E0017 on FlashForge 5M manually:
 
 Для **отключения** китайских облаков на родной прошивке:
 - Отформатируйте флешку в FAT32
-- Поместите файл [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/cloud/rem/flashforge_init.sh) на эту флешку
+- Поместите файл [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/Native_firmware/cloud/rem/flashforge_init.sh) на эту флешку
 - Выключите принтер
 - Вставьте флешку в принтер
 - Включите принтер
@@ -844,7 +844,7 @@ How to fix E0017 on FlashForge 5M manually:
 
 Для **включения** китайских облаков на родной прошивке:
 - Отформатируйте флешку в FAT32
-- Поместите файл [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/cloud/orig/flashforge_init.sh) на эту флешку
+- Поместите файл [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/Native_firmware/cloud/orig/flashforge_init.sh) на эту флешку
 - Выключите принтер
 - Вставьте флешку в принтер
 - Включите принтер

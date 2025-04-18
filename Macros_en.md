@@ -451,8 +451,8 @@ Occurs due to high latency between host and MCUs. Round-trip time should consist
 **Stock firmware fix:**  
 1. Format USB as FAT32.  
 2. Save to USB flash:  
-   - **[Fix parameter](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0011/fix/flashforge_init.sh)**  
-   - **[Restore stock parameter](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0011/orig/flashforge_init.sh)**  
+   - **[Fix parameter](https://github.com/ghzserg/zmod/blob/main/Native_firmware/e0011/fix/flashforge_init.sh)**  
+   - **[Restore stock parameter](https://github.com/ghzserg/zmod/blob/main/Native_firmware/e0011/orig/flashforge_init.sh)**  
 3. Power off printer.  
 4. Insert USB into printer.  
 5. Power on printer (loud beeping will occur).  
@@ -461,7 +461,7 @@ Occurs due to high latency between host and MCUs. Round-trip time should consist
 8. Reprint problematic file — E0011 should resolve.  
 
 **Manual stock firmware fix:**  
-1. Install [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root).  
+1. Install [root](https://github.com/ghzserg/zmod/tree/main/Native_firmware/root).  
 2. Connect via [WinSCP](https://winscp.net/eng/download.php) over SSH.  
 3. Edit `/opt/klipper/klippy/mcu.py`.  
 4. Find line: `TRSYNC_TIMEOUT = 0.025`.  
@@ -485,8 +485,8 @@ Example: `SAVE_ZMOD_DATA FIX_E0017=1`
 **Stock firmware fix:**  
 - Format USB as FAT32  
 - Save to USB flash:  
-  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M  
-  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro  
+  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M  
+  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro  
 - Power off printer  
 - Insert USB into printer  
 - Power on printer  
@@ -496,7 +496,7 @@ Example: `SAVE_ZMOD_DATA FIX_E0017=1`
 - Reprint problematic file - E0017 error should be resolved
 
 **Manual stock firmware fix:**  
-- Install [root](https://github.com/ghzserg/zmod/tree/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/root)  
+- Install [root](https://github.com/ghzserg/zmod/tree/main/Native_firmware/root)  
 - Connect via [WinSCP](https://winscp.net/eng/download.php) over SSH  
 - Edit file `/opt/klipper/klippy/toolhead.py`  
 - Find line: `LOOKAHEAD_FLUSH_TIME = 0.5`  
@@ -547,7 +547,7 @@ Disabling Chinese clouds **stops automatic firmware updates**. To update stock f
 #### To **disable** Chinese clouds:  
 1. Format USB drive as FAT32  
 2. Download file:  
-   [flashforge_init.sh (disable cloud)](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/cloud/rem/flashforge_init.sh)  
+   [flashforge_init.sh (disable cloud)](https://github.com/ghzserg/zmod/blob/main/Native_firmware/cloud/rem/flashforge_init.sh)  
 3. Copy the file to the USB drive  
 4. Power off the printer  
 5. Insert USB into the printer  
@@ -558,7 +558,7 @@ Disabling Chinese clouds **stops automatic firmware updates**. To update stock f
 #### To **enable** Chinese clouds:  
 1. Format USB drive as FAT32  
 2. Download file:  
-   [flashforge_init.sh (enable cloud)](https://github.com/ghzserg/zmod/blob/main/%D0%A0%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B0/cloud/orig/flashforge_init.sh)  
+   [flashforge_init.sh (enable cloud)](https://github.com/ghzserg/zmod/blob/main/Native_firmware/cloud/orig/flashforge_init.sh)  
 3. Copy the file to the USB drive  
 4. Follow steps 4-8 above  
 
