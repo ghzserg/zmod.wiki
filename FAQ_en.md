@@ -17,8 +17,8 @@
       - [Where are settings stored? How to make changes to moonraker/klipper/zmod?](#where-are-settings-stored-how-to-make-changes-to-moonrakerklipperzmod)
       - [What's the difference between using the screen and without the native screen?](#whats-the-difference-between-using-the-screen-and-without-the-native-screen)
       - [What is an alternative camera?](#what-is-an-alternative-camera)
-      - [I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!](#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
-      - [I have 2 cameras / how to disable/turn the camera](#i-have-2-cameras-how-to-disableturn-the-camera)
+         - [I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!](#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
+         - [I have 2 cameras / how to disable/turn the camera](#i-have-2-cameras-how-to-disableturn-the-camera)
       - [Strain Gauge Reset Error](#strain-gauge-reset-error)
       - [Known features](#known-features)
       - [AD5X Specifics](#ad5x-specifics)
@@ -273,7 +273,7 @@ Read: [I installed a printer, and ZMOD hid my camera!](https://github.com/ghzser
 
 ---
 
-### I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!
+#### I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!
 
 In Fluidd: `Settings` -> `Cameras`. Create a new camera with:
 - Stream URL: `http://your_IP:8080/?action=stream`
@@ -290,7 +290,7 @@ Assign a static IP to the printer on your router.
 
 ---
 
-### I have 2 cameras / how to disable/turn the camera
+#### I have 2 cameras / how to disable/turn the camera
 
 If you do not have a camera, or you are not satisfied with the settings of the automatic camera, then you need to open a file through Fluidd / Mainsal `mod_data/user.moonraker.conf`
 `Settings`
