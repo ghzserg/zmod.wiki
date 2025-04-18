@@ -22,7 +22,7 @@
       - [Strain Gauge Reset Error](#strain-gauge-reset-error)
       - [Known features](#known-features)
       - [AD5X Specifics](#ad5x-specifics)
-      - [AD5X](#ad5x)
+         - [AD5X](#ad5x)
       - [How to Contact Support](#how-to-contact-support)
 
 ## Frequently Asked Questions
@@ -469,7 +469,7 @@ No - all settings are saved
 
 ### AD5X Specifics
 
-### AD5X
+#### AD5X
 
 Features of AD5X operation:
 * No Entware, therefore:
