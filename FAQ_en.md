@@ -2,9 +2,9 @@
 - [FAQ](#faq)
    - [Frequently Asked Questions](#frequently-asked-questions)
       - [How is ZMOD different from KlipperMod/native firmware?](#how-is-zmod-different-from-klippermodnative-firmware)
-      - [What's in KlipperMod but not in ZMOD:](#whats-in-klippermod-but-not-in-zmod)
-      - [What's in ZMOD but not in KlipperMod:](#whats-in-zmod-but-not-in-klippermod)
-      - [What's in ZMOD but not in native firmware:](#whats-in-zmod-but-not-in-native-firmware)
+         - [What's in KlipperMod but not in ZMOD:](#whats-in-klippermod-but-not-in-zmod)
+         - [What's in ZMOD but not in KlipperMod:](#whats-in-zmod-but-not-in-klippermod)
+         - [What's in ZMOD but not in native firmware:](#whats-in-zmod-but-not-in-native-firmware)
       - [What is a MACRO? How to Run, Download, and Use It](#what-is-a-macro-how-to-run-download-and-use-it)
       - [I'm using the screen version. I send a file to print, but the screen shows temperature 0 0 and printing doesn't start.](#im-using-the-screen-version-i-send-a-file-to-print-but-the-screen-shows-temperature-0-0-and-printing-doesnt-start)
       - [Do I need to change anything in the start code?](#do-i-need-to-change-anything-in-the-start-code)
@@ -60,7 +60,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 ---
 
-### What's in KlipperMod but not in ZMOD:
+#### What's in KlipperMod but not in ZMOD:
 - [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - printer screen. ZMOD uses the native screen instead.
 - [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - ZMOD uses a Telegram bot
 - Network configuration via [iwd](https://iwd.wiki.kernel.org/) - ZMOD configures the network via the native screen
@@ -68,7 +68,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 ---
 
-### What's in ZMOD but not in KlipperMod:
+#### What's in ZMOD but not in KlipperMod:
 - AD5X support
 - Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Macros_en#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
 - Native screen support
@@ -93,7 +93,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 ---
 
-### What's in ZMOD but not in native firmware:
+#### What's in ZMOD but not in native firmware:
 - Moonraker/Fluidd/Mainsail support
 - Telegram bot support
 - All features listed in the comparison with KlipperMod
