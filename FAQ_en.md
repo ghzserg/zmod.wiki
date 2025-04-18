@@ -463,7 +463,7 @@ No - all settings are saved
 
 ### Known features
 
-[Known features] (https://github.com/ghzserg/zmod#known-peculiarities)
+[Known features](https://github.com/ghzserg/zmod#known-peculiarities)
 
 ---
 
