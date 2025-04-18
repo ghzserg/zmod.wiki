@@ -62,9 +62,17 @@ Interface language support:
   - [#27](https://github.com/ghzserg/zmod/issues/27) (AD5X installer errors).  
 
 ### Version 1.4.1  
-- MD5 checks for files during installation.  
-- **Pro Version**: Fixed power button functionality.  
-- Support for non-MJPEG cameras.  
+- MD5 checks for files during installation.
+- **Pro Version**: Fixed power button functionality.
+- Support for non-MJPEG cameras.
+- Alpha support for FF5X:
+  Known features:
+  - No Entware, so NEW_SAVE_CONFIG and CLOSE_DIALOGS don't work
+  - No music playing
+  - No table PID calibration, because there is no PID
+  - When activating the camera, specify VIDEO3
+  - No strain gauges, as a result there is no table protection and strain gauge reset.
+  - No filament motion sensor accessible from the clipper
 
 ### Version 1.4.0  
 - Updated Moonraker, Fluidd, Python.  
