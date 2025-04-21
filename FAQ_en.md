@@ -248,7 +248,7 @@ Documentation is often unread, though 90% of questions are answered here. To ver
 > [!IMPORTANT]
 > Do not disable the screen unless you fully understand bed leveling, z-offset, and START_PRINT/END_PRINT macros
 
-**Disabling the screen saves RAM but changes print management (start/pause/resume/cancel/recovery). Modify start/end G-code accordingly. *elk* **
+**Disabling the screen saves RAM but changes print management (start/pause/resume/cancel/recovery). Modify start/end G-code accordingly.** *elk*
 
 Without the screen, Z-offset from the screen isn't applied. Use [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_en#start_print) parameters or global settings. [Details](https://github.com/ghzserg/zmod/wiki/FAQ_en#how-does-z-offset-work)
 
