@@ -33,13 +33,13 @@
 
 ## Version History  
 ### Version 1.5.1
-- AD5X, support for AD5X-1.0.8-1.0.5-20250418 firmware
-- AD5X, fix _LINE_PURGE
-- AD5X, support for updating the MCU IFS
-- AD5X, fix MESH_TEST
-- AD5X, fix _SMART_PARK
-- AD5X, fix driver_fan
-- AD5X, fix _HOME
+- **AD5X**: support for AD5X-1.0.8-1.0.5-20250418 firmware
+- **AD5X**: fix _LINE_PURGE
+- **AD5X**: support for updating the MCU IFS
+- **AD5X**: fix MESH_TEST
+- **AD5X**: fix _SMART_PARK
+- **AD5X**: fix driver_fan
+- **AD5X**: fix _HOME
 - Cosmetic fixes CHECK_MD5
 - Return chamber_fan to moonraker
 - Fix object exclusion
