@@ -93,6 +93,7 @@
     - [WEB](#web)
     - [SET_TIMEZONE](#set_timezone)
     - [TAR_CONFIG](#tar_config)
+    - [RESTORE_TAR_CONFIG](#restore_tar_config)
     - [ZFLASH](#zflash)
     - [STOP_ZMOD](#stop_zmod)
     - [START_ZMOD](#start_zmod)
@@ -991,6 +992,12 @@ chmod +x zfs.sh
 Сохраняет файлы конфигурации в архив. 
 
 Скачать архив можно в 'Конфигурация' -> 'mod_data' -> config.tar
+
+### RESTORE_TAR_CONFIG
+
+Восстанавливает файлы конфигурации из архива `config.tar`
+
+Загрузить архив нужно в 'Конфигурация' -> 'mod_data' -> `config.tar`
 
 ### ZFLASH
 
