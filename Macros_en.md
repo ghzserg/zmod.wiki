@@ -648,6 +648,14 @@ Configure timezone.
 ### TAR_CONFIG  
 Backup logs and configs.  
 
+### RESTORE_TAR_CONFIG
+
+Restores configuration files from the `config.tar` archive
+
+The archive must be loaded in 'Configuration' -> 'mod_data' -> `config.tar`
+
+---
+
 ### ZFLASH  
 Update ZMOD via USB.  
 
