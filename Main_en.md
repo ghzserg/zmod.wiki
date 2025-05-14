@@ -1,4 +1,7 @@
 <h1 align="center">Main</h1>
+
+*[Прочитать на русском языке](https://github.com/ghzserg/zmod/wiki/Main_ru)*
+
 A macro is a small program written in Klipper/Gcode language.
 
 It can be called from:

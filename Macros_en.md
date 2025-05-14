@@ -1,4 +1,7 @@
 <h1 align="center">ZMOD Macro List</h1>
+
+*[Прочитать на русском языке](https://github.com/ghzserg/zmod/wiki/Macros)*
+
 A macro is a small program written in Klipper/Gcode.
 
 It can be called from:
