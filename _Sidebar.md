@@ -1,4 +1,3 @@
-#English
  * [Home](https://github.com/ghzserg/zmod/wiki/Home)
  * [Install](https://github.com/ghzserg/zmod/wiki/Setup_en)
  * [FAQ](https://github.com/ghzserg/zmod/wiki/FAQ_en)
@@ -12,7 +11,6 @@
    * [Telegram](https://github.com/ghzserg/zmod/wiki/Telegram_en)
  * [Changelog](https://github.com/ghzserg/zmod/wiki/Changelog_en)
 
-#Русский
 * [Главная](https://github.com/ghzserg/zmod/wiki/Home_ru)
  * [Установка](https://github.com/ghzserg/zmod/wiki/Setup)
  * [FAQ](https://github.com/ghzserg/zmod/wiki/FAQ)
