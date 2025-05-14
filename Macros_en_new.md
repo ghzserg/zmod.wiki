@@ -244,8 +244,8 @@ It can be called from:
 <div align="center">
 
 [[/images/Back.svg]]
-[![Top]](/images/Top.svg)](#zmod-macro-list)
-[![Forward](/images/Forward.svg)](Main_en#main-macro-list)
+[[/images/Top.svg)]](#zmod-macro-list)
+[[/images/Forward.svg]](Main_en#main-macro-list)
 
 </div>
 
