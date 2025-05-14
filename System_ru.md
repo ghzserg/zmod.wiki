@@ -44,6 +44,7 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### DISPLAY_OFF
 
@@ -75,6 +76,7 @@ GuppyScreen - альтернативная реализация экрана:
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### MEM
 
@@ -85,6 +87,7 @@ GuppyScreen - альтернативная реализация экрана:
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### TEST_EMMC
 
@@ -109,6 +112,7 @@ chmod +x zfs.sh
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### CLEAR_EMMC
 
@@ -122,6 +126,7 @@ chmod +x zfs.sh
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### DATE_GET
 
@@ -132,6 +137,7 @@ chmod +x zfs.sh
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### DATE_SET
 
@@ -143,6 +149,7 @@ chmod +x zfs.sh
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### WEB
 
@@ -153,6 +160,7 @@ chmod +x zfs.sh
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### SET_TIMEZONE
 
@@ -164,6 +172,7 @@ chmod +x zfs.sh
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### CHECK_MD5
 
@@ -207,6 +216,7 @@ chmod +x zfs.sh
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
+
 ---
 ### UPDATE_MCU
 
@@ -226,6 +236,7 @@ Klipper 12, в тестовом режиме (по умолчанию отклю
 
 </div>
 ---
+
 ### CHECK_SYSTEM
 
 Проверить операционную систему принтера на предмет повреждений файлов.
