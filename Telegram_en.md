@@ -1,0 +1,195 @@
+<h1 align="center">Telegram Bot</h1>
+A macro is a small program written in Klipper/Gcode language.
+
+It can be called from:
+- A GCODE file
+- The Fluidd/Mainsail console (press `C` in Fluidd)
+
+> [!NOTE]
+> *The value in parentheses is the default value*
+---
+<p align="center"><strong>🔷 Telegram Bot 🔷</strong></p>
+
+***
+<table style="width: 100%; table-layout: fixed;" align="center">
+<tbody>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#description">Description</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#bot_registration">Bot Registration</a></td>
+ </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en">One-Command Telegram Bot Installation on Debian</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en">Step-by-Step Telegram Bot Installation</a></td>
+ </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en">Adding SSH Keys</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en">Starting ZSSH on the Printer</td>
+ </tr>
+ </tbody>
+</table>
+
+
+## Telegram Bot
+### Description
+Core Idea:
+Our hardware is very slow and has limited memory. Therefore, running the moonraker-telegram-bot directly on the hardware is impractical.
+However, we can run it on an external server. This requires any server (physical/virtual) that the printer can reach via SSH.
+
+The new version automatically generates SSH keys (used for passwordless authentication).
+
+Key locations:
+- `‎/mod_data/ssh.pub.txt` — public key. Copy its contents to the server's `~/.ssh/authorized_keys` file.
+- `‎/mod_data/ssh.key` — private key. Used by the printer to connect to the server.
+
+You don’t need the keys themselves.
+Simply call the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) macro with the following parameters:
+- `SSH_SERVER` — IP or hostname of your server
+- `SSH_PORT` — SSH port on the server (default: 22)
+- `SSH_USER` — SSH server username
+- `VIDEO_PORT` — Server port for receiving video stream from the camera (default: 8080)
+- `MOON_PORT` — Server port for receiving data from moonraker (default: 7125)
+- `REMOTE_enN` — Command to execute on the remote server
+
+SSH usage consumes approximately 300 KB of memory.
+
+**If the printer and server are on the same network, SSH is optional. Refer to the [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) configuration file.**
+Download the configuration file from the printer at `mod/telegram/`.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+### Bot Registration
+How to register your bot:
+1. Go to [@BotFather](https://t.me/BotFather)
+2. Send `/newbot`
+3. Enter any name you like
+4. Enter the bot name (must end with `_bot`, e.g., `ff5msuper_bot`)
+5. You’ll receive a long ID — add this to the bot’s `bot_token` parameter in the settings.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+### Server Deployment
+#### One-Command Telegram Bot Installation on Debian
+
+Install the Telegram bot with [one command](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.sh) on Debian:
+
+Execute as the `root` user:
+```bash
+bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.5/telegram/telegram.sh)
+```
+
+If `wget` is not installed:
+```bash
+apt update && apt install wget -y
+```
+
+This script will:
+1. Install Docker
+2. Download [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) and [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf)
+3. Create a `tbot` user
+4. Guide you through bot registration and request the `bot_token`
+5. Guide you to obtain the `chat_id` and request it
+6. Install [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/ff5m.sh)
+
+Add SSH keys manually.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+#### Step-by-Step Telegram Bot Installation
+1. Copy [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) from the printer’s `mod/telegram/` directory.
+2. Install Docker (Debian instructions):
+```bash
+apt update 
+apt upgrade -y
+apt install docker.io docker-compose docker -y
+```
+
+3. Create a directory for the bot:
+```bash
+mkdir bot1
+cd bot1
+```
+
+4. Place [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) here.
+
+5. Create subdirectories:
+```bash
+mkdir config log timelapse_finished timelapse
+chmod 777 config log timelapse_finished timelapse
+```
+
+6. Copy [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) from `mod/telegram/` to `config/` and edit it.
+
+For more bot configuration details, see [here](https://github.com/nlef/moonraker-telegram-bot/wiki).
+
+7. Start the bot:
+```bash
+docker-compose up -d
+```
+
+8. Create a user and grant permissions:
+```bash
+useradd tbot
+usermod -a -G docker tbot
+```
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+#### Adding SSH Keys
+1. Log in as the `tbot` user:
+   ```bash
+   su - tbot
+   ```
+
+2. Add SSH keys:
+   ```bash
+   mkdir .ssh
+   cat > .ssh/authorized_keys
+   ```
+   Paste the public key from `mod_data/ssh.pub.txt`, then press `Ctrl + D`.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+#### Starting ZSSH on the Printer
+After setup, run the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) macro on the printer with the required parameters.
+
+SSH will automatically restart 3 minutes after each reboot.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_en)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
+
+</div>
