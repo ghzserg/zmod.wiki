@@ -18,26 +18,26 @@ It can be called from:
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#start_print">START_PRINT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#end_print">END_PRINT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#close_dialogs">CLOSE_DIALOGS</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#fast_close_dialogs">FAST_CLOSE_DIALOGS</a></td>
+ </tr>
+ <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#led">LED</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#led_off">LED_OFF</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#led_on">LED_ON</a></td>
- </tr>
- <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#close_dialogs">CLOSE_DIALOGS</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#fast_close_dialogs">FAST_CLOSE_DIALOGS</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#clear_nozzle">CLEAR_NOZZLE</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#new_save_config">NEW_SAVE_CONFIG</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#play_midi">PLAY_MIDI</a></td>
  </tr>
  <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#clear_nozzle">CLEAR_NOZZLE</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#new_save_config">NEW_SAVE_CONFIG</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#leveling_print_file">LEVELING_PRINT_FILE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#cancel">CANCEL</a></td>
+ </tr>
+ <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#pause">PAUSE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#resume">RESUME</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#reboot">REBOOT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#shutdown">SHUTDOWN</a></td>
- </tr>
- <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#leveling_print_file">LEVELING_PRINT_FILE</a></td>
  </tr>
 </tbody>
 </table>
@@ -69,6 +69,8 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_en#lang">LANG</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#get_zmod_data">GET_ZMOD_DATA</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_en#save_zmod_data">SAVE_ZMOD_DATA</a></td>
+ </tr>
+ <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control">NOZZLE_CONTROL</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_en#set_timezone">SET_TIMEZONE</a></td>
  </tr>
@@ -83,12 +85,14 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#force_md5">FORCE_MD5</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#clear">CLEAR</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#use_kamp">USE_KAMP</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#midi_start">MIDI_START</a></td>
  </tr>
  <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#midi_start">MIDI_START</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#load_zoffset">LOAD_ZOFFSET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#mesh_test">MESH_TEST</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#preclear">PRECLEAR</a></td>
+ </tr>
+ <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#disable_skew_correct">DISABLE_SKEW_CORRECT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#disable_priming">DISABLE_PRIMING</a></td>
  </tr>
@@ -145,21 +149,20 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#check_system">CHECK_SYSTEM</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#mem">MEM</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#check_md5">CHECK_MD5</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#web">WEB</a></td>
+ </tr>
+ <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#clear_emmc">CLEAR_EMMC</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#test_emmc">TEST_EMMC</a></td>
- </tr>
- <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#web">WEB</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#display_off">DISPLAY_OFF</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#display_on">DISPLAY_ON</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_get">DATE_GET</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_set">DATE_SET</a></td>
  </tr>
  <tr>
-  <td align="center"></td>
-  <td align="center"></td>
+ </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_get">DATE_GET</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_set">DATE_SET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#update_mcu">UPDATE_MCU</a></td>
-  <td align="center"></td>
   <td align="center"></td>
  </tr>
  </tbody>
@@ -173,22 +176,24 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_off">CAMERA_OFF</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on">CAMERA_ON</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_restart">CAMERA_RESTART</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zflash">ZFLASH</a></td>
+ </tr>
+ <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#tar_config">TAR_CONFIG</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#restore_tar_config">RESTORE_TAR_CONFIG</a></td>
- </tr>
- <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zflash">ZFLASH</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#start_zmod">START_ZMOD</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#stop_zmod">STOP_ZMOD</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#remove_zmod">REMOVE_ZMOD</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#skip_zmod">SKIP_ZMOD</a></td>
  </tr>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore">ZRESTORE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_off">ZSSH_OFF</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_on">ZSSH_ON</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_reload">ZSSH_RELOAD</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_restart">ZSSH_RESTART</a></td>
+ </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#remove_zmod">REMOVE_ZMOD</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#skip_zmod">SKIP_ZMOD</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore">ZRESTORE</a></td>
  </tr>
 </tbody>
 </table>
@@ -201,6 +206,8 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull">COLDPULL</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#color) (only AD5X">COLOR</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#m600">M600</a></td>
+ <tr>
+ </tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#set_pause_at_layer">SET_PAUSE_AT_LAYER</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#set_pause_next_layer">SET_PAUSE_NEXT_LAYER</a></td>
  </tr>
