@@ -8,10 +8,11 @@
 > [!NOTE]
 > *Значение указанное в скобках - это значение по умолчанию*
 ---
-<p align="center"><strong>🔷 Telegram Bot 🔷</strong></p>
 
-***
 <table style="width: 100%; table-layout: fixed;" align="center">
+<thead><tr>
+  <th colspan="2"><p align="center"><strong>🔷 Telegram Bot 🔷</strong></p></th>
+</tr></thead>
 <tbody>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5">Описание</a></td>

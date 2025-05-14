@@ -8,10 +8,11 @@ It can be called from:
 > [!NOTE]
 > *The value in parentheses is the default value*
 ---
-<p align="center"><strong>🔷 Telegram Bot 🔷</strong></p>
 
-***
 <table style="width: 100%; table-layout: fixed;" align="center">
+<thead><tr>
+  <th colspan="2"><p align="center"><strong>🔷 Telegram Bot 🔷</strong></p></th>
+</tr></thead>
 <tbody>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#description">Description</a></td>

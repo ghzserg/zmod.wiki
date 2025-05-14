@@ -18,10 +18,11 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 > [!NOTE]
 > *Значение указанное в скобках - это значение по умолчанию*
 ---
-<p align="center"><strong>🔷 Филамент и пауза 🔷</strong></p>
 
-***
 <table style="width: 100%; table-layout: fixed;" align="center">
+<thead><tr>
+  <th colspan="3"><p align="center"><strong>🔷 Филамент и пауза 🔷</strong></p></th>
+</tr></thead>
 <tbody>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_ru#coldpull">COLDPULL</a></td>

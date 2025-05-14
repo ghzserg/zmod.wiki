@@ -18,10 +18,11 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 > [!NOTE]
 > *The value in parentheses is the default value*
 ---
-<p align="center"><strong>🔷 Filament & Pause 🔷</strong></p>
 
-***
 <table style="width: 100%; table-layout: fixed;" align="center">
+<thead><tr>
+  <th colspan="3"><p align="center"><strong>🔷 Filament & Pause 🔷</strong></p></th>
+</tr></thead>
 <tbody>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_ru#coldpull">COLDPULL</a></td>

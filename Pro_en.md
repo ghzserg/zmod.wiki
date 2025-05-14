@@ -8,10 +8,11 @@ It can be called from:
 > [!NOTE]
 > *The value in parentheses is the default value*
 ---
-<p align="center"><strong>🔷 Pro 🔷</strong></p>
 
-***
 <table style="width: 100%; table-layout: fixed;" align="center">
+<thead><tr>
+  <th colspan="3"><p align="center"><strong>🔷 Pro 🔷</strong></p></th>
+</tr></thead>
 <tbody>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Pro_en#air_circulation_external">AIR_CIRCULATION_EXTERNAL</a></td>
