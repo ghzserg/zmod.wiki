@@ -1,3 +1,4 @@
+#English
  * [Home](https://github.com/ghzserg/zmod/wiki/Home)
  * [Install](https://github.com/ghzserg/zmod/wiki/Setup_en)
  * [FAQ](https://github.com/ghzserg/zmod/wiki/FAQ_en)
@@ -10,3 +11,17 @@
    * [System](https://github.com/ghzserg/zmod/wiki/System_en)
    * [Telegram](https://github.com/ghzserg/zmod/wiki/Telegram_en)
  * [Changelog](https://github.com/ghzserg/zmod/wiki/Changelog_en)
+
+#Русский
+* [Главная](https://github.com/ghzserg/zmod/wiki/Home_ru)
+ * [Установка](https://github.com/ghzserg/zmod/wiki/Setup)
+ * [FAQ](https://github.com/ghzserg/zmod/wiki/FAQ)
+ * [Рекомендации](https://github.com/ghzserg/zmod/wiki/Recomendations)
+ * [Макросы](https://github.com/ghzserg/zmod/wiki/Macros)
+   * [Основные](https://github.com/ghzserg/zmod/wiki/Main_ru)
+   * [Калибровки](https://github.com/ghzserg/zmod/wiki/Calibrations_ru)
+   * [Запуск/Остановка/Глобальные](https://github.com/ghzserg/zmod/wiki/Global_ru)
+   * [Zmod](https://github.com/ghzserg/zmod/wiki/Zmod_ru)
+   * [Система](https://github.com/ghzserg/zmod/wiki/System_ru)
+   * [Телеграм](https://github.com/ghzserg/zmod/wiki/Telegram_ru)
+ * [История изменений](https://github.com/ghzserg/zmod/wiki/Changelog)
