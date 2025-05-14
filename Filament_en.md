@@ -25,13 +25,13 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </tr></thead>
 <tbody>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_ru#coldpull">COLDPULL</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_ru#color">COLOR (AD5X only)</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_ru#m600">M600</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull">COLDPULL</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#color">COLOR (AD5X only)</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#m600">M600</a></td>
  <tr>
  </tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_ru#set_pause_at_layer">SET_PAUSE_AT_LAYER</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_ru#set_pause_next_layer">SET_PAUSE_NEXT_LAYER</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#set_pause_at_layer">SET_PAUSE_AT_LAYER</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Filament_en#set_pause_next_layer">SET_PAUSE_NEXT_LAYER</a></td>
  </tr>
 </tbody>
 </table>
@@ -101,8 +101,8 @@ Enable/disable pause at a specific layer number:
 ---
 <div align="center">
 
-[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_ru)
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_en)
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#filament)
-[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Telegram_ru)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Telegram_en)
 
 </div>
