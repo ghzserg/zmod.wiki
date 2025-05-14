@@ -41,15 +41,6 @@
 </tbody>
 </table>
 
----
-<div align="center">
-
-[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Macros_ru)
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#pro)
-[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Calibrations_ru)
-
-</div>
-
 ### START_PRINT
 
 Замена родного начального g-code (если используется с экраном, то добавить M140 или M190 Sтемпература_стола и M109 или M104 Sтемпература_экструдера)
@@ -116,6 +107,13 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 - Если не загружена карта  стола (родная голова всегда грузит карту MESH_DATA) или если FORCE_LEVELING = True
 - То запускается построение карты  стола, но она  сама не сохраняется
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#pro)
+
+</div>
+
+---
 ### END_PRINT
 
 Замена родного конечного g-code
