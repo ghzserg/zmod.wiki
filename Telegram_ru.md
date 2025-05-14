@@ -1,4 +1,4 @@
-# Telegram Bot
+<h1 align="center">Telegram Bot</h1>
 Макрос - это небольшая программа на языке Klipper/Gcode. 
 
 Он может вызываться:
@@ -8,7 +8,7 @@
 > [!NOTE]
 > *Значение указанное в скобках - это значение по умолчанию*
 ---
-<p align="center"><strong>🔷 Обзорная таблица макросов 🔷</strong></p>
+<p align="center"><strong>🔷 Telegram Bot 🔷</strong></p>
 
 ***
 <table style="width: 100%; table-layout: fixed;" align="center">
