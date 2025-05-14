@@ -160,8 +160,6 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#display_on">DISPLAY_ON</a></td>
  </tr>
  <tr>
- </tr>
- <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#date_get">DATE_GET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#date_set">DATE_SET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu">UPDATE_MCU</a></td>
