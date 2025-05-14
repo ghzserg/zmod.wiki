@@ -96,6 +96,13 @@
 </tbody>
 </table>
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
 ### LANG
 
 Задать язык для работы zmod.
@@ -107,12 +114,26 @@
 LANG LANG=en
 ```
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
 ### SET_TIMEZONE
 
 Смена часового пояса
 - ZONE - часовая зона (Asia/Yekaterinburg)
 
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
 ### NOZZLE_CONTROL
 
 *Не работает на AD5X*
@@ -143,6 +164,13 @@ WEIGHT - вес в граммах (1500)
 
 Если вы хотите включить контроль сопла  на первых слоях, то добавьте через слайсер `ZCONTROL_PAUSE` на том слое, где нужно использовать паузу вместо прерывания работы
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
 ### GET_ZMOD_DATA
 
 Получить значения глобальных параметров/флагов ZMOD.
@@ -150,6 +178,13 @@ WEIGHT - вес в граммах (1500)
 
 `Fluidd` -> `Макросы` -> `Основное` -> `ПАРАМЕТРЫ ZMOD`
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
 ### SAVE_ZMOD_DATA
 
 Сохранить глобальные параметры/флаги ZMOD, применяются при каждой печати.
@@ -169,6 +204,7 @@ WEIGHT - вес в граммах (1500)
 Играть MIDI при запуске печати (""), 0 - для отключения
 
 Пример: `SAVE_ZMOD_DATA MIDI_START=Pain-Shut-your-mouth.mid`
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
