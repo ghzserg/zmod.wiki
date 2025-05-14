@@ -408,6 +408,14 @@ WEIGHT - вес в граммах (1500)
 - 2 - без родного экрана - перезагрузка прошивки через `FIRMWARE_RESTART`, с экраном перезагрузка принтера через команду `REBOOT`
 
 Пример: `SAVE_ZMOD_DATA AUTO_REBOOT=0`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
 #### Общесистемные параметры:
 ##### MOTION_SENSOR
 
