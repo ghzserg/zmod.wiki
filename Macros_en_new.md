@@ -8,7 +8,7 @@ It can be called from:
 > [!NOTE]
 > *Default values are shown in parentheses.*
 ---
-<p align="center"><strong>🔷 𝐇𝐞𝐫𝐞 𝐢𝐬 𝐚𝐧 𝐨𝐯𝐞𝐫𝐯𝐢𝐞𝐰 𝐭𝐚𝐛𝐥𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭 𝐚𝐫𝐞𝐚𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞𝐢𝐫 𝐦𝐚𝐜𝐫𝐨𝐬 🔷</strong></p>
+<p align="center"><strong>🔷 Here is an overwiev table of the different areas and their macros 🔷</strong></p>
 
 ***
 
