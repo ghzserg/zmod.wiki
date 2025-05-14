@@ -79,7 +79,7 @@ It can be called from:
 </tbody>
 </table>
 
-<h2 align="center"><a href="Global_en#start_print">Parameters Used During Print Start [START_PRINT]</a></h2>
+<h2 align="center"><a href="Global_en#start_print">Start Print</a></h2>
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
@@ -101,7 +101,7 @@ It can be called from:
 </tbody>
 </table>
 
-<h2 align="center"><a href="Global_en#end_print">Parameters Used During Print End/Cancel [END_PRINT]</a></h2>
+<h2 align="center"><a href="Global_en#end_print">End Print</a></h2>
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
@@ -252,9 +252,9 @@ It can be called from:
 
 <div align="center">
 
-[[/images/Back.svg]]
-[[/images/Top.svg](#zmod-macro-list)]
-[[/images/Forward.svg]](Main_en#main-macro-list)
+[![⬅️ Back](hhttps://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/FAQ_en)
+[![⬆️ Top](hhttps://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod-macro-list)
+[![➡️ Forward](hhttps://github.com/ghzserg/zmod/wiki/images/Forward.svg(Main_en#main-macro-list)
 
 </div>
 
