@@ -50,13 +50,15 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_bed">PID_TUNE_BED</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_extruder">PID_TUNE_EXTRUDER</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#zshaper">ZSHAPER</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#belts_shaper_calibration">BELTS_SHAPER_CALIBRATION</a></td>
  </tr>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#auto_full_bed_level">AUTO_FULL_BED_LEVEL</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp">KAMP</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#bed_level_screws_tune">BED_LEVEL_SCREWS_TUNE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#load_cell_tare">LOAD_CELL_TARE</a></td>
+ </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#belts_shaper_calibration">BELTS_SHAPER_CALIBRATION</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_en#bed_level_screws_tune">BED_LEVEL_SCREWS_TUNE</a></td>
  </tr>
 </tbody>
 </table>
