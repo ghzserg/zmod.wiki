@@ -105,7 +105,7 @@
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#midi_rud">MIDI_ruD</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#midi_end">MIDI_END</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#close_dialogs">CLOSE_DIALOGS</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#stop_motor">STOP_MOTOR</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#auto_reboot">AUTO_REBOOT</a></td>
