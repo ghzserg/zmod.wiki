@@ -95,7 +95,7 @@ It can be called from:
 </tbody>
 </table>
 
-<h2 align="center"><a href="Global_en#start_print">Parameters Used During Print End/Cancel [END_PRINT]</a></h2>
+<h2 align="center"><a href="Global_en#end_print">Parameters Used During Print End/Cancel [END_PRINT]</a></h2>
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
@@ -107,7 +107,7 @@ It can be called from:
 </tbody>
 </table>
 
-<h2 align="center"><a href="Global_en#start_print">System-Wide Parameters</a></h2>
+<h2 align="center"><a href="Global_en#system">System-Wide Parameters</a></h2>
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
@@ -133,28 +133,6 @@ It can be called from:
  </tr>
 </tbody>
 </table>
-
-<h2 align="center"><a href="Global_en#start_print">Parameters Used During Print Start [START_PRINT]</a></h1>
-<table style="width: 100%; table-layout: fixed;" align="center">
-<tbody>
- <tr>
-  <td align="center"></td>
-  <td align="center"></td>
-  <td align="center"></td>
-  <td align="center"></td>
-  <td align="center"></td>
- </tr>
- <tr>
-  <td align="center"></td>
-  <td align="center"></td>
-  <td align="center"></td>
-  <td align="center"></td>
-  <td align="center"></td>
- </tr>
-</tbody>
-</table>
-
-
 
 ***
 <h1 align="center"><a href="System_en">System</a></h1>
@@ -268,6 +246,7 @@ It can be called from:
 [![➡️ Forward](https://img.shields.io/badge/➡️-Forward-lightgrey)](Main_en#main-macro-list)
 
 </div>
+
 ### AIR_CIRCULATION_EXTERNAL
 [AIR_CIRCULATION_EXTERNAL](https://github.com/ghzserg/zmod/wiki/Pro_en#air_circulation_external)
 
