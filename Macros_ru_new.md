@@ -68,13 +68,13 @@
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_ru#lang">LANG</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#lang">LANG</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#get_zmod_data">GET_ZMOD_DATA</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_ru#save_zmod_data">SAVE_ZMOD_DATA</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data">SAVE_ZMOD_DATA</a></td>
  </tr>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control">NOZZLE_CONTROL</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_ru#set_timezone">SET_TIMEZONE</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#set_timezone">SET_TIMEZONE</a></td>
  </tr>
 </tbody>
 </table>
@@ -334,7 +334,7 @@
 [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#kamp)
 
 ### LANG
-[LANG](https://github.com/ghzserg/zmod/wiki/Gloabal_ru#lang)
+[LANG](https://github.com/ghzserg/zmod/wiki/Global_ru#lang)
 
 ### LED
 [LED](https://github.com/ghzserg/zmod/wiki/Main_ru#led)
@@ -388,7 +388,7 @@
 [RESUME](https://github.com/ghzserg/zmod/wiki/Main_ru#resume)
 
 ### SAVE_ZMOD_DATA
-[SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Gloabal_ru#save_zmod_data)
+[SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data)
 
 ### SET_PAUSE_AT_LAYER
 [SET_PAUSE_AT_LAYER](https://github.com/ghzserg/zmod/wiki/Filament_ru#set_pause_at_layer)
@@ -397,7 +397,7 @@
 [SET_PAUSE_NEXT_LAYER](https://github.com/ghzserg/zmod/wiki/Filament_ru#set_pause_next_layer)
 
 ### SET_TIMEZONE
-[SET_TIMEZONE](https://github.com/ghzserg/zmod/wiki/Gloabal_ru#set_timezone)
+[SET_TIMEZONE](https://github.com/ghzserg/zmod/wiki/Global_ru#set_timezone)
 
 ### SHUTDOWN
 [SHUTDOWN](https://github.com/ghzserg/zmod/wiki/Main_ru#shutdown)

@@ -15,13 +15,13 @@
 </tr></thead>
 <tbody>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_ru#lang">LANG</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#lang">LANG</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#get_zmod_data">GET_ZMOD_DATA</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_ru#save_zmod_data">SAVE_ZMOD_DATA</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data">SAVE_ZMOD_DATA</a></td>
  </tr>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control">NOZZLE_CONTROL</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_ru#set_timezone">SET_TIMEZONE</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#set_timezone">SET_TIMEZONE</a></td>
  </tr>
 </tbody>
 </table>
@@ -171,7 +171,7 @@ WEIGHT - вес в граммах (1500)
 Пример: `SAVE_ZMOD_DATA MIDI_START=Pain-Shut-your-mouth.mid`
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -184,7 +184,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -197,7 +197,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -214,7 +214,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -243,7 +243,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -258,7 +258,7 @@ WEIGHT - вес в граммах (1500)
 Пример: `SAVE_ZMOD_DATA FORCE_MD5=1`
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -273,14 +273,14 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
 ---
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -295,7 +295,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -308,7 +308,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -336,7 +336,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -351,7 +351,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -365,7 +365,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -392,7 +392,7 @@ WEIGHT - вес в граммах (1500)
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -424,7 +424,7 @@ square_corner_velocity: 9
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -483,7 +483,7 @@ square_corner_velocity: 9
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -522,7 +522,7 @@ square_corner_velocity: 9
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -535,7 +535,7 @@ square_corner_velocity: 9
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -548,7 +548,7 @@ square_corner_velocity: 9
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -561,7 +561,7 @@ square_corner_velocity: 9
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -577,7 +577,7 @@ square_corner_velocity: 9
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -618,7 +618,7 @@ square_corner_velocity: 9
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -643,7 +643,7 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -658,7 +658,7 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 
@@ -672,7 +672,7 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#gloabal)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
 
 </div>
 

@@ -187,6 +187,6 @@ M104 S[nozzle_temperature_initial_layer]
 
 [![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Main_en)
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
-[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Gloabal_en)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Global_en)
 
 </div>

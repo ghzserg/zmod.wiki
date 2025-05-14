@@ -68,13 +68,13 @@ It can be called from:
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_en#lang">LANG</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#lang">LANG</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#get_zmod_data">GET_ZMOD_DATA</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_en#save_zmod_data">SAVE_ZMOD_DATA</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data">SAVE_ZMOD_DATA</a></td>
  </tr>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control">NOZZLE_CONTROL</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Gloabal_en#set_timezone">SET_TIMEZONE</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#set_timezone">SET_TIMEZONE</a></td>
  </tr>
 </tbody>
 </table>
@@ -334,7 +334,7 @@ It can be called from:
 [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp)
 
 ### LANG
-[LANG](https://github.com/ghzserg/zmod/wiki/Gloabal_en#lang)
+[LANG](https://github.com/ghzserg/zmod/wiki/Global_en#lang)
 
 ### LED
 [LED](https://github.com/ghzserg/zmod/wiki/Main_en#led)
@@ -388,7 +388,7 @@ It can be called from:
 [RESUME](https://github.com/ghzserg/zmod/wiki/Main_en#resume)
 
 ### SAVE_ZMOD_DATA
-[SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Gloabal_en#save_zmod_data)
+[SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data)
 
 ### SET_PAUSE_AT_LAYER
 [SET_PAUSE_AT_LAYER](https://github.com/ghzserg/zmod/wiki/Filament_en#set_pause_at_layer)
@@ -397,7 +397,7 @@ It can be called from:
 [SET_PAUSE_NEXT_LAYER](https://github.com/ghzserg/zmod/wiki/Filament_en#set_pause_next_layer)
 
 ### SET_TIMEZONE
-[SET_TIMEZONE](https://github.com/ghzserg/zmod/wiki/Gloabal_en#set_timezone)
+[SET_TIMEZONE](https://github.com/ghzserg/zmod/wiki/Global_en#set_timezone)
 
 ### SHUTDOWN
 [SHUTDOWN](https://github.com/ghzserg/zmod/wiki/Main_en#shutdown)
