@@ -1,0 +1,233 @@
+<h1 align="center">System</h1>
+A macro is a small program written in Klipper/Gcode language.
+
+It can be called from:
+- A GCODE file
+- The Fluidd/Mainsail console (press the English letter `C` in Fluidd)
+
+> [!NOTE]
+> *The value in parentheses is the default value*
+---
+
+<table style="width: 100%; table-layout: fixed;" align="center">
+<thead><tr>
+  <th colspan="3"><p align="center"><strong>🔷 System Macros 🔷</strong></p></th>
+</tr></thead>
+<tbody>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#check_system">CHECK_SYSTEM</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#mem">MEM</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#check_md5">CHECK_MD5</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#web">WEB</a></td>
+ </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#clear_emmc">CLEAR_EMMC</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#test_emmc">TEST_EMMC</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#display_off">DISPLAY_OFF</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#display_on">DISPLAY_ON</a></td>
+ </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_get">DATE_GET</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_set">DATE_SET</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#update_mcu">UPDATE_MCU</a></td>
+  <td align="center"></td>
+ </tr>
+</tbody>
+</table>
+
+### DISPLAY_ON
+
+Enable the standard screen and reboot the printer.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### DISPLAY_OFF
+
+- `GUPPY`: `0` = disable GuppyScreen, `1` = enable GuppyScreen (default: `1`)
+
+Disable the standard screen. Saves 13 MB of RAM (20 MB on older firmware versions).
+
+**GuppyScreen** (alternative screen implementation):
+- Supports all native screen features except WiFi configuration.
+- Uses 9 MB RAM (vs. 23 MB for the native screen).
+- Prevents Klipper freezes during reboots.
+- Recommended for non-native screen workflows.
+- Better print recovery after interruptions.
+- Based on [this fork](https://github.com/ghzserg/guppyscreen_ff5m).
+
+**Warning:**
+- Do not disable the screen unless you fully understand bed leveling, Z-offset, and the `START_PRINT`/`END_PRINT` macros.
+- The screen remains active for 3 minutes after reboot but does not affect Z-offset or printing.
+
+Adjust activation timing via the [`DISPLAY_OFF_TIMEOUT`](https://github.com/ghzserg/zmod/wiki/Global_en#display_off_timeout) global parameter.
+
+[Learn more about screen modes](https://github.com/ghzserg/zmod/wiki/FAQ_en#whats-the-difference-between-using-the-screen-and-without-the-native-screen).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### MEM
+
+View memory usage.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### TEST_EMMC
+
+Test EMMC performance and wear level.
+Parameters:
+- `SIZE` — data size to write in MB (default: `100`).
+- `SYNC` — `1` = synchronous mode (measure speed), `0` = asynchronous background write (default: `1`).
+- `FLASH` — target storage: `0` = EMMC, `1` = USB flash, `2` = RAM (default: `0`).
+- `RANDOM` — use random data: `1` = yes, `0` = no (default: `0`).
+
+**Stock firmware command:**
+```bash
+./zfs.sh 400 1
+```
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### CLEAR_EMMC
+
+Clear EMMC storage.
+Parameters:
+- `LOG` — clear log files: `1` = yes, `0` = no (default: `1`).
+- `ANY` — clear all files (G-code, images, videos): `1` = yes, `0` = no (default: `0`).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### DATE_GET
+
+Display current system time.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### DATE_SET
+
+Set system date and time.
+- `DT` — date/time in `YYYY.MM.DD-HH:MM:SS` format.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### WEB
+
+Switch between Fluidd and Mainsail web interfaces.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### SET_TIMEZONE
+
+Set timezone.
+- `ZONE` — timezone identifier (default: `Asia/Yekaterinburg`).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### CHECK_MD5
+
+Verify file integrity via MD5 checksum.
+- `DELETE` — delete corrupted files: `yes`/`no`.
+
+**Usage:**
+1. Copy `addMD5.bat` (Windows) or `addMD5.sh` (macOS/Linux) from the printer's `mod` folder.
+2. Add the script to your slicer's post-processing settings:
+   - **OrcaSlicer**: *Process → Other → Post-processing Scripts*
+   - **PrusaSlicer/SuperSlicer**: *Print Settings → Output Options → Post-processing Scripts*
+3. Add `CHECK_MD5` or `CHECK_MD5 DELETE=true` to your start G-code.
+
+**Note:** Enabled by default via [`FORCE_MD5`](https://github.com/ghzserg/zmod/wiki/Global_en#force_md5).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### UPDATE_MCU
+
+Update MCU firmware (experimental).
+- Switches between Klipper v11 and v12.
+
+**Warnings:**
+- Klipper v12 disables extruder heating, temperature monitoring, and load cell functionality.
+- Recovery requires factory reset.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### CHECK_SYSTEM
+
+Diagnose OS file integrity.
+- `RESTORE` — `0` = no repair, `1` = repair damaged files (default: `0`).
+
+Checks:
+- File permissions/MD5 hashes.
+- Directory permissions.
+- Symbolic links.
+
+**Recovery:** Download intact files from [here](https://github.com/ghzserg/zmod/tree/main/stock).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Global_en)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_en)
+
+</div>
+
