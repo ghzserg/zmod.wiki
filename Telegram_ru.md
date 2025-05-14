@@ -66,7 +66,7 @@
 ### Регистрация бота
 
 Как зарегистрировать свой бот
-1. Идете к [https://t.me/BotFather](https://t.me/BotFather)
+1. Идете к [@BotFather](https://t.me/BotFather)
 2. `/newbot`
 3. Вводите любое имя, которое  вам нравится
 4. Вводите имя бота  ff5msuper_bot - обязательно _bot  в конце. 
