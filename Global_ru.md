@@ -663,7 +663,6 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 </div>
 
 ---
-
 ##### PRO_POWEROFF_TIMEOUT
 
 Устанавливает время в минутах, через которое FF5m Pro отключит питание. (0)
