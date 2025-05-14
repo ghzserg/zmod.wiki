@@ -252,7 +252,7 @@
 
 <div align="center">
 
-[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/FAQ_ru)
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/FAQ)
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](https://github.com/ghzserg/zmod/wiki/Macros_ru_new#%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-zmod)
 [![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](Main_ru#main-macro-list)
 

@@ -1,0 +1,193 @@
+# Telegram Bot
+Макрос - это небольшая программа на языке Klipper/Gcode. 
+
+Он может вызываться:
+- Из файла GCODE
+- Из консоли Fluidd/Mainsaill (нажать английскую букву `C` в fluidd)
+
+> [!NOTE]
+> *Значение указанное в скобках - это значение по умолчанию*
+---
+<p align="center"><strong>🔷 Обзорная таблица макросов 🔷</strong></p>
+
+***
+<h1 align="center"><a href="Telegram_ru">Telegram Bot</a></h1>
+<table style="width: 100%; table-layout: fixed;" align="center">
+<tbody>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D0%BE%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5">Описание</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B1%D0%BE%D1%82%D0%B0>Регистрация бота</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0>Установка на сервер</a></td>
+ </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC%D0%BC-%D0%B1%D0%BE%D1%82%D0%B0-%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%BE%D0%B9-%D0%BD%D0%B0-debian>Установка бота телеграмм одной командой на Debian</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC%D0%BC-%D0%B1%D0%BE%D1%82%D0%B0-%D0%BF%D0%BE-%D1%88%D0%B0%D0%B3%D0%B0%D0%BC>Установка бота телеграмм пошагово</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-ssh-%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B9>Добавление ключей ssh</a></td>
+ </tr>
+ <tr>
+  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-zssh-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5Запуск ZSSH на принтере</td>
+  <td align="center"></td>
+ </tr>
+ </tbody>
+</table>
+
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_ru)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
+
+</div>
+
+## Telegram Bot
+### Описание
+Суть:
+У нас очень медленное  железо и очень мало памяти. Поэтому на железе запускать moonraker-telegram-bot нет смысла. 
+Но мы его можем запустить на внешнем сервере.
+Для этого нужен любой  сервер (реальный/виртуальный), до которого сможет достучаться принтер по SSH.
+
+Новая версия автоматом создает SSH ключи (они используются для авторизации без паролей).
+
+Ключи лежат тут:
+- `‎/mod_data/ssh.pub.txt` - это открытый ключ. Текст из него необходимо поместить на сервере в файл `~/.ssh/authorized_keys`
+- `‎/mod_data/ssh.key` - закрытый ключ. Используется принтером для подключения к серверу.
+
+Сами ключи вам по сути не нужны.
+Вам достаточно вызвать макрос [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) передав следующие параметры:
+- SSH_SERVER - ip или имя вашего сервера
+- SSH_PORT - порт ssh на сервере - обычно 22
+- SSH_USER - имя  пользователя на ssh сервере
+- VIDEO_PORT - порт который будет использоваться на сервере для приема видеоданных с камеры (8080)
+- MOON_PORT - порт который будет использоваться на сервере для приема данных от moonraker (7125).
+- REMOTE_RUN - команда, которую нужно вызывать на удаленном сервере
+
+Запуск ssh съедает около 300 килобайт памяти.
+
+**Если принтер и сервер находятся в одной сети, то использовать SSH не обязательно. Читайте файл конфигурации [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf)**
+Файл конфигурации можно скачать с принтера `mod/telegram/`.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+### Регистрация бота
+
+Как зарегистрировать свой бот
+1. Идете  к [https://t.me/BotFather](https://t.me/BotFather)
+2. `/newbot`
+3. Вводите любое имя, которое  вам нравится
+4. Вводите имя бота  ff5msuper_bot - обязательно _bot  в конце. 
+5. Получаете  длинный ID - его нужно будет прописать в настройках бота в параметр bot_token
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+### Развертывание сервера
+#### Установка телеграмм бота одной командой на Debian
+
+Установка телеграмм бота [одной командой](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.sh) на Debian:
+
+Выполнять под пользователем `root`
+```
+bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.5/telegram/telegram.sh)
+```
+
+Если у вас нет wget
+```
+apt update && apt install wget -y
+```
+
+Этот скрипт:
+1. Установит docker
+2. Скачает [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) и [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf). 
+3. Создаст пользователя tbot
+4. Напишет инструкцию по регистрации телеграмм бота и запросит `bot_token`
+5. Напишет инструкцию по получению `chat_id` и запросит `chat_id`
+6. Установит [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/ff5m.sh)
+
+Добавить ssh ключ нужно будет самостоятельно
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+#### Установка телеграмм бота по шагам
+Берете файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) из `mod/telegram/` c принтера.
+
+Устанавливаете docker, далее инструкция для Debian
+```
+apt update 
+apt upgrade -y
+apt install docker.io docker-compose docker -y
+```
+
+Создаете  каталог для бота.
+```
+mkdir bot1
+cd bot1
+```
+
+Помещаете  туда  [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml)
+
+Создаете подкаталоги
+```
+mkdir config log timelapse_finished timelapse
+chmod 777 config log timelapse_finished timelapse
+```
+
+В каталог config помещаете [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) из [mod/telegram/](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) и правите его под себя.
+
+Больше информации о настройке бота можно почитать [тут](https://github.com/nlef/moonraker-telegram-bot/wiki)
+
+Из каталога bot1 запускаете
+```
+docker-compose up -d
+```
+
+Добавляете пользователя и даем ему право самому запускать docker-compose
+```
+useradd tbot
+usermod -a -G docker tbot
+```
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+#### Добавление ssh ключей
+Заходим под пользователем `tbot` и прописываем ssh ключи:
+
+```
+su - tbot
+mkdir  .ssh
+cat >.ssh/authorized_keys
+```
+
+Вводите открытый ключ из файла `mod_data/ssh.pub.txt`. Потом  `Ctrl + d` 
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+#### Запуск ZSSH на принтере
+После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) c необходимыми параметрами.
+
+После  каждой перезагрузки ssh, будет запускаться автоматически через 3 минуты.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
