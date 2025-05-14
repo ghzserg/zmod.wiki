@@ -15,15 +15,15 @@ It can be called from:
 <tbody>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#description">Description</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#bot_registration">Bot Registration</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#bot-registration">Bot Registration</a></td>
  </tr>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en">One-Command Telegram Bot Installation on Debian</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en">Step-by-Step Telegram Bot Installation</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#one-command-telegram-bot-installation-on-debian">One-Command Telegram Bot Installation on Debian</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#step-by-step-telegram-bot-installation">Step-by-Step Telegram Bot Installation</a></td>
  </tr>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en">Adding SSH Keys</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en">Starting ZSSH on the Printer</td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#adding-ssh-keys">Adding SSH Keys</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#starting-zssh-on-the-printer">Starting ZSSH on the Printer</td>
  </tr>
  </tbody>
 </table>
