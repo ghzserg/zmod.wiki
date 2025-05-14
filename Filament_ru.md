@@ -21,7 +21,6 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 <p align="center"><strong>🔷 Филамент и пауза 🔷</strong></p>
 
 ***
-<h1 align="center"><a href="Filament_ru">Филамент и пауза</a></h1>
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
