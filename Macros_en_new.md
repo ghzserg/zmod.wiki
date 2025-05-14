@@ -16,7 +16,7 @@ It can be called from:
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
-  <td align="center">[START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print)</td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#start_print">START_PRINT</a></td>
   <td align="center">[END_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#end_print)</td>
   <td align="center">[LED](https://github.com/ghzserg/zmod/wiki/Main_en#led)</td>
   <td align="center">[LED_OFF](https://github.com/ghzserg/zmod/wiki/Main_en#led_off)</td>
