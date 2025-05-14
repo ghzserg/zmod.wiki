@@ -254,7 +254,7 @@ It can be called from:
 
 [![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/FAQ_en)
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod-macro-list)
-[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg(Main_en#main-macro-list)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](Main_en#main-macro-list)
 
 </div>
 
