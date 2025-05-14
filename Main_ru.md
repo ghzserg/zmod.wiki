@@ -244,7 +244,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 Реализация: @darksimpson
 
-Также управляется через [глобальный параметр CLOSE_DIALOGS](#close_dialogs-1)
+Также управляется через [глобальный параметр CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Global_ru#close_dialogs)
 
 <div align="center">
 
@@ -261,7 +261,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти на вкладку `Настройки` -> `Иконка WiFi` -> `Сетевой режим` -> **включить ползунок** `Только локальные сети`*.
 
-Также управляется через [глобальный параметр CLOSE_DIALOGS](#close_dialogs-1)
+Также управляется через [глобальный параметр CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Global_ru#close_dialogs)
 
 Реализация: @darksimpson
 
@@ -282,6 +282,22 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 Иногда  может приводить к некорректной работе родного экрана
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#main)
+
+</div>
+
+---
+### LEVELING_PRINT_FILE
+
+Печать файла с построением карты стола с родного экрана.
+- FILENAME - имя файла для печати
+
+*Для LEVELING_PRINT_FILE необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> **включить ползунок** "Только локальные сети"*
+
+[Какие есть варианты снятия карты стола?](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B5%D1%81%D1%82%D1%8C-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B-%D1%81%D0%BD%D1%8F%D1
+%82%D0%B8%D1%8F-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0)
 ---
 <div align="center">
 
