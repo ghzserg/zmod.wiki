@@ -54,9 +54,9 @@
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset, т.к. его устанавливает родной экран (True - для родного экрана / False - работа без родного экрана)
 - INTERNAL - Для PRO версии при работе без родного экрана, 0 - включить внешний забор воздуха, 1 - включить внутреннюю рециркуляцию (1)
 
-*Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE)*
+*Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Main_ru#CLEAR_NOZZLE)*
 
-*Во время запуска START_PRINT вызывается [ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Macros#zssh_reload), который восстанавливает SSH подключение, если это требуется*
+*Во время запуска START_PRINT вызывается [ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zssh_reload), который восстанавливает SSH подключение, если это требуется*
 
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
@@ -84,14 +84,14 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 *дикобраз*
 
 #### Это не параметры START_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#start_print):
-- [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#preclear) - использовать пред очистку сопла в [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE) 0-нет, 1-да (0).
-- [CLEAR](https://github.com/ghzserg/zmod/wiki/Macros#clear) - Выбрать алгоритм очистки сопла (LINE_PURGE) 
-- [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling) - при каждой печати строить карту стола 0-нет, 1-да (0).
-- [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Macros#use_kamp) - Где возможно использовать адаптивную карту стола(KAMP), вместо полной карты стола 0-нет, 1-да (0)
-- [DISABLE_PRIMING](https://github.com/ghzserg/zmod/wiki/Macros#disable_priming) - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
-- [FORCE_MD5](https://github.com/ghzserg/zmod/wiki/Macros#force_md5) - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+- [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Global_ru#preclear) - использовать пред очистку сопла в [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Main_ru#CLEAR_NOZZLE) 0-нет, 1-да (0).
+- [CLEAR](https://github.com/ghzserg/zmod/wiki/Global_ru#clear) - Выбрать алгоритм очистки сопла (LINE_PURGE) 
+- [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Global_ru#print_leveling) - при каждой печати строить карту стола 0-нет, 1-да (0).
+- [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Global_ru#use_kamp) - Где возможно использовать адаптивную карту стола(KAMP), вместо полной карты стола 0-нет, 1-да (0)
+- [DISABLE_PRIMING](https://github.com/ghzserg/zmod/wiki/Global_ru#disable_priming) - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
+- [FORCE_MD5](https://github.com/ghzserg/zmod/wiki/Global_ru#force_md5) - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
-- [DISABLE_SKEW_CORRECT](https://github.com/ghzserg/zmod/wiki/Macros#disable_skew_correct) - 1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
+- [DISABLE_SKEW_CORRECT](https://github.com/ghzserg/zmod/wiki/Global_ru#disable_skew_correct) - 1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
 - AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да, 2-FIRMWARE_RESTART(только без родного экрана, с экраном REBOOT) (0).
 - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да медленно, 2-да быстро *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> **включить ползунок** "Только локальные сети"* (0).
 - STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1).
@@ -148,7 +148,8 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 - EXTRUDER_TEMP - температура экструдера (230)
 - BED_TEMP - температура стола (80)
 
-*PRECLEAR - использовать пред очистку сопла в [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE) 0-нет, 1-да (0). Это не параметр CLEAR_NOZZLE, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+*PRECLEAR - использовать пред очистку сопла в CLEAR_NOZZLE 0-нет, 1-да (0).
+Это не параметр CLEAR_NOZZLE, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Global_ru#preclear)*
 
 <div align="center">
 

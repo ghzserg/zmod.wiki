@@ -151,7 +151,7 @@ SPECTROGRAM - 0 - не строить спектрограмму, 1 - строи
 KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
 
-Но лучше  использовать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#start_print) PRINT_LEVELING=1 USE_KAMP=1
+Но лучше использовать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#start_print) PRINT_LEVELING=1 USE_KAMP=1
 
 Рекомендуется также поставить `SAVE_ZMOD_DATA CLEAR=LINE_PURGE`, что позволит использовать место для очистки, там где снята карта стола.
 
@@ -178,7 +178,7 @@ M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
 ```
 
-Но лучше  использовать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Goabal_ru#start_print) PRINT_LEVELING=1
+Но лучше  использовать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Goabal_ru#start_print) PRINT_LEVELING=1
 
 [Какие есть варианты снятия карты стола?](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B5%D1%81%D1%82%D1%8C-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B-%D1%81%D0%BD%D1%8F%D1%82%D0%B8%D1%8F-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0)
 

@@ -42,7 +42,7 @@
 
 На экране  принтера. `Настройки` -> `Вкладка камера` -> Убрать галочку `"Камера"` и `"Видео"`. 
 
-Потом выполнить макрос [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros#camera_on)
+Потом выполнить макрос [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on)
 
 - [Что такое альтернативная камера?](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0)
 - [Я установил принтер, а ZMOD спрятал мою камеру! В Orca-FF я ее видел, а теперь она пропала!](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D0%BB-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80-%D0%B0-zmod-%D1%81%D0%BF%D1%80%D1%8F%D1%82%D0%B0%D0%BB-%D0%BC%D0%BE%D1%8E-%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D1%83-%D0%B2-orca-ff-%D1%8F-%D0%B5%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BB-%D0%B0-%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D1%8C-%D0%BE%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%BF%D0%B0%D0%BB%D0%B0)
@@ -66,7 +66,7 @@
 
 Вместо этого лучше использовать [Телеграм бот](https://github.com/ghzserg/zmod/wiki/Macros).
 
-[Еще про китайские облака](https://github.com/ghzserg/zmod/wiki/Macros#china_cloud).
+[Еще про китайские облака](https://github.com/ghzserg/zmod/wiki/Global_ru#china_cloud).
 
 ### Не используйте русские имена в названиях объектов
 
@@ -76,10 +76,10 @@
 
 ### Включите  контроль [MD5]
 
-[CHECK_MD5](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+[CHECK_MD5](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5)
 Поиск по ключевому слову [MD5](https://github.com/ghzserg/zmod/wiki/Macros).
 
-Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.sh) он лежит в папке `mod` на принтере. 
+Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) он лежит в папке `mod` на принтере. 
 
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. 
 
@@ -87,7 +87,7 @@
 
 ```С:\путь_до_файла\addMD5.bat;```
 
-[Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+[Подробнее](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5)
 
 *хомячёк*
 
@@ -102,7 +102,7 @@
 
 ### Включите fix ошибки E0017
 
-[E0017](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017)
+[E0017](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_e0017)
 
 По умолчанию он уже включен
 
@@ -110,7 +110,7 @@
 
 Должно исправлять `E0011` и `Communication timeout during homing`
 
-[E0011](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0011)
+[E0011](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_e0011)
 
 **Экспериментальная функция**
 
@@ -122,7 +122,7 @@
 
 Что в конечном итоге приводит к череде  мелких или крупных багов.
 
-Макрос [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros#check_system) проверяет MD5 сумму файлов и указывает, какие были повреждены.
+Макрос [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_ru#check_system) проверяет MD5 сумму файлов и указывает, какие были повреждены.
 
 Также он проверяет корректность символических ссылок и при необходимости  автоматически исправляет их.
 
@@ -130,7 +130,7 @@
 
 Контроль по умолчанию отключен.
 
-Включается макросом [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control)
+Включается макросом [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control)
 
 `NOZZLE_CONTROL WEIGHT=0`
 

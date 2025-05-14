@@ -44,7 +44,7 @@
 - `‎/mod_data/ssh.key` - закрытый ключ. Используется принтером для подключения к серверу.
 
 Сами ключи вам по сути не нужны.
-Вам достаточно вызвать макрос [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) передав следующие параметры:
+Вам достаточно вызвать макрос [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zssh_on) передав следующие параметры:
 - SSH_SERVER - ip или имя вашего сервера
 - SSH_PORT - порт ssh на сервере - обычно 22
 - SSH_USER - имя  пользователя на ssh сервере
@@ -180,7 +180,7 @@ usermod -a -G docker tbot
 
 ---
 #### Запуск ZSSH на принтере
-После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) c необходимыми параметрами.
+После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zssh_on) c необходимыми параметрами.
 
 После  каждой перезагрузки ssh, будет запускаться автоматически через 3 минуты.
 

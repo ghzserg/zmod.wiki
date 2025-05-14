@@ -264,10 +264,10 @@ The native camera, which is turned on from the screen, has a number of disadvant
 - Only one connection to the camera. Having opened it in the orc, you will no longer see it in the browser
 - Periodic image dumps
 
-The alternative camera uses a patch from Alexander (which reduces RAM consumption), allows you to change the resolution, fps, allow multiple connections, does not overcompress the image, is easily restarted and is configured with a [macro](https://github.com/ghzserg/zmod/wiki/Macros#camera_on). *hare*
+The alternative camera uses a patch from Alexander (which reduces RAM consumption), allows you to change the resolution, fps, allow multiple connections, does not overcompress the image, is easily restarted and is configured with a [macro](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on). *hare*
 
 - Disable the native camera on the printer screen.
-- Call the macro [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros#camera_on)
+- Call the macro [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on)
 
 Read: [I installed a printer, and ZMOD hid my camera!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
 
@@ -482,7 +482,7 @@ Features of AD5X operation:
 * Sound does not work
 * In the mode without a native screen, it is not possible to match colors with plastic in the spools, the color control unit is not available
 
-In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Macros#color) macro is used to match physical spools and colors 
+In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Macros_en#color) macro is used to match physical spools and colors 
 
 To send for printing from Fluid, you just need to select the file and click "Print", then the color matching menu will open:
 

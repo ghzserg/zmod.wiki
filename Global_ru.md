@@ -195,7 +195,7 @@ WEIGHT - вес в граммах (1500)
 
 Второй вариант. Написать в консоли Fluidd нужную команду например: `SAVE_ZMOD_DATA CLOSE_DIALOGS=2`
 
-[Прочитать сохраненные параметры](https://github.com/ghzserg/zmod/wiki/Macros#get_zmod_data)
+[Прочитать сохраненные параметры](https://github.com/ghzserg/zmod/wiki/Global_ru#get_zmod_data)
 
 #### START_PRINT
 #### Параметры используемые при начале печати, построении карты стола [START_PRINT]:
@@ -288,7 +288,7 @@ WEIGHT - вес в граммах (1500)
 
 Проверять MD5 сумму файла, при ошибке - удалять файл. 0-не проверять, 1 - проверять (1)
 
-*Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+*Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 
 Пример: `SAVE_ZMOD_DATA FORCE_MD5=1`

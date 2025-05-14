@@ -45,7 +45,7 @@
 
 **При обновлении с флешки все данные сохраняются.**
 
-**Проще всего обновить мод через флешку макросом [ZFLASH](https://github.com/ghzserg/zmod/wiki/Macros#zflash)**
+**Проще всего обновить мод через флешку макросом [ZFLASH](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zflash)**
 
 В этом случае, вам нужно вставить флешку в принтер, перезагрузить принтер и вызвать макрос `ZFLASH`.
 
@@ -96,8 +96,8 @@
 
 ## Удаление - временное отключение мода
 
-- [SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#skip_zmod) - макрос перезагрузки без запуска moonraker и fluidd
-- [REMOVE_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#remove_zmod) - макрос удаления мода
+- [SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Zmod_ru#skip_zmod) - макрос перезагрузки без запуска moonraker и fluidd
+- [REMOVE_ZMOD](https://github.com/ghzserg/zmod/wiki/Zmod_ru#remove_zmod) - макрос удаления мода
 
 Рекомендуется **удалять мод через макрос `REMOVE_ZMOD`**, удаление через флешку использовать, только если нет возможности запустить макрос.
 
