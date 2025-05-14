@@ -66,8 +66,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### CAMERA_OFF
 
 Отключить альтернативную реализацию камеры
@@ -81,8 +81,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### CAMERA_RESTART
 
 Перезапустить альтернативную реализацию камеры
@@ -92,8 +92,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### REMOVE_ZMOD
 
 Удалить zmod.
@@ -109,8 +109,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### SKIP_ZMOD
 
 Перезагрузка в оригинальную систему. Без запуска zmod.
@@ -126,8 +126,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### TAR_CONFIG
 
 Сохраняет файлы конфигурации в архив. 
@@ -139,8 +139,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### RESTORE_TAR_CONFIG
 
 Восстанавливает файлы конфигурации из архива `config.tar`
@@ -152,8 +152,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### ZFLASH
 
 Позволяет обновиться с флешки по сети.
@@ -170,8 +170,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### STOP_ZMOD
 
 Выгрузить из памяти moonraker и fluidd/mainsaill. Телеграм бот тоже  перестанет работать
@@ -181,8 +181,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### START_ZMOD
 
 Включить обратно moonraker и fluidd/mainsaill после STOP_ZMOD.
@@ -192,8 +192,8 @@
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### ZSSH_ON
 
 Включить перенаправление SSH
@@ -226,8 +226,8 @@ SSH запускается через 3 минуты  после  старта  
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### ZSSH_OFF
 
 Выключить SSH клиента
@@ -237,8 +237,8 @@ SSH запускается через 3 минуты  после  старта  
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### ZSSH_RESTART
 
 Перезапуск SSH клиента
@@ -248,8 +248,8 @@ SSH запускается через 3 минуты  после  старта  
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
 
 </div>
----
 
+---
 ### ZSSH_RELOAD
 
 Перезапуск SSH клиента, если он не запущен.
