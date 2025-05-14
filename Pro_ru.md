@@ -22,13 +22,6 @@
 </table>
 
 ---
-<div align="center">
-
-[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Telegram_ru)
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#pro)
-[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
-
-</div>
 ### AIR_CIRCULATION_INTERNAL
 
 Включить внутреннюю циркуляцию
