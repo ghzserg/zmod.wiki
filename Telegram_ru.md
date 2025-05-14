@@ -11,7 +11,6 @@
 <p align="center"><strong>🔷 Обзорная таблица макросов 🔷</strong></p>
 
 ***
-<h1 align="center"><a href="Telegram_ru">Telegram Bot</a></h1>
 <table style="width: 100%; table-layout: fixed;" align="center">
 <tbody>
  <tr>
