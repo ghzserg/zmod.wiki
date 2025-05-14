@@ -243,7 +243,7 @@ It can be called from:
 
 <div align="center">
 
-[![Back](/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/FAQ_en)
+[[/images/Back.svg]](https://github.com/ghzserg/zmod/wiki/FAQ_en)
 [![Top]](/images/Top.svg)](#zmod-macro-list)
 [![Forward](/images/Forward.svg)](Main_en#main-macro-list)
 
