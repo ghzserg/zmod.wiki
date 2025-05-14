@@ -235,8 +235,8 @@ Klipper 12, в тестовом режиме (по умолчанию отклю
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
 
 </div>
----
 
+---
 ### CHECK_SYSTEM
 
 Проверить операционную систему принтера на предмет повреждений файлов.
