@@ -11,7 +11,7 @@
    * [Telegram](https://github.com/ghzserg/zmod/wiki/Telegram_en)
  * [Changelog](https://github.com/ghzserg/zmod/wiki/Changelog_en)
 
-* [Главная](https://github.com/ghzserg/zmod/wiki/Home_ru)
+ * [Главная](https://github.com/ghzserg/zmod/wiki/Home_ru)
  * [Установка](https://github.com/ghzserg/zmod/wiki/Setup)
  * [FAQ](https://github.com/ghzserg/zmod/wiki/FAQ)
  * [Рекомендации](https://github.com/ghzserg/zmod/wiki/Recomendations)
