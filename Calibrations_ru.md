@@ -69,7 +69,7 @@ Cброс веса тензодатчиков. Вызывается при ка�
 Калибровка PID стола
 - TEMPERATURE - температура стола (80)
 
-После калибровки вызывает `SAVE_CONFIG`, см также [NEW_SAVE_CONFIG](#new_save_config-1)
+После калибровки вызывает `SAVE_CONFIG`, см также [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Main_ru#new_save_config)
 
 Если не хотите использовать автоматическое сохранение, используйте:
 ```
@@ -92,7 +92,7 @@ PID_CALIBRATE HEATER=heater_bed TARGET={temperature}
 
 Калибровать PID надо на ту температуру, на которой печатаете и с тем уровнем обдува, который используете.
 
-После калибровки вызывает `SAVE_CONFIG`, см также [NEW_SAVE_CONFIG](#new_save_config-1)
+После калибровки вызывает `SAVE_CONFIG`, см также [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Main_ru#new_save_config)
 
 Если не хотите использовать автоматическое сохранение, используйте:
 ```
