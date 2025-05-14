@@ -11,7 +11,7 @@
 
 <table style="width: 100%; table-layout: fixed;" align="center">
 <thead><tr>
-  <th colspan="3"><p align="center"><strong>🔷 Системные макросы 🔷</strong></p></th>
+  <th colspan="4"><p align="center"><strong>🔷 Системные макросы 🔷</strong></p></th>
 </tr></thead>
 <tbody>
  <tr>
