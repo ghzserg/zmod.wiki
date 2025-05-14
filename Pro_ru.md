@@ -55,53 +55,6 @@
 </div>
 
 ---
-## Пауза на слое
-
-Чтобы эти функции работали, нужно в стартовый код добавить:
-```
-SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
-```
-
-В код смены слоя добавить:
-```
-SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
-```
-
-<div align="center">
-
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#pro)
-
-</div>
-
----
-### SET_PAUSE_NEXT_LAYER
-
-Установить паузу/вызвать макрос на следующем слое
-- ENABLE - 0 - выключить, 1 - включить (1)
-- MACRO - макрос, для вызова (`PAUSE`)
-
-<div align="center">
-
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#pro)
-
-</div>
-
----
-### SET_PAUSE_AT_LAYER
-
-Включить/Выключить паузу на конкретном номере слоя
-
-- ENABLE - 0 - выключить, 1 - включить (1)
-- MACRO - макрос, для вызова (`PAUSE`)
-- LAYER - номер слоя (0)
-
-<div align="center">
-
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#pro)
-
-</div>
-
----
 <div align="center">
 
 [![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Telegram_ru)
