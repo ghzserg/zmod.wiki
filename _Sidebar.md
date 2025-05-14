@@ -1,7 +1,7 @@
  * [Home](https://github.com/ghzserg/zmod/wiki/Home)
  * [Install](https://github.com/ghzserg/zmod/wiki/Setup_en)
  * [FAQ](https://github.com/ghzserg/zmod/wiki/FAQ_en)
- * [Recommendations](https://github.com/ghzserg/zmod/wiki/Recommendations_en)
+ * [Recommendations](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
  * [Macro](https://github.com/ghzserg/zmod/wiki/Macros_en)
    * [Main](https://github.com/ghzserg/zmod/wiki/Main_en)
    * [Calibrations](https://github.com/ghzserg/zmod/wiki/Calibrations_en)
