@@ -1,4 +1,5 @@
 <h1 align="center">Zmod</h1>
+[Прочитать на русском языке](Zmod_ru)
 A macro is a small program written in Klipper/Gcode language.
 
 It can be called from:
