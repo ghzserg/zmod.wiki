@@ -62,6 +62,7 @@
 
 </div>
 
+---
 ### Регистрация бота
 
 Как зарегистрировать свой бот
@@ -77,6 +78,7 @@
 
 </div>
 
+---
 ### Развертывание сервера
 #### Установка телеграмм бота одной командой на Debian
 
@@ -108,6 +110,7 @@ apt update && apt install wget -y
 
 </div>
 
+---
 #### Установка телеграмм бота по шагам
 Берете файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) из `mod/telegram/` c принтера.
 
@@ -153,6 +156,7 @@ usermod -a -G docker tbot
 
 </div>
 
+---
 #### Добавление ssh ключей
 1. Заходим под пользователем `tbot`
    ```bash
@@ -173,6 +177,7 @@ usermod -a -G docker tbot
 
 </div>
 
+---
 #### Запуск ZSSH на принтере
 После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) c необходимыми параметрами.
 
