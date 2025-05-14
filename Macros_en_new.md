@@ -115,20 +115,23 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud">CHINA_CLOUD</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#save_moonraker">SAVE_MOONRAKER</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#led">LED</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#display_off_timeout">DISPLAY_OFF_TIMEOUT</a></td>
  </tr>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#fix_scv">FIX_SCV</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0011">FIX_E0011</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017">FIX_E0017</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#midi_on">MIDI_ON</a></td>
+ </tr>
+ <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#use_swap">USE_SWAP</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#display_off_timeout">DISPLAY_OFF_TIMEOUT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#new_save_config">NEW_SAVE_CONFIG</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#nice">NICE</a></td>
  </tr>
  <tr>
   <td align="center"></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#new_save_config">NEW_SAVE_CONFIG</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#nice">NICE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
+  <td align="center"></td>
   <td align="center"></td>
  </tr>
 </tbody>
@@ -240,9 +243,9 @@ It can be called from:
 
 <div align="center">
 
-[![⬅️ Back](/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/FAQ_en)
-[![⬆️ Top]](/images/Top.svg)](#zmod-macro-list)
-[![➡️ Forward](h/images/Forward.svg)](Main_en#main-macro-list)
+[![Back](/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/FAQ_en)
+[![Top]](/images/Top.svg)](#zmod-macro-list)
+[![Forward](/images/Forward.svg)](Main_en#main-macro-list)
 
 </div>
 
