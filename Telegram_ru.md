@@ -28,13 +28,6 @@
  </tbody>
 </table>
 
-<div align="center">
-
-[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_ru)
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
-[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
-
-</div>
 
 ## Telegram Bot
 ### Описание
@@ -188,5 +181,14 @@ usermod -a -G docker tbot
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_ru)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
 
 </div>
