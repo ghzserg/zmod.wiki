@@ -1,4 +1,7 @@
 <h1 align="center">Main</h1>
+
+*[Read in English](https://github.com/ghzserg/zmod/wiki/Main_en)*
+
 Макрос - это небольшая программа на языке Klipper/Gcode. 
 
 Он может вызываться:

@@ -1,4 +1,7 @@
 # Список макросов ZMOD
+
+*[Read in English](https://github.com/ghzserg/zmod/wiki/Macros_en)*
+
 Макрос - это небольшая программа на языке Klipper/Gcode. 
 
 Он может вызываться:

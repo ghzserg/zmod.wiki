@@ -1,5 +1,8 @@
 <h1 align="center">Calibrations</h1>
-Макрос - это небольшая программа на языке Klipper/Gcode. 
+
+*[Read in English](https://github.com/ghzserg/zmod/wiki/Calibrations_en)*
+
+Макрос - это небольшая программа на языке Klipper/Gcode.
 
 Он может вызываться:
 - Из файла GCODE

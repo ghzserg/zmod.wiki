@@ -1,4 +1,7 @@
 <h1 align="center">Global</h1>
+
+*[Read in English](https://github.com/ghzserg/zmod/wiki/Global_en)*
+
 Макрос - это небольшая программа на языке Klipper/Gcode. 
 
 Он может вызываться:
