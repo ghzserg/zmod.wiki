@@ -292,6 +292,7 @@ WEIGHT - вес в граммах (1500)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 
 Пример: `SAVE_ZMOD_DATA FORCE_MD5=1`
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
@@ -307,13 +308,6 @@ WEIGHT - вес в граммах (1500)
 
 Пример: `SAVE_ZMOD_DATA DISABLE_SKEW_CORRECT=1`
 
-<div align="center">
-
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
-
-</div>
-
----
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
