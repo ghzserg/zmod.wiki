@@ -312,7 +312,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 ---
 <div align="center">
 
-[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Macros_ru)
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Macros)
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#main)
 [![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Calibrations_ru)
 
