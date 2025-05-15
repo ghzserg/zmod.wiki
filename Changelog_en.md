@@ -1,6 +1,6 @@
 # Changelog  
 - [Version History](#version-history)  
-  - [Version 1.5.2](#version-151)
+  - [Version 1.5.2](#version-152)
   - [Version 1.5.1](#version-151)
   - [Version 1.5.0](#version-150)
   - [Version 1.4.3](#version-143)
