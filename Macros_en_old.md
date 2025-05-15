@@ -34,8 +34,8 @@ Replaces the native start G-code (if using the screen, add M140/M190 for bed tem
 - **INTERNAL**: For Pro versions in headless mode: 0 = external airflow, 1 = internal recirculation (1).
 
 **Notes:**
-- Any calibration (FORCE_KAMP or FORCE_LEVELING) triggers [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros_en#clear_nozzle).
-- During START_PRINT, [ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Macros_en#zssh_reload) restores SSH connections if needed.
+- Any calibration (FORCE_KAMP or FORCE_LEVELING) triggers [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros_en_old#clear_nozzle).
+- During START_PRINT, [ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Macros_en_old#zssh_reload) restores SSH connections if needed.
 
 **Example for Orca with native screen:**
 Replace the start G-code with:
@@ -61,8 +61,8 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 [Bed leveling options](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-bed-leveling-methods-are-available)
 
-#### Global Flags (set via [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data)):
-- **PRECLEAR**: Enable nozzle pre-cleaning in [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros_en#clear_nozzle) (0 = off, 1 = on).
+#### Global Flags (set via [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_en_old#save_zmod_data)):
+- **PRECLEAR**: Enable nozzle pre-cleaning in [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros_en_old#clear_nozzle) (0 = off, 1 = on).
 - **CLEAR**: Nozzle purge method (LINE_PURGE).
 - **PRINT_LEVELING**: Always build a bed mesh before printing (0 = off, 1 = on).
 - **USE_KAMP**: Use adaptive mesh (KAMP) instead of full mesh (0 = off, 1 = on).
@@ -79,7 +79,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 ### END_PRINT
 Replaces the native end G-code.
 
-#### Global Flags (set via [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data)):
+#### Global Flags (set via [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_en_old#save_zmod_data)):
 - **AUTO_REBOOT**: Auto-reboot after print (0 = off, 1 = reboot, 2 = firmware restart).
 - **CLOSE_DIALOGS**: Auto-close dialogs post-print (0 = off, 1 = slow, 2 = fast).
 - **STOP_MOTOR**: Disable motors 25 seconds after print (1 = on).
@@ -92,7 +92,7 @@ Adaptive bed leveling with nozzle cleaning.
 - **EXTRUDER_TEMP**: Extruder temperature (240).
 - **BED_TEMP**: Bed temperature (80).
 
-**Recommended:** Use [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_en#start_print) with `SAVE_ZMOD_DATA PRINT_LEVELING=1 USE_KAMP=1`.
+**Recommended:** Use [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_en_old#start_print) with `SAVE_ZMOD_DATA PRINT_LEVELING=1 USE_KAMP=1`.
 
 ---
 
@@ -808,7 +808,7 @@ ZMOD automatically creates SSH keys for passwordless authentication:
 - Private key: `/mod_data/ssh.key` → Used by the printer for SSH connections.
 
 **Setup via Macro:**
-Use the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#zssh_on) macro with these parameters:
+Use the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en_old#zssh_on) macro with these parameters:
 - `SSH_SERVER`: Server IP/hostname.
 - `SSH_PORT`: SSH port (usually 22).
 - `SSH_USER`: Server username.
@@ -878,7 +878,7 @@ bash <(wget --cache=off -qO- https://github.com/ghzserg/zmod_ff5m/raw/1.5/telegr
 ---
 
 ### Printer Configuration
-Run the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#zssh_on) macro on the printer with your server details. SSH tunnels automatically restart 3 minutes after reboots.
+Run the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en_old#zssh_on) macro on the printer with your server details. SSH tunnels automatically restart 3 minutes after reboots.
 
 **Example:**
 ```

@@ -54,7 +54,7 @@ The built-in camera consumes excessive memory and offers poor image quality. Use
 **On the printer screen:**  
 `Settings` -> `Camera Tab` -> Disable `Camera` and `Video` toggles.  
 
-Then, run the [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on) macro.  
+Then, run the [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on) macro.  
 
 - [What is an alternative camera?](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-is-an-alternative-camera)  
 - [I installed ZMOD, and my camera disappeared! It worked in Orca-FF!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)  
@@ -75,7 +75,7 @@ Disabling them also enables faster dialog closure after printing and native bed 
 
 Instead, use the [Telegram Bot](https://github.com/ghzserg/zmod/wiki/Macros_en).  
 
-[More about Chinese cloud services](https://github.com/ghzserg/zmod/wiki/Macros_en#china_cloud).  
+[More about Chinese cloud services](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud).  
 
 ---
 
@@ -89,7 +89,7 @@ If you use object exclusion and filenames contain non-English characters, the pr
 
 ### Enable [MD5] Checksum Control  
 
-1. Add [CHECK_MD5](https://github.com/ghzserg/zmod/wiki/Macros_en#check_md5) to your workflow.  
+1. Add [CHECK_MD5](https://github.com/ghzserg/zmod/wiki/System_en#check_md5) to your workflow.  
 2. Modify post-processing scripts to include [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.bat) (Windows) or [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.sh) (Linux).  
 
 **In Orca:**  
@@ -98,7 +98,7 @@ If you use object exclusion and filenames contain non-English characters, the pr
 C:\path\to\addMD5.bat;  
 ```  
 
-[Details](https://github.com/ghzserg/zmod/wiki/Macros_en#check_md5)  
+[Details](https://github.com/ghzserg/zmod/wiki/System_en#check_md5)  
 
 *hamster*  
 
@@ -119,7 +119,7 @@ The native FF protocol occasionally transfers corrupted files and lacks metadata
 
 ### Enable Fix for E0017 Error  
 
-[E0017 Fix](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_e0017)  
+[E0017 Fix](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)  
 
 Enabled by default.  
 
@@ -129,7 +129,7 @@ Enabled by default.
 
 Resolves `E0011` and `Communication timeout during homing` errors.  
 
-[E0011 Fix](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_e0011)  
+[E0011 Fix](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0011)  
 
 **Experimental feature** — disabled by default.  
 
@@ -139,13 +139,13 @@ Resolves `E0011` and `Communication timeout during homing` errors.
 
 Improper printer shutdowns can corrupt the filesystem, leading to minor or major bugs.  
 
-The [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros_en#check_system) macro checks file MD5 hashes and repairs symbolic links if needed.  
+The [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_en#check_system) macro checks file MD5 hashes and repairs symbolic links if needed.  
 
 ---
 
 ### Enable Nozzle Collision Detection  
 
-Disabled by default. Enable using the [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Macros_en#nozzle_control) macro:  
+Disabled by default. Enable using the [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control) macro:  
 
 ```  
 NOZZLE_CONTROL WEIGHT=0  

@@ -62,8 +62,8 @@ Parameters:
 - `INTERNAL` — For PRO version without native screen: `0` = external air intake, `1` = internal air circulation (default: `1`)
 
 **Notes:**
-- Any calibration (e.g., `FORCE_KAMP`/`FORCE_LEVELING`) triggers [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros_en#CLEAR_NOZZLE).
-- `[ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Macros_en#zssh_reload)` is called during `START_PRINT` to restore SSH if needed.
+- Any calibration (e.g., `FORCE_KAMP`/`FORCE_LEVELING`) triggers [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Global_en#clear_nozzle).
+- `[ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_reload)` is called during `START_PRINT` to restore SSH if needed.
 
 **Example for Orca with native screen:**
 Replace the start G-code with:
@@ -157,7 +157,7 @@ Parameters:
 - `EXTRUDER_TEMP` — extruder temperature (default: `230`)
 - `BED_TEMP` — bed temperature (default: `80`)
 
-*`PRECLEAR` (set via `SAVE_ZMOD_DATA PRECLEAR=1`) enables pre-cleaning. [Learn more](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data).*
+*`PRECLEAR` (set via `SAVE_ZMOD_DATA PRECLEAR=1`) enables pre-cleaning. [Learn more](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data).*
 
 <div align="center">
 

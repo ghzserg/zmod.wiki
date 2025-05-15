@@ -46,7 +46,7 @@ Key locations:
 - `‎/mod_data/ssh.key` — private key. Used by the printer to connect to the server.
 
 You don’t need the keys themselves.
-Simply call the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#zssh_on) macro with the following parameters:
+Simply call the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_on) macro with the following parameters:
 - `SSH_SERVER` — IP or hostname of your server
 - `SSH_PORT` — SSH port on the server (default: 22)
 - `SSH_USER` — SSH server username
@@ -179,7 +179,7 @@ usermod -a -G docker tbot
 
 ---
 #### Starting ZSSH on the Printer
-After setup, run the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#zssh_on) macro on the printer with the required parameters.
+After setup, run the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_on) macro on the printer with the required parameters.
 
 SSH will automatically restart 3 minutes after each reboot.
 

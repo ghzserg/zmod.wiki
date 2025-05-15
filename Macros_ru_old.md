@@ -139,9 +139,9 @@ LANG LANG=en
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset, т.к. его устанавливает родной экран (True - для родного экрана / False - работа без родного экрана)
 - INTERNAL - Для PRO версии при работе без родного экрана, 0 - включить внешний забор воздуха, 1 - включить внутреннюю рециркуляцию (1)
 
-*Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE)*
+*Любой вызов калибровки FORCE_KAMP или FORCE_LEVELING вызывает [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#CLEAR_NOZZLE)*
 
-*Во время запуска START_PRINT вызывается [ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Macros#zssh_reload), который восстанавливает SSH подключение, если это требуется*
+*Во время запуска START_PRINT вызывается [ZSSH_RELOAD](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#zssh_reload), который восстанавливает SSH подключение, если это требуется*
 
 Пример для Orca c родным экраном. Удаляете  стартовый код и ставите то что ниже
 ```
@@ -168,15 +168,15 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 *дикобраз*
 
-#### Это не параметры START_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0-start_print):
-- [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#preclear) - использовать пред очистку сопла в [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE) 0-нет, 1-да (0).
-- [CLEAR](https://github.com/ghzserg/zmod/wiki/Macros#clear) - Выбрать алгоритм очистки сопла (LINE_PURGE) 
-- [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling) - при каждой печати строить карту стола 0-нет, 1-да (0).
-- [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Macros#use_kamp) - Где возможно использовать адаптивную карту стола(KAMP), вместо полной карты стола 0-нет, 1-да (0)
-- [DISABLE_PRIMING](https://github.com/ghzserg/zmod/wiki/Macros#disable_priming) - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
-- [FORCE_MD5](https://github.com/ghzserg/zmod/wiki/Macros#force_md5) - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+#### Это не параметры START_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0-start_print):
+- [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#preclear) - использовать пред очистку сопла в [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#CLEAR_NOZZLE) 0-нет, 1-да (0).
+- [CLEAR](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#clear) - Выбрать алгоритм очистки сопла (LINE_PURGE) 
+- [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#print_leveling) - при каждой печати строить карту стола 0-нет, 1-да (0).
+- [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#use_kamp) - Где возможно использовать адаптивную карту стола(KAMP), вместо полной карты стола 0-нет, 1-да (0)
+- [DISABLE_PRIMING](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#disable_priming) - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
+- [FORCE_MD5](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#force_md5) - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
-- [DISABLE_SKEW_CORRECT](https://github.com/ghzserg/zmod/wiki/Macros#disable_skew_correct) - 1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
+- [DISABLE_SKEW_CORRECT](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#disable_skew_correct) - 1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
 - AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да, 2-FIRMWARE_RESTART(только без родного экрана, с экраном REBOOT) (0).
 - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да медленно, 2-да быстро *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> **включить ползунок** "Только локальные сети"* (0).
 - STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1).
@@ -196,7 +196,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 Замена родного конечного g-code
 
-#### Это не параметры END_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BE%D0%BA%D0%BE%D0%BD%D1%87%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B8-%D0%BE%D1%82%D0%BC%D0%B5%D0%BD%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-end_print)
+#### Это не параметры END_PRINT, это глобальные флаги/параметры, которые ставится через [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BE%D0%BA%D0%BE%D0%BD%D1%87%D0%B0%D0%BD%D0%B8%D0%B8-%D0%B8-%D0%BE%D1%82%D0%BC%D0%B5%D0%BD%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-end_print)
 - AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да,2-FIRMWARE_RESTART(только без родного экрана, с экраном REBOOT) (0).
 - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да медленно, 2-да быстро *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> **включить ползунок** "Только локальные сети"* (0).
 - STOP_MOTOR - Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1)
@@ -215,7 +215,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
 
-Но лучше  использовать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0-start_print) PRINT_LEVELING=1 USE_KAMP=1
+Но лучше  использовать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0-start_print) PRINT_LEVELING=1 USE_KAMP=1
 
 Рекомендуется также поставить `SAVE_ZMOD_DATA CLEAR=LINE_PURGE`, что позволит использовать место для очистки, там где снята карта стола.
 
@@ -235,7 +235,7 @@ M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
 ```
 
-Но лучше  использовать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0-start_print) PRINT_LEVELING=1
+Но лучше  использовать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BF%D1%80%D0%B8-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B5-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0-start_print) PRINT_LEVELING=1
 
 [Какие есть варианты снятия карты стола?](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B5%D1%81%D1%82%D1%8C-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B-%D1%81%D0%BD%D1%8F%D1%82%D0%B8%D1%8F-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0)
 
@@ -258,7 +258,7 @@ M104 S[nozzle_temperature_initial_layer]
 - EXTRUDER_TEMP - температура экструдера (230)
 - BED_TEMP - температура стола (80)
 
-*PRECLEAR - использовать пред очистку сопла в [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE) 0-нет, 1-да (0). Это не параметр CLEAR_NOZZLE, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)*
+*PRECLEAR - использовать пред очистку сопла в [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#CLEAR_NOZZLE) 0-нет, 1-да (0). Это не параметр CLEAR_NOZZLE, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#save_zmod_data)*
 
 ### LED_ON
 
@@ -533,7 +533,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 Второй вариант. Написать в консоли Fluidd нужную команду например: `SAVE_ZMOD_DATA CLOSE_DIALOGS=2`
 
-[Прочитать сохраненные параметры](https://github.com/ghzserg/zmod/wiki/Macros#get_zmod_data)
+[Прочитать сохраненные параметры](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#get_zmod_data)
 
 #### Параметры используемые при начале печати, построении карты стола [START_PRINT]:
 ##### MIDI_START
@@ -587,7 +587,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 Проверять MD5 сумму файла, при ошибке - удалять файл. 0-не проверять, 1 - проверять (1)
 
-*Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros#check_md5)
+*Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 
 Пример: `SAVE_ZMOD_DATA FORCE_MD5=1`
@@ -938,7 +938,7 @@ GuppyScreen - альтернативная реализация экрана:
 *Не нужно включать этот макрос в  g-code.*
 После перезагрузки экран будет работать ещё 3 минуты, но он не влияет на z-offset и печать идёт, не через него.
 
-Чтобы изменить время активации альтернативного экрана [используйте глобальные параметры](https://github.com/ghzserg/zmod/wiki/Macros#display_off_timeout)
+Чтобы изменить время активации альтернативного экрана [используйте глобальные параметры](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#display_off_timeout)
 
 Настройте START_PRINT. Установите нужный z-offset через него или через глобальные параметры.
 
@@ -1104,7 +1104,7 @@ chmod +x ff5m.sh
 ZSSH_ON SSH_SERVER=remote.server.ru SSH_PORT=22 SSH_USER=tbot VIDEO_PORT=8080 MOON_PORT=7125 REMOTE_RUN="./ff5m.sh bot1"
 ```
 
-[Подробнее про работу телеграмм бота](https://github.com/ghzserg/zmod/wiki/Macros#telegram-bot)
+[Подробнее про работу телеграмм бота](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#telegram-bot)
 
 SSH запускается через 3 минуты  после  старта  klipper.
 
@@ -1138,7 +1138,7 @@ SSH запускается через 3 минуты  после  старта  
 - ‎`/mod_data/ssh.key` - закрытый ключ. Используется принтером для подключения к серверу.
 
 Сами ключи вам по сути не нужны.
-Вам достаточно вызвать макрос [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) передав следующие параметры:
+Вам достаточно вызвать макрос [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#zssh_on) передав следующие параметры:
 - SSH_SERVER - ip или имя вашего сервера
 - SSH_PORT - порт ssh на сервере - обычно 22
 - SSH_USER - имя  пользователя на ssh сервере
@@ -1236,6 +1236,6 @@ cat >.ssh/authorized_keys
 Вводите открытый ключ из файла `mod_data/ssh.pub.txt`. Потом  `Ctrl + d` 
 
 #### Запуск ZSSH на принтере
-После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on) c необходимыми параметрами.
+После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#zssh_on) c необходимыми параметрами.
 
 После  каждой перезагрузки ssh, будет запускаться автоматически через 3 минуты.

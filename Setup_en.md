@@ -51,7 +51,7 @@ If the mod displays `Обновите ZMOD с флешки` ("Update ZMOD via US
 
 **Updating via USB preserves all data.**  
 
-**Simplest method:** Use the [ZFLASH](https://github.com/ghzserg/zmod/wiki/Macros_en#zflash) macro. Insert the USB drive, reboot the printer, and run `ZFLASH`. The macro will:  
+**Simplest method:** Use the [ZFLASH](https://github.com/ghzserg/zmod/wiki/Zmod_en#zflash) macro. Insert the USB drive, reboot the printer, and run `ZFLASH`. The macro will:  
 - Check for the latest version.  
 - Download the latest release for your printer model.  
 - Verify checksums.  
@@ -84,8 +84,8 @@ After installation:
 
 ## Removing or Temporarily Disabling the Mod  
 
-- **[SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros_en#skip_zmod)**: Reboots without starting Moonraker/Fluidd.  
-- **[REMOVE_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros_en#remove_zmod)**: Fully uninstalls the mod.  
+- **[SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Zmod_en#skip_zmod)**: Reboots without starting Moonraker/Fluidd.  
+- **[REMOVE_ZMOD](https://github.com/ghzserg/zmod/wiki/Zmod_en#remove_zmod)**: Fully uninstalls the mod.  
 
 **Recommended method:** Use the `REMOVE_ZMOD` macro. Use USB removal only if macros are unavailable.  
 

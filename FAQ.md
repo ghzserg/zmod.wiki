@@ -66,23 +66,23 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 
 #### Что есть в ZMOD и чего нет в KlipperMod:
 - Поддержка AD5X
-- Поддержка [следующих языков](https://github.com/ghzserg/zmod/wiki/Macros#lang): Английский, Немецкий, Французский, Итальянский, Испанский, Китайский, Японский, Корейский 
+- Поддержка [следующих языков](https://github.com/ghzserg/zmod/wiki/Global_ru#lang): Английский, Немецкий, Французский, Итальянский, Испанский, Китайский, Японский, Корейский 
 - Работа с родным экраном
-- [Восстановление печати при сбое питания](https://github.com/ghzserg/zmod/wiki/Macros#zrestore)
-- [Автоматическая остановка печати при отрыве детали или ударе сопла о стол](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control).
-- Адаптивное снятие карты стола [KAMP](https://github.com/ghzserg/zmod/wiki/Macros#kamp)
-- [Снятие шейперов c генерацией графиков](https://github.com/ghzserg/zmod/wiki/Macros#zshaper) с учетом [SCV](https://github.com/ghzserg/zmod/wiki/Macros#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)).
-- [Регулировка винтов стола](https://github.com/ghzserg/zmod/wiki/Macros#bed_level_screws_tune)
-- Калибровка PID [экструдера](https://github.com/ghzserg/zmod/wiki/Macros#pid_tune_extruder) и [стола](https://github.com/ghzserg/zmod/wiki/Macros#pid_tune_bed) в том числе через GuppyScreen.
-- [Контроль MD5](https://github.com/ghzserg/zmod/wiki/Macros#check_md5), при передаче файла по сети 
+- [Восстановление печати при сбое питания](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zrestore)
+- [Автоматическая остановка печати при отрыве детали или ударе сопла о стол](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control).
+- Адаптивное снятие карты стола [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#kamp)
+- [Снятие шейперов c генерацией графиков](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#zshaper) с учетом [SCV](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)).
+- [Регулировка винтов стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#bed_level_screws_tune)
+- Калибровка PID [экструдера](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_extruder) и [стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_bed) в том числе через GuppyScreen.
+- [Контроль MD5](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5), при передаче файла по сети 
 - Автоматическое обновление `Fluidd`/`Mainsail`/`Moonraker` и ZMOD по сети
-- Реализован [COLDPULL/Колдпул](https://github.com/ghzserg/zmod/wiki/Macros#coldpull) (очистка сопла) без насилия. Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
+- Реализован [COLDPULL/Колдпул](https://github.com/ghzserg/zmod/wiki/Filament_ru#coldpull) (очистка сопла) без насилия. Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
 - [Entware](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%B2-zmod-%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82-entware---%D0%BA%D0%B0%D0%BA-%D0%B8%D0%BC-%D0%B2%D0%BE%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F)
-- Исправлена ошибка [E0011](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0011)
-- Исправлена ошибка [E0017](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017)
-- [Проверка и восстановление файлов/прав/символических ссылок родной файловой системы](https://github.com/ghzserg/zmod/wiki/Macros#check_system)
+- Исправлена ошибка [E0011](https://github.com/ghzserg/zmod/wiki/System_ru#fix_e0011)
+- Исправлена ошибка [E0017](https://github.com/ghzserg/zmod/wiki/System_ru#fix_e0017)
+- [Проверка и восстановление файлов/прав/символических ссылок родной файловой системы](https://github.com/ghzserg/zmod/wiki/System_ru#check_system)
 - Дополнительно GuppyScreen поддерживает: калибровка PID, управление заслонкой, откат из прошивки, очистка сопла, сброс тензодатчиков, регулировка винтов, ColdPull, доработана карта стола
-- [Отключаются китайские облака](https://github.com/ghzserg/zmod/wiki/Macros#china_cloud)
+- [Отключаются китайские облака](https://github.com/ghzserg/zmod/wiki/Global_ru#china_cloud)
 - Исправлена работа вентиляторов обдува драйверов. Они автоматически включаются при работе моторов. На родной прошивке - только при печати.
 
 #### Что есть в ZMOD и чего нет в родной прошивке:
@@ -105,7 +105,7 @@ M104 S[nozzle_temperature_initial_layer]
 
 - [Установите последнее обновление родной прошивки и ZMOD](https://github.com/ghzserg/zmod/wiki/Recomendations#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B8-%D0%B8-zmod)
 - Прочитайте [особенности работы](https://github.com/ghzserg/zmod?tab=readme-ov-file#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8) *бизон*
-- Вы могли отключить экран. Включите его макросом [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/Macros#display_on)
+- Вы могли отключить экран. Включите его макросом [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/System_ru#display_on)
 
 ### Надо ли менять что-то в стартовом коде
 
@@ -134,7 +134,7 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 ```
 Через меню экрана принтера перейти на вкладку `Настройки` -> `Иконка WiFi` -> `Сетевой режим` -> включить ползунок `Только локальные сети`.
 
-Прочитайте документацию к [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), это позволит вам использовать расширенные и полезные функции ZMOD
+Прочитайте документацию к [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print) и [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data), это позволит вам использовать расширенные и полезные функции ZMOD
 
 Если хотите воспользоваться откатом из прошивки, то прочитайте [документацию](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BE%D1%82%D0%BA%D0%B0%D1%82-%D0%B8%D0%B7-%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B8) и добавьте 
 `Профиль прутка` -> `Дополнительно` -> `Стартовый G-код прутка`
@@ -151,9 +151,9 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 Смещение Z из Fluidd/Mainsail/GuppyScreen влияет **только до перезагрузки** и менять его без понимая, куда движется сопло не стоит.
 
-Любой вызов `SET_GCODE_OFFSET` (а он автоматически вызывается при изменении смещения Z из Fluid/Mainsail/GuppyScreen) сохраняет текущий z-offset в глобальные параметры мода. Но это сохраненное значение используется только в том случае, если указан глобальный параметр [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Macros#load_zoffset)(который по умолчанию отключен, для вклчючения `SAVE_ZMOD_DATA LOAD_ZOFFSET=1`), не используется родной экран и используется макрос [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print).
+Любой вызов `SET_GCODE_OFFSET` (а он автоматически вызывается при изменении смещения Z из Fluid/Mainsail/GuppyScreen) сохраняет текущий z-offset в глобальные параметры мода. Но это сохраненное значение используется только в том случае, если указан глобальный параметр [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Global_ru#load_zoffset)(который по умолчанию отключен, для вклчючения `SAVE_ZMOD_DATA LOAD_ZOFFSET=1`), не используется родной экран и используется макрос [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print).
 
-Также для задания Z-offset можно использовать параметры [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print)
+Также для задания Z-offset можно использовать параметры [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print)
 - Z_OFFSET - Установить Z офсет (0.0)
 - SKIP_ZOFFSET - Для печати с родного экрана не устанавливать Z offset, т.к. его устанавливает родной экран (True - для родного экрана / False - работа без родного экрана)
 
@@ -172,7 +172,7 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 - `auto` - она автоматически подгружается при включении принтера. 
 
 Если вы хотите использовать другую карту при печати, то автокалибровку в глобальных параметрах надо выключить(`SAVE_ZMOD_DATA PRINT_LEVELING=0`):
-- укажите ее через параметр `MESH` макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print). `START_PRINT MESH=moya_karta_na_80_gradusov`.
+- укажите ее через параметр `MESH` макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print). `START_PRINT MESH=moya_karta_na_80_gradusov`.
 - загрузите в любом удобном месте (например в профиле прутка) через команду `BED_MESH_PROFILE LOAD=moya_karta_na_80_gradusov`. Убедитесь что у вас используется одна и таже карта в профиле прутка и `START_PRINT`, или отключите очистку сопла в `START_PRINT`, запуская ее через профиль прутка.
 - снимите заранее карту стола через макрос [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-%D0%B2%D0%BE-fluidd). `AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=moya_karta_na_80_gradusov`.
 
@@ -182,9 +182,9 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 Параметр `PRINT_LEVELING`:
 - Снимает карту стола при каждой печати
 - Если работаете с экраном, то карту  стола снимает родной экран, так как если бы выбрали файл с экрана и нажали галочку `Выравнивание`. Если параметр равен 1 `SAVE_ZMOD_DATA PRINT_LEVELING=1`, то когда вы отправляете файлы через Orca/Fluidd/Mainsail, принтер считает, что вы с родного экрана выбрали файл для печати и поставили галочку `Выравнивание`. При каждой печати в этом случае будет сниматься карта стола.
-- Если работаете без родного экрана и используете макрос [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) в начальном G-коде, то при каждой печати тоже будет сниматься карта стола
+- Если работаете без родного экрана и используете макрос [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print) в начальном G-коде, то при каждой печати тоже будет сниматься карта стола
 
-  Для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), параметр [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling)
+  Для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data), параметр [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Global_ru#zshaper)
 
   ```SAVE_ZMOD_DATA PRINT_LEVELING=1``` *(нужно вводить к консоль Fluidd/Mainsail)*. В этом случае карта стала будет сниматься при каждой печати.
 
@@ -196,12 +196,12 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 - Можно включить адаптивное снятие карты стола (KAMP), тогда  будет сниматься не весь стол, а только те части, где есть модели для печати. 
   **Автоматически снятие карты стола не запускается!**. Этот параметр говорит, что если вызывается снятие карты стола, то запускать вместо него KAMP.
 
-  Для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data), параметр [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling)
+  Для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data), параметр [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Global_ru#zshaper)
 
   ```SAVE_ZMOD_DATA USE_KAMP=1``` *(нужно вводить к консоль Fluidd/Mainsail)*. В этом случае, будет использоваться адаптивная карта стола везде, где возможно, в том числе и при снятии карты стола родным экраном по сети. 
 
 #### Через изменение стартового кода и макрос START_PRINT
-Если вы не хотите пользоваться глобальными параметрами *(SAVE_ZMOD_DATA PRINT_LEVELING=0)*, то вам доступны следующие параметры макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print), который прописывается в стартовый G-код.
+Если вы не хотите пользоваться глобальными параметрами *(SAVE_ZMOD_DATA PRINT_LEVELING=0)*, то вам доступны следующие параметры макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print), который прописывается в стартовый G-код.
 - FORCE_LEVELING - принудительно строить карту стола, True - строить, False - не строить (False)
 - FORCE_KAMP - запустить построение адаптивной карты стола, True - да, False - нет (False)
 - SKIP_LEVELING - не строить карту стола ни при каком условии. Сильнее FORCE_KAMP и FORCE_LEVELING (False)
@@ -223,7 +223,7 @@ M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
 ```
 
-Алгоритм снятия карты стола в макросе [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print):
+Алгоритм снятия карты стола в макросе [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print):
 1. Если MESH не пустой, то загружается карта с именем записанном в параметре MESH
 2. Если SKIP_LEVELING = True - то карта стола не будет сниматься ни при каких условиях
 3. В противном случае, если стоит `FORCE_CAMP=True`, то снимается KAMP
@@ -231,7 +231,7 @@ M104 S[nozzle_temperature_initial_layer]
 
 #### Через макросы и кнопки во Fluidd
 Если вы не хотите использовать макрос `START_PRINT` и глобальные параметры, то доступны следующие макросы:
-- [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Macros#auto_full_bed_level) - снятие карты стола с очисткой сопла при заданной температуре стола и экструдера. *Выключает нагрев после снятия карты.*. 
+- [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#auto_full_bed_level) - снятие карты стола с очисткой сопла при заданной температуре стола и экструдера. *Выключает нагрев после снятия карты.*. 
 
    Этот же макрос можно вызвать кнопкой Fluidd/Mainsail, называется он `КАЛИБРОВКА СТОЛА`. Сняв карту стола при определенной температуре, можно нажать кнопку `Сохранить параметры` и карта стола сохранится в файл `printer.cfg`.
 
@@ -241,7 +241,7 @@ M104 S[nozzle_temperature_initial_layer]
    M190 S[bed_temperature_initial_layer_single]
    M104 S[nozzle_temperature_initial_layer]
    ```
-- [KAMP](https://github.com/ghzserg/zmod/wiki/Macros#kamp) - Адаптивная калибровка стола с очисткой сопла
+- [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#kamp) - Адаптивная калибровка стола с очисткой сопла
   ```KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]```
 - BED_MESH_CALIBRATE - снятие карты стола стандартным макросом klipper. **Не рекомендуется использовать**, т.к. не производится очистка сопла, а значит результаты будут некорректными. **Адаптивная карта  стола  из Orca, совсем не рекомендуется**, т.к. в ней нет рандомизации снятия точек, а это значит что при печати одинаковых моделей сопло каждый раз будет брать замеры в одних и тех же точках, что приведет к появлению микролунок, и как следствие к некорректной карте стола.
 
@@ -255,9 +255,9 @@ M104 S[nozzle_temperature_initial_layer]
 Если вы загружаете карту, через команды KLIPPER в профиле прутка, убедитесь что у вас используется одна и таже карта в `START_PRINT` и профиле прутка, или отключайте очистку сопла в START_PRINT и запускайте ее отдельно через профиль прутка.
 
 Настоятельно рекомендуется прочитать варианты очистки сопла:
-- [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#clear_nozzle) - Очистка сопла как в родной прошивке
-- Параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#preclear) - Дополнительная очистка сопла при снятии карты стола.
-- Параметр [CLEAR](https://github.com/ghzserg/zmod/wiki/Macros#clear) - четыре алгоритма (можно добавить свой) очистки сопла линией, перед печатью.
+- [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Global_ru#clear_nozzle) - Очистка сопла как в родной прошивке
+- Параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Global_ru#preclear) - Дополнительная очистка сопла при снятии карты стола.
+- Параметр [CLEAR](https://github.com/ghzserg/zmod/wiki/Global_ru#clear) - четыре алгоритма (можно добавить свой) очистки сопла линией, перед печатью.
 
 ### Почему в документации периодически встречаются названия животных?
 
@@ -281,13 +281,13 @@ M104 S[nozzle_temperature_initial_layer]
 
 В нашем принтере  128 мегабайт памяти, половину ест система, а 13 мегабайт (20 в старых версиях родной прошивки) съедает управление родным экраном. 
 
-Если [отключить родной экран](https://github.com/ghzserg/zmod/wiki/Macros#display_off), то мы экономим память. 
+Если [отключить родной экран](https://github.com/ghzserg/zmod/wiki/System_ru#display_off), то мы экономим память. 
 
 Но в этом случае начинают по другому работать встроенные средства печати (cтарт печати, пауза, восстановление, отмена, окончание печати, отправка файлов на печать, восстановление после сбоя электропитания). 
 
 Именно поэтому необходимо менять стартовый и конечный G код. *лось*
 
-Также, при работе без родного экрана, принтер не выставляет Z-offset записанный на экране, и его необходимо передавать как параметр в [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print) или через глобальные параметры. [Подробнее](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-z-offset)
+Также, при работе без родного экрана, принтер не выставляет Z-offset записанный на экране, и его необходимо передавать как параметр в [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print) или через глобальные параметры. [Подробнее](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-z-offset)
 
 Прочитайте [особенности работы без родного экрана](https://github.com/ghzserg/zmod/blob/main/README.md#%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B1%D0%B5%D0%B7-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0).
 
@@ -313,10 +313,10 @@ M104 S[nozzle_temperature_initial_layer]
 - Только одно соединение с камерой. Открыв ее в орке, в браузере вы ее уже не увидите
 - Периодические отвалы изображения
 
-Альтернативная камера использует патч от Александра (который сокращает потребление оперативной памяти), позволяет изменить разрешение, fps, разрешить множественные подключения, не пережимает картинку, легко перезапускается и настраивается [макросом](https://github.com/ghzserg/zmod/wiki/Macros#camera_on). *заяц*
+Альтернативная камера использует патч от Александра (который сокращает потребление оперативной памяти), позволяет изменить разрешение, fps, разрешить множественные подключения, не пережимает картинку, легко перезапускается и настраивается [макросом](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on). *заяц*
 
 - Отключите на экране принтера родную камеру.
-- Вызовите макрос [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros#camera_on)
+- Вызовите макрос [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on)
 
 Прочитайте: [Я установил принтер, а ZMOD спрятал мою камеру!](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D0%BB-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80-%D0%B0-zmod-%D1%81%D0%BF%D1%80%D1%8F%D1%82%D0%B0%D0%BB-%D0%BC%D0%BE%D1%8E-%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D1%83-%D0%B2-orca-ff-%D1%8F-%D0%B5%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BB-%D0%B0-%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D1%8C-%D0%BE%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%BF%D0%B0%D0%BB%D0%B0)
 
@@ -337,7 +337,7 @@ M104 S[nozzle_temperature_initial_layer]
 - URL-адрес потока: `/webcam/?action=stream`
 - URL-адрес снимка: `/webcam/?action=snapshot`
 
-Если хотите настраивать разрешение, fps, использовать камеру из Telegram бота, снизить потребление оперативной памяти, разрешить параллельные подключения, то нужно использовать [альтернативную камеру](https://github.com/ghzserg/zmod/wiki/Macros#camera_on). *крот*
+Если хотите настраивать разрешение, fps, использовать камеру из Telegram бота, снизить потребление оперативной памяти, разрешить параллельные подключения, то нужно использовать [альтернативную камеру](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on). *крот*
 
 На роутере поставьте *статический ip адрес для принтера* иначе он будет меняться, а камера  отваливаться.
 
@@ -400,11 +400,11 @@ rotation: 90
 
   ```SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1```. 
 
-  **Внимательно прочитайте  документацию на [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data)**
+  **Внимательно прочитайте  документацию на [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data)**
 
   *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку `Настройки` -> `Иконка WiFi` -> `Сетевой режим` -> включить ползунок `Только локальные сети`*
 
-- Использовать [автоматическую перезагрузку принтера после печати](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1` или автоматический перезапуск прошивки при работе без родного экрана `SAVE_ZMOD_DATA AUTO_REBOOT=2`)
+- Использовать [автоматическую перезагрузку принтера после печати](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1` или автоматический перезапуск прошивки при работе без родного экрана `SAVE_ZMOD_DATA AUTO_REBOOT=2`)
 
 *бабуин*
 
@@ -432,7 +432,7 @@ rotation: 90
 
 ### Я переключил веб интерфейс и теперь ничего не работает.
 
-Если вы переключили интерфейс макросом [WEB](https://github.com/ghzserg/zmod/wiki/Macros#web) *выхухоль*
+Если вы переключили интерфейс макросом [WEB](https://github.com/ghzserg/zmod/wiki/System_ru#web) *выхухоль*
 
 Первым делом нужно нажать `Ctrl + F5`
 
@@ -529,7 +529,7 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 * Не работает звук
 * В режиме без родного экрана нет возможности сопоставить цвета с пластиком в катушках, недоступен блок управления цветом
 
-В режиме с родным экраном для сопоставления физических катушек и цветов, используется макрос [COLOR](https://github.com/ghzserg/zmod/wiki/Macros#color)
+В режиме с родным экраном для сопоставления физических катушек и цветов, используется макрос [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_ru#color)
 
 Для отправки на печать из Fluid нужно просто отметить файл и нажать «Напечатать», далее откроется меню сопоставления цветов:
 
@@ -556,10 +556,10 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 0. [Обновить zmod до последней версии](https://github.com/ghzserg/zmod/wiki/Setup#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0)
 1. Четко сформулировать проблему. Скрины, фото, текстовое описание.
-2. Вызвать [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#clear_emmc) для очистки логов
+2. Вызвать [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/System_ru#clear_emmc) для очистки логов
 3. **Обязательно выключить принтер**
 4. Включить принтер
 5. Сгенерировать проблему
-6. Выполнить [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros#tar_config) - сохранить лог файлы
+6. Выполнить [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Zmod_ru#tar_config) - сохранить лог файлы
 7. Выложить одно сообщение с описанием и файлом `config.tar`
 8. [Добавить сообщение об ошибке](https://github.com/ghzserg/zmod/issues)

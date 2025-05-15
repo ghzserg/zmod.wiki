@@ -58,14 +58,14 @@ Interface language support:
 - Fixed screen shutdown issue on newer printer revisions.  
 
 ### Version 1.4.2  
-- Enhanced [nozzle collision detection](https://github.com/ghzserg/zmod/wiki/Macros_en#nozzle_control) with optional pause instead of shutdown. Issue [#23](https://github.com/ghzserg/zmod/issues/23).  
+- Enhanced [nozzle collision detection](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control) with optional pause instead of shutdown. Issue [#23](https://github.com/ghzserg/zmod/issues/23).  
 > [!Note]
 - Nozzle Control does not work on AD5X see here  [#75] (https://github.com/ghzserg/zmod/discussions/75#discussion-8196449)
 - Improved system check functionality.  
 - Updated Fluidd color scheme.  
 - Added global parameter [SAVE_MOONRAKER](https://github.com/ghzserg/zmod/wiki/Macros_en#save_moonraker) for custom macro button layouts.  
 - **AD5X**: GuppyScreen support.  
-- **AD5X**: New [COLOR](https://github.com/ghzserg/zmod/wiki/Macros_en#color) macro for filament type/color management.  
+- **AD5X**: New [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_en#color) macro for filament type/color management.  
 - Revised pre-print bed testing with [MESH_TEST](https://github.com/ghzserg/zmod/wiki/Macros_en#mesh_test).  
 - Fixed:  
   - [#13](https://github.com/ghzserg/zmod/issues/13) (Mid-air printing after KAMP).  
@@ -90,7 +90,7 @@ Interface language support:
 
 ### Version 1.4.0  
 - Updated Moonraker, Fluidd, Python.  
-- [Power-loss recovery](https://github.com/ghzserg/zmod/wiki/Macros_en#zrestore).  
+- [Power-loss recovery](https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore).  
 - [Belt spectrogram analysis](https://github.com/ghzserg/zmod/wiki/Macros_en#belts_shaper_calibration).  
 - Bed load detection.  
 - [Filament motion sensor](https://github.com/ghzserg/zmod/wiki/Macros_en#motion_sensor) integration.  
@@ -99,7 +99,7 @@ Interface language support:
 - Native screen message logging.  
 - Shaper calibration with [SCV adjustment](https://www.klipper3d.org/Config_Reference.html#printer).  
 - [MUTE](https://github.com/ghzserg/zmod/wiki/Macros_en#mute) macro for temporary sound disable.  
-- [Display timeout](https://github.com/ghzserg/zmod/wiki/Macros_en#display_off_timeout) setting.  
+- [Display timeout](https://github.com/ghzserg/zmod/wiki/System_en#display_off_timeout) setting.  
 - `power_off.sh` script for shutdown tasks.  
 - KAMP smart parking.  
 - Fixed:  
@@ -116,21 +116,21 @@ Interface language support:
 - Faster dialog closing with [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros_en#new_save_config).  
 
 ### Version 1.3.0  
-- [GuppyScreen](https://github.com/ghzserg/zmod/wiki/Macros_en#display_off) integration.  
+- [GuppyScreen](https://github.com/ghzserg/zmod/wiki/System_en#display_off) integration.  
 - Experimental Klipper v12 support (disabled by default).  
 - Updated SSH tools (`dropbear`).  
 - Memory-optimized `mjpg_streamer`.  
 - Object exclusion fixes (supports included).  
-- [FIX_SCV](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_scv) for shaper graphs.  
-- [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros_en#check_system) file permission checks.  
+- [FIX_SCV](https://github.com/ghzserg/zmod/wiki/Global_en#fix_scv) for shaper graphs.  
+- [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_en#check_system) file permission checks.  
 - Removed [SOFT_REMOVE](https://github.com/ghzserg/zmod/wiki/Macros_en#soft_remove).  
 
 ### Version 1.1.2  
-- [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros_en#check_system) for OS integrity checks.  
-- [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Macros_en#nozzle_control) emergency shutdown.  
+- [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_en#check_system) for OS integrity checks.  
+- [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control) emergency shutdown.  
 - [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/Macros_en#update_mcu) firmware updater.  
 - Process priority tuning via [NICE](https://github.com/ghzserg/zmod/wiki/Macros_en#nice).  
-- Experimental [FIX_E0011](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_e0011) for homing errors.  
+- Experimental [FIX_E0011](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0011) for homing errors.  
 - EMMC optimization.  
 
 ### Version 1.1.1  
@@ -151,30 +151,30 @@ Interface language support:
 - New parameters:  
   - [ALTER_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Macros_en#alter_cell_tare) for sensor errors.  
   - [CELL_WEIGHT](https://github.com/ghzserg/zmod/wiki/Macros_en#cell_weight) calibration threshold.  
-  - [CHINA_CLOUD](https://github.com/ghzserg/zmod/wiki/Macros_en#china_cloud) toggle.  
+  - [CHINA_CLOUD](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud) toggle.  
 - Pro version fan fixes.  
 - Timezone synchronization.  
 
 ### Version 1.0.5  
 - [AUTO_REBOOT](https://github.com/ghzserg/zmod/wiki/Macros_en#auto_reboot) firmware restart option.  
 - Optimized G28 usage.  
-- Universal [MD5 checks](https://github.com/ghzserg/zmod/wiki/Macros_en#check_md5).  
+- Universal [MD5 checks](https://github.com/ghzserg/zmod/wiki/System_en#check_md5).  
 - [MEM](https://github.com/ghzserg/zmod/wiki/Macros_en#mem) memory monitoring.  
 - Klipper process prioritization.  
-- [BED_LEVEL_SCREWS_TUNE](https://github.com/ghzserg/zmod/wiki/Macros_en#bed_level_screws_tune) temperature handling.  
-- [E0017 fix](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_e0017).  
+- [BED_LEVEL_SCREWS_TUNE](https://github.com/ghzserg/zmod/wiki/Calibrations_en#bed_level_screws_tune) temperature handling.  
+- [E0017 fix](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017).  
 
 ### Version 1.0.4  
 - [Firmware retraction](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-is-firmware-retraction).  
 - Driver fan auto-activation.  
 - [TEST_EMMC](https://github.com/ghzserg/zmod/wiki/Macros_en#test_emmc) speed tests.  
-- [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/Macros_en#clear_emmc) log cleanup.  
+- [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/System_en#clear_emmc) log cleanup.  
 - Telegram bot auto-cleanup.  
-- [LINE_PURGE](https://github.com/ghzserg/zmod/wiki/Macros_en#clear) fallback.  
+- [LINE_PURGE](https://github.com/ghzserg/zmod/wiki/Global_en#clear) fallback.  
 
 ### Version 1.0.0  
 - Network-based updates.  
-- [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on) device selection.  
+- [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on) device selection.  
 
 ### Version 0.2.4  
 - USB update notifications.  
@@ -189,8 +189,8 @@ Interface language support:
 ### Version 0.2.2  
 - [FAST_CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Macros_en#fast_close_dialogs).  
 - [LEVELING_PRINT_FILE](https://github.com/ghzserg/zmod/wiki/Macros_en#leveling_print_file) native bed leveling.  
-- [COLDPULL](https://github.com/ghzserg/zmod/wiki/Macros_en#coldpull) nozzle cleaning.  
-- [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data) parameters:  
+- [COLDPULL](https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull) nozzle cleaning.  
+- [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) parameters:  
   - `PRINT_LEVELING`: Native bed leveling.  
   - `USE_KAMP`: Adaptive mesh.  
   - `CLOSE_DIALOGS`: Auto-close dialogs.  
@@ -198,18 +198,18 @@ Interface language support:
 
 ### Version 0.2.1.1  
 - Async MIDI playback.  
-- [STOP_MOTOR](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data) post-print.  
-- [AUTO_REBOOT](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data) timer.  
-- [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data) nozzle purge.  
+- [STOP_MOTOR](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) post-print.  
+- [AUTO_REBOOT](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) timer.  
+- [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) nozzle purge.  
 
 ### Version 0.2.1  
-- [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Macros_en#zshaper) calibration.  
+- [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Calibrations_en#zshaper) calibration.  
 - Headless mode fixes.  
 
 ### Version 0.2.0  
 - Fluidd/Mainsail update.  
 - [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros_en#new_save_config) non-freezing saves.  
-- [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data) parameters:  
+- [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) parameters:  
   - LED brightness.  
   - MIDI triggers.  
 
@@ -222,23 +222,23 @@ Interface language support:
 - [STOP_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros_en#stop_zmod) service control.  
 
 ### Version 0.1.6  
-- [KAMP](https://github.com/ghzserg/zmod/wiki/Macros_en#kamp) adaptive meshing.  
+- [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp) adaptive meshing.  
 - PID calibration fixes.  
 
 ### Version 0.1.5  
-- [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Macros_en#zshaper) CSV export.  
+- [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Calibrations_en#zshaper) CSV export.  
 - Temperature-aware bed calibration.  
 
 ### Version 0.1.4  
 - Camera memory optimization.  
-- [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on) resolution control.  
+- [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on) resolution control.  
 
 ### Version 0.1.3  
 - MIDI playback support.  
 - User config separation.  
 
 ### Version 0.1.1  
-- Headless mode ([DISPLAY_OFF](https://github.com/ghzserg/zmod/wiki/Macros_en#display_off)).  
+- Headless mode ([DISPLAY_OFF](https://github.com/ghzserg/zmod/wiki/System_en#display_off)).  
 - [MEM](https://github.com/ghzserg/zmod/wiki/Macros_en#mem) resource monitor.  
 
 ### Version 0.0.9-fix  

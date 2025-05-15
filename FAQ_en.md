@@ -70,25 +70,25 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 #### What's in ZMOD but not in KlipperMod:
 - AD5X support
-- Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Macros_en#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
+- Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Global_en#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
 - Native screen support
-- [Print recovery after power loss](https://github.com/ghzserg/zmod/wiki/Macros_en#zrestore)
-- [Automatic print stop on part detachment or nozzle collision](https://github.com/ghzserg/zmod/wiki/Macros_en#nozzle_control)
-- Adaptive bed leveling [KAMP](https://github.com/ghzserg/zmod/wiki/Macros_en#kamp)
-- [Shaper calibration with graphs](https://github.com/ghzserg/zmod/wiki/Macros_en#zshaper) considering [SCV](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer))
-- [Bed screw adjustment](https://github.com/ghzserg/zmod/wiki/Macros_en#bed_level_screws_tune)
-- PID calibration for [extruder](https://github.com/ghzserg/zmod/wiki/Macros_en#pid_tune_extruder) and [bed](https://github.com/ghzserg/zmod/wiki/Macros_en#pid_tune_bed), including via GuppyScreen
+- [Print recovery after power loss](https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore)
+- [Automatic print stop on part detachment or nozzle collision](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control)
+- Adaptive bed leveling [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp)
+- [Shaper calibration with graphs](https://github.com/ghzserg/zmod/wiki/Calibrations_en#zshaper) considering [SCV](https://github.com/ghzserg/zmod/wiki/Global_en#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer))
+- [Bed screw adjustment](https://github.com/ghzserg/zmod/wiki/Calibrations_en#bed_level_screws_tune)
+- PID calibration for [extruder](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_extruder) and [bed](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_bed), including via GuppyScreen
 > [!Note]
 > No PID tuning for the heated bed, see here [AD5X](https://github.com/ghzserg/zmod/wiki/FAQ_en#ad5x)
-- [MD5 checksum](https://github.com/ghzserg/zmod/wiki/Macros_en#check_md5) for network file transfers
+- [MD5 checksum](https://github.com/ghzserg/zmod/wiki/System_en#check_md5) for network file transfers
 - Automatic updates for `Fluidd`/`Mainsail`/`Moonraker` and ZMOD over the network
-- [COLDPULL](https://github.com/ghzserg/zmod/wiki/Macros_en#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
+- [COLDPULL](https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
 - [Entware](https://github.com/ghzserg/zmod/wiki/FAQ_en#entware-in-zmod-how-to-use-it)
-- Fixed [E0011 error](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_e0011)
-- Fixed [E0017 error](https://github.com/ghzserg/zmod/wiki/Macros_en#fix_e0017)
-- [File/permission/symlink check and repair for the native filesystem](https://github.com/ghzserg/zmod/wiki/Macros_en#check_system)
+- Fixed [E0011 error](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0011)
+- Fixed [E0017 error](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)
+- [File/permission/symlink check and repair for the native filesystem](https://github.com/ghzserg/zmod/wiki/System_en#check_system)
 - GuppyScreen additions: PID calibration, damper control, firmware rollback, nozzle cleaning, strain gauge reset, screw adjustment, ColdPull, enhanced bed leveling
-- [Disabled Chinese clouds](https://github.com/ghzserg/zmod/wiki/Macros_en#china_cloud)
+- [Disabled Chinese clouds](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud)
 - Fixed driver cooling fans. They auto-activate when motors run. On native firmware - only during printing.
 
 ---
@@ -153,7 +153,7 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 ```
 Via the printer screen menu: `Settings` -> `WiFi icon` -> `Network Mode` -> enable `Local Networks Only`.
 
-Read the documentation for [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_en#start_print) and [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data) to utilize advanced ZMOD features.
+Read the documentation for [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) and [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) to utilize advanced ZMOD features.
 
 For firmware retraction, read [the documentation](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-is-firmware-retraction) and add to `Filament Profile` -> `Advanced` -> `Filament Start G-code`:
 ```
@@ -170,9 +170,9 @@ When using the screen, the mod doesn't interfere with z-offset. The z-offset sav
 
 Z-offset adjustments via Fluidd/Mainsail/GuppyScreen only affect until reboot. Changing it without understanding nozzle movement is not recommended.
 
-Any `SET_GCODE_OFFSET` call (automatically triggered when adjusting Z-offset from Fluid/Mainsail/GuppyScreen) saves the current z-offset to the mod's global parameters. This saved value is used only if the [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Macros_en#load_zoffset) global parameter is enabled (disabled by default; enable with `SAVE_ZMOD_DATA LOAD_ZOFFSET=1`), native screen isn't used, and the [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_en#start_print) macro is utilized.
+Any `SET_GCODE_OFFSET` call (automatically triggered when adjusting Z-offset from Fluid/Mainsail/GuppyScreen) saves the current z-offset to the mod's global parameters. This saved value is used only if the [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Global_en#load_zoffset) global parameter is enabled (disabled by default; enable with `SAVE_ZMOD_DATA LOAD_ZOFFSET=1`), native screen isn't used, and the [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) macro is utilized.
 
-Z-offset can also be set via [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_en#start_print) parameters:
+Z-offset can also be set via [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) parameters:
 - Z_OFFSET - Set Z offset (0.0)
 - SKIP_ZOFFSET - For native screen printing, don't set Z offset as the screen handles it (True for native screen/False otherwise)
 
@@ -190,9 +190,9 @@ The native screen always uses:
 Without the native screen, the `auto` mesh is auto-loaded on startup.
 
 To use another mesh, disable auto-leveling (`SAVE_ZMOD_DATA PRINT_LEVELING=0`):
-- Specify via the `MESH` parameter in [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_en#start_print). E.g., `START_PRINT MESH=my_80_degree_mesh`
+- Specify via the `MESH` parameter in [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print). E.g., `START_PRINT MESH=my_80_degree_mesh`
 - Load via `BED_MESH_PROFILE LOAD=my_80_degree_mesh` in filament profile. Ensure consistency between profile and `START_PRINT`, or disable nozzle cleaning in `START_PRINT`.
-- Pre-level using [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Macros_en#auto_full_bed_level). E.g., `AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=my_80_degree_mesh`
+- Pre-level using [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Calibrations_en#auto_full_bed_level). E.g., `AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=my_80_degree_mesh`
 
 #### Via global parameters
 Use `PRINT_LEVELING` and `USE_KAMP` parameters. Enable with:
@@ -220,8 +220,8 @@ Examples:
 
 #### Via macros and buttons in Fluidd
 Use:
-- [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Macros_en#auto_full_bed_level) (Fluidd button `BED LEVELING`)
-- [KAMP](https://github.com/ghzserg/zmod/wiki/Macros_en#kamp)
+- [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Calibrations_en#auto_full_bed_level) (Fluidd button `BED LEVELING`)
+- [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp)
 - Standard Klipper macros (**not recommended**)
 
 ---
@@ -250,7 +250,7 @@ Documentation is often unread, though 90% of questions are answered here. To ver
 
 **Disabling the screen saves RAM but changes print management (start/pause/resume/cancel/recovery). Modify start/end G-code accordingly.** *elk*
 
-Without the screen, Z-offset from the screen isn't applied. Use [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros_en#start_print) parameters or global settings. [Details](https://github.com/ghzserg/zmod/wiki/FAQ_en#how-does-z-offset-work)
+Without the screen, Z-offset from the screen isn't applied. Use [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) parameters or global settings. [Details](https://github.com/ghzserg/zmod/wiki/FAQ_en#how-does-z-offset-work)
 
 Read [features of screenless operation](https://github.com/ghzserg/zmod?tab=readme-ov-file#screenless-version-features).
 
@@ -264,10 +264,10 @@ The native camera, which is turned on from the screen, has a number of disadvant
 - Only one connection to the camera. Having opened it in the orc, you will no longer see it in the browser
 - Periodic image dumps
 
-The alternative camera uses a patch from Alexander (which reduces RAM consumption), allows you to change the resolution, fps, allow multiple connections, does not overcompress the image, is easily restarted and is configured with a [macro](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on). *hare*
+The alternative camera uses a patch from Alexander (which reduces RAM consumption), allows you to change the resolution, fps, allow multiple connections, does not overcompress the image, is easily restarted and is configured with a [macro](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on). *hare*
 
 - Disable the native camera on the printer screen.
-- Call the macro [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on)
+- Call the macro [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on)
 
 Read: [I installed a printer, and ZMOD hid my camera!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
 
@@ -284,7 +284,7 @@ In versions up than `1.4.3`, you can also specify:
 - Stream URL: `/webcam/?action=stream`
 - Snapshot URL: `/webcam/?action=snapshot`
 
-For advanced features, use [alternative camera](https://github.com/ghzserg/zmod/wiki/Macros_en#camera_on). *mole*
+For advanced features, use [alternative camera](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on). *mole*
 
 Assign a static IP to the printer on your router.
 
@@ -324,11 +324,11 @@ To turn the camera:
 
   ```SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1```
 
-  **Carefully read the documentation for [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data)**
+  **Carefully read the documentation for [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data)**
 
   *To use bed leveling via the printer’s screen, go to the `Settings` -> `WiFi icon` -> `Network Mode` -> enable the `Local Network Only` toggle.*
 
-- Use [automatic printer reboot after printing](https://github.com/ghzserg/zmod/wiki/Macros_en#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1` or automatic firmware restart when working without the screen: `SAVE_ZMOD_DATA AUTO_REBOOT=2`).
+- Use [automatic printer reboot after printing](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1` or automatic firmware restart when working without the screen: `SAVE_ZMOD_DATA AUTO_REBOOT=2`).
 
 *baboon*
 
@@ -357,7 +357,7 @@ The difference between `REBOOT` and `FIRMWARE_RESTART` is that `REBOOT` restarts
 
 ### I Switched the Web Interface, and Now Nothing Works
 
-If you switched the interface using the [WEB](https://github.com/ghzserg/zmod/wiki/Macros_en#web) macro *выхухоль*:
+If you switched the interface using the [WEB](https://github.com/ghzserg/zmod/wiki/System_en#web) macro *выхухоль*:
 
 1. Press `Ctrl + F5`.
 2. If the issue persists in Orca, press `Ctrl + F5` again. *лисица*
@@ -422,7 +422,7 @@ Use `GET_RETRACTION` to view current settings.
 
 - [Install the latest native firmware and ZMOD updates](https://github.com/ghzserg/zmod/wiki/Recomendations_en#install-latest-native-firmware-and-zmod-updates)
 - Read [known issues](https://github.com/ghzserg/zmod?tab=readme-ov-file#known-issues) *bison*
-- You might have disabled the screen. Enable it with the [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/Macros_en#display_on) macro
+- You might have disabled the screen. Enable it with the [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/System_en#display_on) macro
 
 ---
 
@@ -482,7 +482,7 @@ Features of AD5X operation:
 * Sound does not work
 * In the mode without a native screen, it is not possible to match colors with plastic in the spools, the color control unit is not available
 
-In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Macros_en#color) macro is used to match physical spools and colors 
+In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_en#color) macro is used to match physical spools and colors 
 
 To send for printing from Fluid, you just need to select the file and click "Print", then the color matching menu will open:
 
@@ -511,10 +511,10 @@ Accordingly, in the menu for selecting and comparing rods, you need to operate w
 
 0. [Update ZMOD to the latest version](https://github.com/ghzserg/zmod/wiki/Setup_en#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0).
 1. Describe the issue clearly (screenshots, photos, text).
-2. Run [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/Macros_en#clear_emmc) to clear logs.
+2. Run [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/System_en#clear_emmc) to clear logs.
 3. **Power off the printer.**
 4. Power it back on.
 5. Reproduce the issue.
-6. Run [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros_en#tar_config) to save logs.
+6. Run [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Zmod_en#tar_config) to save logs.
 7. Submit the issue with `config.tar` and description.
 8. [Open a GitHub issue](https://github.com/ghzserg/zmod/issues).

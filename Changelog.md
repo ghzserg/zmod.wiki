@@ -56,12 +56,12 @@
 - Исправлена проблема с выключением экрана на новых ревизиях принтера
 
 ### Версия 1.4.2
-- Доработан функционал [контроля удара  сопла о стол](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control), теперь можно [использовать паузу](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control) вместо завершения работы. Задача [#23](https://github.com/ghzserg/zmod/issues/23)
+- Доработан функционал [контроля удара  сопла о стол](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control), теперь можно [использовать паузу](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control) вместо завершения работы. Задача [#23](https://github.com/ghzserg/zmod/issues/23)
 - Улучшена функция проверки системы.
 - Изменена цветовая схема Fluidd
 - Добавлен глобальный параметр [SAVE_MOONRAKER](https://github.com/ghzserg/zmod/wiki/Macros#save_moonraker) - разрешает использовать пользовательсткое расположение кнопок макросов
 - В AD5X работает GuppyScreen
-- В AD5X новый макрос [COLOR](https://github.com/ghzserg/zmod/wiki/Macros#color) Управление типом пластика, цветом пластика, загрузкой и выгрузкой филамента из цветных катушек.
+- В AD5X новый макрос [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_ru#color) Управление типом пластика, цветом пластика, загрузкой и выгрузкой филамента из цветных катушек.
 - Изменен алгоритм тестирования стола  перед печатью, введен новый глобальный параметр [MESH_TEST](https://github.com/ghzserg/zmod/wiki/Macros#mesh_test)
 - Исправлена ошибка [#13](https://github.com/ghzserg/zmod/issues/13) (Печать в воздухе после KAMP)
 - Исправлена ошибка [#14](https://github.com/ghzserg/zmod/issues/14) (Восстановление печати на родном экране)
@@ -86,7 +86,7 @@
 
 ### Версия 1.4.0
 - Обновлен Moonraker, Fluidd,Python
-- [Восстановление печати  при потере питания](https://github.com/ghzserg/zmod/wiki/Macros#zrestore)
+- [Восстановление печати  при потере питания](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zrestore)
 - [Построение спектрограммы ремней](https://github.com/ghzserg/zmod/wiki/Macros#belts_shaper_calibration)
 - Контроль загруженной пластины, проверяет что карта  стола примерно соответствует текущей загруженной пластине
 - Реализована работа с [датчиком движения филамента](https://github.com/ghzserg/zmod/wiki/Macros#motion_sensor)
@@ -95,7 +95,7 @@
 - Логирование всех сообщений с родного экрана в Klipper и ответов на эти сообщения
 - Изменен алгоритм снятия шейперов, графики шейперов строятся с учетом SCV
 - Макрос MUTE - выключение звука до перезагрузки
-- Новый параметр - [время отключения родного экрана](https://github.com/ghzserg/zmod/wiki/Macros#display_off_timeout)
+- Новый параметр - [время отключения родного экрана](https://github.com/ghzserg/zmod/wiki/System_ru#display_off_timeout)
 - Новый файл `mod_data/power_off.sh` - позволяет писать код выполняемый при отключении принтера
 - Включена умная парковка при использовании KAMP
 - Исправлены ошибки удаления мода, отключения мода, полного удаления мода
@@ -113,22 +113,22 @@
 - Улучшена работа медленного закрытия окон и NEW_SAVE_CONFIG
 
 ### Версия 1.3.0
-- Поддержка [GuppyScreen](https://github.com/ghzserg/zmod/wiki/Macros#display_off)
+- Поддержка [GuppyScreen](https://github.com/ghzserg/zmod/wiki/System_ru#display_off)
 - Klipper 12, [в тестовом режиме](https://github.com/ghzserg/zmod/wiki/Macros#update_mcu) (по умолчанию отключен). В нем не работает: нагрев экструдера, температура экструдера, весы.
 - Заменен SSH клиент и SSH сервер `dropbear` на актуальную версию.
 - Заменен `mjpg_streamer` на версию с патчем Александра, снижает потребление памяти в 2-4 раза.
 - Исправлено исключение объектов от Igor Polunovskiy (теперь учитываются поддержки).
-- Построение графиков шейперов с учетом SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) [FIX_SCV](https://github.com/ghzserg/zmod/wiki/Macros#fix_scv).
-- [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros#check_system) - Добавлена проверка прав на файлы и каталоги, проверка ссылок и восстановление.
+- Построение графиков шейперов с учетом SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) [FIX_SCV](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_scv).
+- [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_ru#check_system) - Добавлена проверка прав на файлы и каталоги, проверка ссылок и восстановление.
 - Удален макрос SOFT_REMOVE.
 - Обновлен Moonraker, Fluidd, Mainsail
 
 ### Версия 1.1.2
-- Новый макрос [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/Macros#check_system) - Проверить операционную систему принтера на предмет повреждений файлов.
-- Новый макрос [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Macros#nozzle_control) - Аварийное отключение принтера если зафиксирован отрыв детали или удар сопла о стол.
+- Новый макрос [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_ru#check_system) - Проверить операционную систему принтера на предмет повреждений файлов.
+- Новый макрос [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control) - Аварийное отключение принтера если зафиксирован отрыв детали или удар сопла о стол.
 - Новый макрос [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/Macros#update_mcu) - Обновить MCU в принтере.
 - Новый глобальный флаг [NICE](https://github.com/ghzserg/zmod/wiki/Macros#nice) - Установить приоритет процесса Klipper, 1 - минимальный приоритет, 40 - максимальный (20).
-- Новый глобальный флаг [FIX_E0011](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0011) - Исправить ошибку E0011, а также `Communication timeout during homing`
+- Новый глобальный флаг [FIX_E0011](https://github.com/ghzserg/zmod/wiki/System_ru#fix_e0011) - Исправить ошибку E0011, а также `Communication timeout during homing`
 - Очистка файловой системы принтера от удаленных файлов, ускоряет работу EMMC.
 - Куча мелких фиксов
 
@@ -152,7 +152,7 @@
 - Сброс тензодатчиков, теперь только на прогретом столе
 - Новый глобальный параметр [ALTER_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Macros#alter_cell_tare). Позволяет обойти [ошибку сброса тензодатчиков](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B0-%D1%81%D0%B1%D1%80%D0%BE%D1%81%D0%B0-%D1%82%D0%B5%D0%BD%D0%B7%D0%BE%D0%B4%D0%B0%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2).
 - Новый глобальный параметр [CELL_WEIGHT](https://github.com/ghzserg/zmod/wiki/Macros#cell_weight) указывает, при каком весе не надо проводить калибровку тензодатчиков
-- Новый глобальный параметр [CHINA_CLOUD](https://github.com/ghzserg/zmod/wiki/Macros#china_cloud) - позволяет отключить китайские облака
+- Новый глобальный параметр [CHINA_CLOUD](https://github.com/ghzserg/zmod/wiki/Global_ru#china_cloud) - позволяет отключить китайские облака
 - Переписано обновление конфига принтера
 - В Pro версии теперь корректно работают вентиляторы обдува. Углы по умолчанию 165/105
 - При калибровке экструдера теперь задается скорость кулера
@@ -166,24 +166,24 @@
 - Практически полностью изменен алгоритм работы MD5. Теперь проверка MD5 работает из любого места и не требует нагревания стола или экструдера
 - Доработан макрос [MEM](https://github.com/ghzserg/zmod/wiki/Macros#mem) теперь выводится память Moonraker, Klipper, Экран и как используется SWAP
 - Процесс klipper имеет более высокий приоритет, чем остальные процессы
-- Глобальный параметр [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#print_leveling) теперь работает и в без родного экрана
-- Макрос [BED_LEVEL_SCREWS_TUNE](https://github.com/ghzserg/zmod/wiki/Macros#bed_level_screws_tune) теперь корректно использует температуру
+- Глобальный параметр [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Global_ru#zshaper) теперь работает и в без родного экрана
+- Макрос [BED_LEVEL_SCREWS_TUNE](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#bed_level_screws_tune) теперь корректно использует температуру
 - Макрос [TEST_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#test_emmc) может тестировать EMMC, USB Flash и оперативную память.
 - Swap теперь можно(но не нужно) разместить на USB Flash 
-- Макрос [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#clear_emmc) - очистка логов и/или GCODE
-- Решение проблемы [E0017](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017)
+- Макрос [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/System_ru#clear_emmc) - очистка логов и/или GCODE
+- Решение проблемы [E0017](https://github.com/ghzserg/zmod/wiki/System_ru#fix_e0017)
 
 
 ### Версия 1.0.4
 - Поддержка [отката из прошивки](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%BE%D1%82%D0%BA%D0%B0%D1%82-%D0%B8%D0%B7-%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B8)
-- Решение проблемы [E0017](https://github.com/ghzserg/zmod/wiki/Macros#fix_e0017)
+- Решение проблемы [E0017](https://github.com/ghzserg/zmod/wiki/System_ru#fix_e0017)
 - Автоматическое включение обдува драйверов, при включении двигателей. Решает проблему снятия шейперов без обдува в стоке.
 - Новый макрос [TEST_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#test_emmc) - Записывает SIZE Мб на EMMC и пишет скорость чтения записи.
-- Новый макрос [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/Macros#clear_emmc) - Очищает EMMC.
+- Новый макрос [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/System_ru#clear_emmc) - Очищает EMMC.
 - Автоматический [рестарт бота при работе по SSH](https://github.com/ghzserg/zmod/wiki/Macros#zssh_on)
 - [Автоматическая очистка](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/docker-compose.yml) видео старше 10 дней в боте.
 - Установка [нужной временной зоны](https://github.com/ghzserg/zmod_ff5m/blob/1.4/telegram/docker-compose.yml) в боте
-- Автоматический переход с очистки KAMP [LINE_PURGE](https://github.com/ghzserg/zmod/wiki/Macros#clear) на _CLEAR2, если объекты не найдены
+- Автоматический переход с очистки KAMP [LINE_PURGE](https://github.com/ghzserg/zmod/wiki/Global_ru#clear) на _CLEAR2, если объекты не найдены
 - Исправлена работа [SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#skip_zmod)
 - Обновление fluidd/mainsail теперь не требует перезагрузки
 - Смена fluidd на mainsail теперь не требует перезагрузки
@@ -194,7 +194,7 @@
 
 ### Версия 1.0.0
 - Новая система обновления и установки, теперь практически любые обновления можно получать по сети
-- Новый параметр макроса [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros#camera_on), VIDEO - устройство видео (video0)
+- Новый параметр макроса [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on), VIDEO - устройство видео (video0)
 
 ### Версия 0.2.4
 - ZMOD автоматически пишет, нужно ли обновляться с флэшки - теперь красным цветом
@@ -211,25 +211,25 @@
 ### Версия 0.2.2
 - Новый макрос [FAST_CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Macros#fast_close_dialogs) - Вызывает быстрое закрытие диалогов с родного экрана. Используется для закрытия окна по окончанию печати или при отмене печати. *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети".* Реализация: @darksimpson
 - Новый макрос [LEVELING_PRINT_FILE](https://github.com/ghzserg/zmod/wiki/Macros#leveling_print_file) - Печать файла с построением карты стола с родного экрана. *Для LEVELING_PRINT_FILE необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"*
-- Новый макрос [COLDPULL](https://github.com/ghzserg/zmod/wiki/Macros#coldpull) Колдпул (очистка сопла) без насилия. Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
-- Новые параметры [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data):
-  - [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - при каждой печати строить карту стола средствами родного экрана 0-нет, 1-да (0). *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"*
-  - [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - где возможно использовать адаптивную карту стола(KAMP), вместо полной карты стола 0-нет, 1-да (0). *Позволяет использовать KAMP при снятии карты стола по сети с родного экрана*
-  - [CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - автоматически закрывать диалоги по окончанию и при отмене печати 0-нет, 1-да медленно, 2-да быстро. *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"* (0).
-  - [USE_SWAP](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - Использовать SWAP 0-нет, 1-да (1). *Если у вас не перепаянный процессор, то SWAP использовать обязательно*
+- Новый макрос [COLDPULL](https://github.com/ghzserg/zmod/wiki/Filament_ru#coldpull) Колдпул (очистка сопла) без насилия. Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
+- Новые параметры [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data):
+  - [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) - при каждой печати строить карту стола средствами родного экрана 0-нет, 1-да (0). *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"*
+  - [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) - где возможно использовать адаптивную карту стола(KAMP), вместо полной карты стола 0-нет, 1-да (0). *Позволяет использовать KAMP при снятии карты стола по сети с родного экрана*
+  - [CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) - автоматически закрывать диалоги по окончанию и при отмене печати 0-нет, 1-да медленно, 2-да быстро. *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> включить ползунок "Только локальные сети"* (0).
+  - [USE_SWAP](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) - Использовать SWAP 0-нет, 1-да (1). *Если у вас не перепаянный процессор, то SWAP использовать обязательно*
 
 ### Версия 0.2.1.1
 - Асинхронный алгоритм воспроизведения MIDI файлов
 - Исправление установки
 - Исправлен SHUTDOWN из главного меню
 - Новый скрипт [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.sh) - контроль md5 для MacOS/Linux - спасибо Alexander
-- Новый параметр [STOP_MOTOR](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - автоматически выключать моторы после печати/отмены печати через 25 секунд.
-- Новый параметр [AUTO_REBOOT](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - автоматически перезапускать принтер через 1.5 минуты после печати.
-- Новый параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - использовать предочистку сопла в START_PRINT
+- Новый параметр [STOP_MOTOR](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) - автоматически выключать моторы после печати/отмены печати через 25 секунд.
+- Новый параметр [AUTO_REBOOT](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) - автоматически перезапускать принтер через 1.5 минуты после печати.
+- Новый параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) - использовать предочистку сопла в START_PRINT
 - Новая музыка: BattleCity, IndianaJones, WeWillRockYou от [@drmax_gc](https://t.me/drmax_gc)
 
 ### Версия 0.2.1
-- Получение графика шейперов прямо с принтера. Макрос [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Macros#zshaper)
+- Получение графика шейперов прямо с принтера. Макрос [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#zshaper)
 - Исправление ошибки при работе  без родного экрана
 
 ### Версия 0.2.0
@@ -237,12 +237,12 @@
 - Добавление mc, opkg, gdb
 - Перезагрузка через верхнее меню fluidd
 - Исправление ошибок
-- Сильная переработка макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Macros#start_print)
+- Сильная переработка макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print)
 - Макрос [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros#new_save_config) - сохранить изменения/перезагрузить клиппер без зависания родного экрана. Реализация @darksimpson
 - Макрос [CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Macros#close_dialogs) - закрыть окна по окончанию печати и при отмене печати. Реализация @darksimpson
 - Макрос [STOP_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#stop_zmod) - отключить moonraker
 - Макрос [START_ZMOD](https://github.com/ghzserg/zmod/wiki/Macros#start_zmod) - включить moonraker
-- Макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Macros#save_zmod_data) - cохранить параметры ZMOD 
+- Макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) - cохранить параметры ZMOD 
     - CLOSE_DIALOGS - автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да (0)
     - NEW_SAVE_CONFIG - использовать альтернативный NEW_SAVE_CONFIG при калибровке PID 0-нет, 1-да (0)
     - LED - яркость LED при включении (50)
@@ -265,13 +265,13 @@
 - Исправлен макрос [LOAD_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Macros#load_cell_tare)
 - Исправлен макрос  калибровки PID экструдера и стола
 - Макрос [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Macros#CLEAR_NOZZLE) - очистка сопла как в родной прошивке
-- Макрос [KAMP](https://github.com/ghzserg/zmod/wiki/Macros#kamp) extruder_temp=[nozzle_temperature_initial_layer] bed_temp=[bed_temperature_initial_layer_single]. Адаптивная карта  стола с очисткой сопла.
-- [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Macros#auto_full_bed_level) - полностью переписан макрос
+- Макрос [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#kamp) extruder_temp=[nozzle_temperature_initial_layer] bed_temp=[bed_temperature_initial_layer_single]. Адаптивная карта  стола с очисткой сопла.
+- [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#auto_full_bed_level) - полностью переписан макрос
 
 ### Версия 0.1.5
 - Добавлен mainsail. Переключение через макрос WEB
 - Макрос STOP - отключает моторы, прописывается в конечный gcod
-- Макрос [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Macros#zshaper) - калибровка шейперов и выгрузка файлов csv в /mod_data в конфигурации. Дальнейший анализ через (https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
+- Макрос [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#zshaper) - калибровка шейперов и выгрузка файлов csv в /mod_data в конфигурации. Дальнейший анализ через (https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
 - Макрос [LOAD_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Macros#load_cell_tare) - сброс тензодатчиков
 - Исправлена калибровка стола. Теперь можно установить температуру стола и экструдера для калибровки. по умолчанию 120/80
 - Исправлено отключение экрана в режиме без родного экрана. Он отключатся через 4 минуты.
@@ -283,7 +283,7 @@
 - Макросы разделены по категориям и переведены на русский язык
 - Макрос [DATE_GET](https://github.com/ghzserg/zmod/wiki/Macros#date_get) - посмотреть текущее время
 - Макрос [DATE_SET](https://github.com/ghzserg/zmod/wiki/Macros#date_set) - установить текущее время
-- Макрос [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Macros#camera_on) - Использовать альтернативную реализацию камеры
+- Макрос [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on) - Использовать альтернативную реализацию камеры
 - Макрос [CAMERA_OFF](https://github.com/ghzserg/zmod/wiki/Macros#camera_off) - Отключить альтернативную реализацию камеры
 
 ### Версия 0.1.3
@@ -300,7 +300,7 @@
 ### Версия 0.1.1
 - Поддержка работы с отключенным родным дисплеем. Это экономит 20 мегабайт оперативной памяти. Чтобы  включить этот режим, нужно вызвать макрос DISPLAY_OFF. Клипер перезагрузится и будет использовать альтернативные файлы конфигурации. Рекомендуется снять карту  стола  и сохранить в профиль default. После перезагрузки, экран  станет недоступен через 5 минут и загрузится карта  стола из профиля default.
 - Макрос [MEM](https://github.com/ghzserg/zmod/wiki/Macros#mem) - показывает сколько памяти используется и каким приложением.
-- Макрос [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/Macros#display_on) - вернет экран в стандартный режим работы, принтер перезагрузится
+- Макрос [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/System_ru#display_on) - вернет экран в стандартный режим работы, принтер перезагрузится
 - Макрос [LED](https://github.com/ghzserg/zmod/wiki/Macros#led) - включит подсветку на 50%
 - Макрос [LED_ON](https://github.com/ghzserg/zmod/wiki/Macros#led_on) - включит подсветку на 100%
 - Макрос [LED_OFF](https://github.com/ghzserg/zmod/wiki/Macros#led_off) - выключить подсветку
