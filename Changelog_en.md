@@ -1,5 +1,6 @@
 # Changelog  
 - [Version History](#version-history)  
+  - [Version 1.5.2](#version-151)
   - [Version 1.5.1](#version-151)
   - [Version 1.5.0](#version-150)
   - [Version 1.4.3](#version-143)
@@ -31,7 +32,16 @@
 
 ---
 
-## Version History  
+## Version History 
+### Version 1.5.2
+* Documentation structure update thanks to @TMTYD
+* New RESTORE_TAR_CONFIG macro
+* Guppy display fix
+* **AD5X** HOME bug fix
+* Moonraker update
+* Parking acceleration change
+* Default enabled CHINA_CLOUD
+
 ### Version 1.5.1
 - **AD5X**: support for AD5X-1.0.8-1.0.5-20250418 firmware
 - **AD5X**: fix _LINE_PURGE
