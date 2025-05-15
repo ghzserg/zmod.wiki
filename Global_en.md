@@ -609,7 +609,7 @@ Example: `SAVE_ZMOD_DATA USE_SWAP=1`
 ---
 ##### CHINA_CLOUD
 
-Enable Chinese cloud services: 0-no, 1-yes (0).
+Enable Chinese cloud services: 0-no, 1-yes (1).
 
 Example: `SAVE_ZMOD_DATA CHINA_CLOUD=0`
 
