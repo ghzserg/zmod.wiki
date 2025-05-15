@@ -625,7 +625,7 @@ square_corner_velocity: 9
 ---
 ##### CHINA_CLOUD
 
-Включить китайские облака 0 - нет, 1 - да (0)
+Включить китайские облака 0 - нет, 1 - да (1)
 
 Пример: `SAVE_ZMOD_DATA CHINA_CLOUD=0`
 
