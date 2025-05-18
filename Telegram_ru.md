@@ -192,6 +192,40 @@ usermod -a -G docker tbot
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
 
 </div>
+#### Установка и настройка для armbian (от noyhay)
+Скачиваем Debian Minimal/IOT images with Armbian с сайта https://www.armbian.com/download/
+
+Устанавливаем Armbian на sdcard с помощью balenaEtcher с сайта https://etcher.balena.io/
+
+Запускаем систему, создаем пароль root и нового пользователя
+
+В дальнейшем все делаем под пользователем root
+```su - root```
+
+Настраиваем wi-fi, если не настроили после создания нового пользователя
+```sudo armbian-config```
+
+Обновляем систему
+```sudo apt update && sudo apt upgrade -y```
+
+Устанавливаем apparmor модуль безопасности ядра Linux
+```sudo apt install -y apparmor apparmor-utils```
+
+Устанавливаем бот telegram
+```bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.5/telegram/telegram.sh)```
+
+Добавление ssh ключей:
+Заходим из под пользователя root в пользователя tbot
+```su - tbot```
+
+Прописываем ssh ключи:
+```mkdir -p .ssh
+cat >.ssh/authorized_keys
+```
+Вводите открытый ключ из файла в системе корневой системе mod_data/ssh.pub.txt. Потом CTRL+D
+
+Перезагружаем систему
+```sudo reboot```
 
 ---
 <div align="center">
