@@ -710,6 +710,6 @@ Example: `SAVE_ZMOD_DATA SAVE_MOONRAKER=1`
 
 [![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Calibrations_en)
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#global)
-[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_en)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/System_en)
 
 </div>
