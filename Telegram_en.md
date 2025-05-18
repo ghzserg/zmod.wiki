@@ -30,7 +30,7 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#starting-zssh-on-the-printer">Starting ZSSH on the Printer</td>
  </tr>
  <tr>
-  <td align="center"><a href="">For ArmBian</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#installation-and-setup-for-armbian-by-noyhay">For ArmBian</a></td>
  </tr>
  </tbody>
 </table>
