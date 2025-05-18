@@ -29,6 +29,9 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#adding-ssh-keys">Adding SSH Keys</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#starting-zssh-on-the-printer">Starting ZSSH on the Printer</td>
  </tr>
+ <tr>
+  <td align="center"><a href="">For ArmBian</a></td>
+ </tr>
  </tbody>
 </table>
 
@@ -188,7 +191,55 @@ SSH will automatically restart 3 minutes after each reboot.
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
 
 </div>
+#### Installation and Setup for Armbian (by noyhay)  
+Download Debian Minimal/IOT images with Armbian from the website [https://www.armbian.com/download/](https://www.armbian.com/download/)  
 
+Install Armbian on an SD card using balenaEtcher from [https://etcher.balena.io/](https://etcher.balena.io/)  
+
+Boot the system, set a root password, and create a new user  
+
+Proceed under the root user:  
+```  
+su - root  
+```  
+
+Configure Wi-Fi if not set up during user creation:  
+```  
+sudo armbian-config  
+```  
+
+Update the system:  
+```  
+sudo apt update && sudo apt upgrade -y  
+```  
+
+Install AppArmor (Linux kernel security module):  
+```  
+sudo apt install -y apparmor apparmor-utils  
+```  
+
+Install Telegram bot:  
+```  
+bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.5/telegram/telegram.sh)  
+```  
+
+Add SSH keys:  
+Switch to the `tbot` user from root:  
+```  
+su - tbot  
+```  
+
+Set up SSH keys:  
+```  
+mkdir -p .ssh  
+cat > .ssh/authorized_keys  
+```  
+Enter the public key from the file `mod_data/ssh.pub.txt` on your host system, then press **CTRL+D**  
+
+Reboot the system:  
+```  
+sudo reboot  
+```
 ---
 <div align="center">
 
