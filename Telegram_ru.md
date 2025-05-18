@@ -192,6 +192,7 @@ usermod -a -G docker tbot
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
 
 </div>
+
 #### Установка и настройка для armbian (от noyhay)
 Скачиваем Debian Minimal/IOT images with Armbian с сайта https://www.armbian.com/download/
 
