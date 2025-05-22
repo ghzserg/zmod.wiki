@@ -847,7 +847,7 @@ bash <(wget --cache=off -qO- https://github.com/ghzserg/zmod_ff5m/raw/1.5/telegr
 #### Manual Setup
 1. Install Docker:
    ```bash
-   apt update && apt install docker.io docker-compose -y
+   apt update && apt install docker.io docker-compose apparmor -y
    ```
 2. Create bot directory:
    ```bash

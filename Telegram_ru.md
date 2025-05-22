@@ -125,7 +125,7 @@ apt update && apt install wget -y
 ```
 apt update 
 apt upgrade -y
-apt install docker.io docker-compose docker -y
+apt install docker.io docker-compose docker apparmor -y
 ```
 
 Создаете  каталог для бота.
