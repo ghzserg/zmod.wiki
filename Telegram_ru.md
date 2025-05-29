@@ -203,6 +203,8 @@ usermod -a -G docker tbot
 
 Укажите  вашу временную зону. В примере файла указана ```TZ=Asia/Yekaterinburg```
 
+```docker-compose down && docker-compose up -d``` или ```docker compose down && docker compose up -d```
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
