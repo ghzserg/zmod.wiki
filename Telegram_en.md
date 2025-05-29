@@ -199,6 +199,8 @@ Edit the file [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5
 
 Specify your time zone. The example file specifies ```TZ=Asia/Yekaterinburg```
 
+```docker-compose down && docker-compose up -d``` or ```docker compose down && docker compose up -d```
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
