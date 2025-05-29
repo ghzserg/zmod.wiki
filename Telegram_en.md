@@ -198,6 +198,13 @@ SSH will automatically restart 3 minutes after each reboot.
 Edit the file [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml)
 
 Specify your time zone. The example file specifies ```TZ=Asia/Yekaterinburg```
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
 #### Installation and Setup for Armbian (by noyhay)
 Download Debian Minimal/IOT images with Armbian from the website [https://www.armbian.com/download/](https://www.armbian.com/download/)
 
