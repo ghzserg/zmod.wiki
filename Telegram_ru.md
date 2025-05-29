@@ -30,6 +30,9 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-zssh-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5">Запуск ZSSH на принтере</td>
  </tr>
  <tr>
+<td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#TimeZone">Установка Time Zone</td>
+ </tr>
+ <tr>
 <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-armbian-%D0%BE%D1%82-noyhay">Для Armbian</td>
  </tr>
  </tbody>
@@ -195,6 +198,11 @@ usermod -a -G docker tbot
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
 
 </div>
+#### TimeZone
+
+Отредактируйте файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml)
+
+Укажите  вашу временную зону. В примере файла указана ```TZ=Asia/Yekaterinburg```
 
 #### Установка и настройка для armbian (от noyhay)
 Скачиваем Debian Minimal/IOT images with Armbian с сайта [https://www.armbian.com/download/](https://www.armbian.com/download/)
