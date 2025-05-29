@@ -31,8 +31,6 @@ It can be called from:
  </tr>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#TimeZone">TimeZone</a></td>
- </tr>
- <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#installation-and-setup-for-armbian-by-noyhay">For ArmBian</a></td>
  </tr>
  </tbody>
