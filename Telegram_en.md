@@ -30,6 +30,9 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#starting-zssh-on-the-printer">Starting ZSSH on the Printer</td>
  </tr>
  <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#TimeZone">TimeZone</a></td>
+ </tr>
+ <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#installation-and-setup-for-armbian-by-noyhay">For ArmBian</a></td>
  </tr>
  </tbody>
@@ -192,6 +195,11 @@ SSH will automatically restart 3 minutes after each reboot.
 
 </div>
 
+#### TimeZone
+
+Edit the file [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml)
+
+Specify your time zone. The example file specifies ```TZ=Asia/Yekaterinburg```
 #### Installation and Setup for Armbian (by noyhay)
 Download Debian Minimal/IOT images with Armbian from the website [https://www.armbian.com/download/](https://www.armbian.com/download/)
 
