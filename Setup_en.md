@@ -126,6 +126,12 @@ To switch to a stable branch:
 
 ---
 
+## Support Mod Development
+
+BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
+
+---
+
 ## Boot Recovery  
 
 *Guide by [@darksimpson](https://t.me/darksimpson), [Alexander](https://github.com/DrA1ex), [@Ikaros413](https://t.me/Ikaros413), [@SoloMen88](https://t.me/SoloMen88)*  

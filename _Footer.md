@@ -5,4 +5,4 @@
 - [Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros) | [List of Macros](https://github.com/ghzserg/zmod/wiki/Macros_en)
 - [Установка/Обновление/Удаление мода/Восстановление загрузки](https://github.com/ghzserg/zmod/wiki/Setup) | [Installation/Update/Removal/Boot Recovery](https://github.com/ghzserg/zmod/wiki/Setup_en)
 
-[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=0efce2b8-c321-4cb1-a6f9-5b7a9d34e34f) | [Support Mod Development](https://vtb.paymo.ru/collect-money/?transaction=0efce2b8-c321-4cb1-a6f9-5b7a9d34e34f)  
+[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=0efce2b8-c321-4cb1-a6f9-5b7a9d34e34f) | Support Mod Development: BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`

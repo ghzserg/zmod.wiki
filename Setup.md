@@ -94,6 +94,8 @@
 
 [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=0efce2b8-c321-4cb1-a6f9-5b7a9d34e34f)
 
+BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
+
 ## Удаление - временное отключение мода
 
 - [SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Zmod_ru#skip_zmod) - макрос перезагрузки без запуска moonraker и fluidd
