@@ -154,6 +154,8 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 *PRECLEAR - использовать пред очистку сопла в CLEAR_NOZZLE 0-нет, 1-да (0).
 Это не параметр CLEAR_NOZZLE, это глобальный флаг, который ставится через `SAVE_ZMOD_DATA PRECLEAR=1`. Подробнее [тут](https://github.com/ghzserg/zmod/wiki/Global_ru#preclear)*
 
+*Переопределение макроса `CLEAR_NOZZLE` в `mod_data/user.cfg` не изменит родную очистку стола, при вызове непосредственно с родного экрана, т.к. родной экран прекрасно работает и без zmod, а значит не использует макросы zmod*
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#main)
