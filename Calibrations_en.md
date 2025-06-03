@@ -117,6 +117,8 @@ Results are stored in:
 - `calibration_data_y.png`
 - CSV files
 
+Read [fix_scv](https://github.com/ghzserg/zmod/wiki/Global_en#fix_scv)
+
 [Graph visualization tool](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases).
 
 <div align="center">
