@@ -119,6 +119,8 @@ PID_CALIBRATE HEATER=extruder TARGET={temperature}
 
 Csv файлы находятся там же. 
 
+Прочитайте про [fix_scv](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_scv)
+
 [Программа для построения графиков](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
 
 <div align="center">
