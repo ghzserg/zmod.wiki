@@ -1,5 +1,6 @@
 # Changelog  
-- [Version History](#version-history)  
+- [Version History](#version-history)
+  - [Version 1.5.3](#version-153)
   - [Version 1.5.2](#version-152)
   - [Version 1.5.1](#version-151)
   - [Version 1.5.0](#version-150)
@@ -32,7 +33,13 @@
 
 ---
 
-## Version History 
+## Version History
+
+### Version 1.5.3
+* Fixed Klipper bug #119(https://github.com/ghzserg/zmod/issues/119), which required using [this](https://github.com/ghzserg/zmod/wiki/Recomendations_en#avoid-using-russian-characters-in-filenames)
+* Nozzle control is now enabled when printing from the screen immediately
+* Minor cosmetic fixes
+
 ### Version 1.5.2
 * Documentation structure update thanks to @TMTYD
 * New RESTORE_TAR_CONFIG macro
