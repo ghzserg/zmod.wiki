@@ -64,7 +64,7 @@ Simply call the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_on) 
 SSH usage consumes approximately 300 KB of memory.
 
 **If the printer and server are on the same network, SSH is optional. Refer to the [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) configuration file.**
-Download the configuration file from the printer at `mod/telegram/`.
+Download the configuration file from the printer at `mod/telegram/`. [Sample-config](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config)
 
 <div align="center">
 
@@ -105,7 +105,7 @@ apt update && apt install wget -y
 
 This script will:
 1. Install Docker
-2. Download [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) and [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf)
+2. Download [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) and [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) [Sample-config](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config)
 3. Create a `tbot` user
 4. Guide you through bot registration and request the `bot_token`
 5. Guide you to obtain the `chat_id` and request it
@@ -144,6 +144,8 @@ chmod 777 config log timelapse_finished timelapse
 ```
 
 6. Copy [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) from `mod/telegram/` to `config/` and edit it.
+
+[Sample-config](https://github.com/nlef/moonraker-telegram-bot/wiki/Sample-config)
 
 For more bot configuration details, see [here](https://github.com/nlef/moonraker-telegram-bot/wiki).
 
