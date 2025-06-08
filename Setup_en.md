@@ -111,6 +111,8 @@ If ZMOD is outdated:
 2. Install online updates via Fluidd.  
 3. Update the stock firmware.  
 
+For AD5X, you need to install the mod from a flash drive after updating the stock
+
 ---
 
 ## Using a Stable Release Branch  
