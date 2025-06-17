@@ -171,12 +171,23 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 При работе без родного экрана используется карта:
 - `auto` - она автоматически подгружается при включении принтера. 
 
-Если вы хотите использовать другую карту при печати(например `moya_karta_na_80_gradusov`), то автокалибровку в глобальных параметрах надо выключить(`SAVE_ZMOD_DATA PRINT_LEVELING=0`):
-- укажите название карты в параметре `MESH` для макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print). 
+Если вы хотите использовать другую карту при печати(например `moya_karta_na_80_gradusov`), то:
+- Надо выключить автокалибровку в глобальных параметрах
+
+  ```SAVE_ZMOD_DATA PRINT_LEVELING=0```
+- Снять заранее карту стола через макрос [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-%D0%B2%D0%BE-fluidd). 
  
-  ```START_PRINT MESH=moya_karta_na_80_gradusov```.
-- загрузите карту стола в любом удобном месте (например в профиле прутка) через команду `BED_MESH_PROFILE LOAD=moya_karta_na_80_gradusov`. Убедитесь что у вас используется одна и таже карта в профиле прутка и `START_PRINT`, или отключите очистку сопла в `START_PRINT`, запуская ее через профиль прутка.
-- снимите заранее карту стола через макрос [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-%D0%B2%D0%BE-fluidd). `AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=moya_karta_na_80_gradusov`.
+  ```AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=moya_karta_na_80_gradusov```
+
+Выбрать один из двух вариантов:
+- Указать название карты стола в параметре `MESH` для макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print). 
+ 
+  ```START_PRINT MESH=moya_karta_na_80_gradusov```
+- или загрузить карту стола в любом удобном месте (например в профиле прутка) через команду 
+ 
+  ```BED_MESH_PROFILE LOAD=moya_karta_na_80_gradusov```
+
+  Убедитесь что у вас используется одна и таже карта в профиле прутка и `START_PRINT`, или отключите очистку сопла в `START_PRINT`, запуская ее через профиль прутка.
 
 #### Через глобальные параметры
 Я рекомендую использовать глобальные параметры, которые настраиваются один раз и используются при каждой печати. Менять стартовый и конечный G-код в этом случае нет необходимости.
