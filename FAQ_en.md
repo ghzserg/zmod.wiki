@@ -479,7 +479,6 @@ Features of AD5X operation:
 * No strain gauges, as a result there is no table protection (`NOZZLE_CONTROL`) and strain gauge reset (`LOAD_CELL_TARE`).
 * When activating the camera, specify VIDEO3
 * No filament presence/movement sensor available from the clipper
-* Sound does not work
 * In the mode without a native screen, it is not possible to match colors with plastic in the spools, the color control unit is not available
 
 In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_en#color) macro is used to match physical spools and colors 
