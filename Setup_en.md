@@ -111,7 +111,7 @@ If ZMOD is outdated:
 2. Install online updates via Fluidd.  
 3. Update the stock firmware.  
 
-For AD5X, you need to install the mod from a flash drive after updating the stock
+AD5X requires [zmod activation](https://github.com/ghzserg/zmod/releases/tag/R) via `AD5X-ENABLE-zmod.tgz` from flash drive, after stock update.
 
 ---
 
