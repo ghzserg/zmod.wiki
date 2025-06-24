@@ -103,7 +103,7 @@ Interface language support:
   - No table PID calibration, because there is no PID
   - When activating the camera, specify VIDEO3
   - No strain gauges, as a result there is no table protection and strain gauge reset.
-  - No filament motion sensor accessible from the clipper
+  - No filament motion sensor accessible from the klipper
 
 ### Version 1.4.0  
 - Updated Moonraker, Fluidd, Python.  

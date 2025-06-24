@@ -212,8 +212,6 @@ Belt resonance analysis.
 
 ### NOZZLE_CONTROL
 
-*Doesn't work on AD5X*
-
 Detects part detachment or nozzle collision with the bed.
 
 Emergency printer shutdown if weight limit is exceeded.

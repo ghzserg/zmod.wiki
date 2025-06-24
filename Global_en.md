@@ -138,8 +138,6 @@ Change the timezone.
 ---
 ### NOZZLE_CONTROL
 
-*Does not work on AD5X*
-
 Control nozzle collision with the bed or part detachment.
 
 Emergency shutdown if weight exceeds the set limit.

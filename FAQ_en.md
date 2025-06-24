@@ -78,8 +78,6 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 - [Shaper calibration with graphs](https://github.com/ghzserg/zmod/wiki/Calibrations_en#zshaper) considering [SCV](https://github.com/ghzserg/zmod/wiki/Global_en#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer))
 - [Bed screw adjustment](https://github.com/ghzserg/zmod/wiki/Calibrations_en#bed_level_screws_tune)
 - PID calibration for [extruder](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_extruder) and [bed](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_bed), including via GuppyScreen
-> [!Note]
-> No PID tuning for the heated bed, see here [AD5X](https://github.com/ghzserg/zmod/wiki/FAQ_en#ad5x)
 - [MD5 checksum](https://github.com/ghzserg/zmod/wiki/System_en#check_md5) for network file transfers
 - Automatic updates for `Fluidd`/`Mainsail`/`Moonraker` and ZMOD over the network
 - [COLDPULL](https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
@@ -475,10 +473,8 @@ Features of AD5X operation:
 * No Entware, therefore:
   * Slow closing of dialogs `CLOSE_DILALOGS` does not work, use `FAST_CLOSE_DILAOGS`
   * `NEW_SAVE_CONFIG` does not work
-* No PID calibration of the table, because the table is 220 volts and is not controlled by PID
-* No strain gauges, as a result there is no table protection (`NOZZLE_CONTROL`) and strain gauge reset (`LOAD_CELL_TARE`).
 * When activating the camera, specify VIDEO3
-* No filament presence/movement sensor available from the clipper
+* No filament presence/movement sensor available from the klipper
 * In the mode without a native screen, it is not possible to match colors with plastic in the spools, the color control unit is not available
 
 In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_en#color) macro is used to match physical spools and colors 
