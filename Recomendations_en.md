@@ -63,8 +63,6 @@ Then, run the [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_o
 
 ### Disable Chinese Cloud Services  
 
-Only FF5M/FF5MPro
-
 These services are unstable and may disconnect intermittently. Reconnection attempts can overload the printer with queued requests, causing errors.  
 
 Disabling them also enables faster dialog closure after printing and native bed leveling via the screen.  
