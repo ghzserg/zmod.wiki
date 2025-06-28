@@ -474,7 +474,6 @@ Features of AD5X operation:
   * Slow closing of dialogs `CLOSE_DILALOGS` does not work, use `FAST_CLOSE_DILAOGS`
   * `NEW_SAVE_CONFIG` does not work
 * When activating the camera, specify VIDEO3
-* No filament presence/movement sensor available from the klipper
 * In the mode without a native screen, it is not possible to match colors with plastic in the spools, the color control unit is not available
 
 In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_en#color) macro is used to match physical spools and colors 
