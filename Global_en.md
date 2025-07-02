@@ -91,7 +91,7 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#nice">NICE</a></td>
  </tr>
  <tr>
-  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#silent">SILENT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
   <td align="center"></td>
   <td align="center"></td>
@@ -427,6 +427,26 @@ Example: `SAVE_ZMOD_DATA MOTION_SENSOR=1`
 </div>
 
 ---
+
+##### SILENT
+
+AD5X only
+
+Do not show the color selection window when starting printing
+- 0 - show the window (default)
+- 1 - do not show the window, use previously set colors
+- 2 - do not show the window, do not use IFS
+
+Example: `SAVE_ZMOD_DATA SILENT=0`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
+
 ##### FIX_SCV
 
 Fix incorrect SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) when rendering acceleration graphs and calculating input shapers.
