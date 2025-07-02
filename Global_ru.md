@@ -91,7 +91,7 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#nice">NICE</a></td>
  </tr>
  <tr>
-  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#silent">SILENT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
   <td align="center"></td>
   <td align="center"></td>
@@ -445,6 +445,25 @@ WEIGHT - вес в граммах (1500)
 </div>
 
 ---
+##### SILENT
+
+Только AD5X
+
+Не показывать окно выбора цвета при старте печати
+- 0 - показывать окно (по умолчанию)
+- 1 - не показывать окно, использовать ранее заданные цвета
+- 2 - не показывать окно, не использовать IFS
+
+Пример: `SAVE_ZMOD_DATA SILENT=0`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
+
 ##### FIX_SCV
 
 Исправить некорректный SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) при отрисовке графиков ускорений и расчете 
