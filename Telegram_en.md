@@ -34,6 +34,7 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#installation-and-setup-for-armbian-by-noyhay">For ArmBian</a></td>
  </tr>
  <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#spoolman">Spoolman</a></td>
   <td align="center"><a href="https://github.com/seligor/web-timelapse">Web Timelaps</a></td>
  </tr>
  </tbody>
@@ -197,6 +198,55 @@ SSH will automatically restart 3 minutes after each reboot.
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
 
 </div>
+
+#### Spoolman
+
+Edit the [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) file.
+
+Add:
+```yaml
+  spoolman:
+    image: ghcr.io/donkie/spoolman:latest
+    restart: unless-stopped
+    volumes:
+      - ./spoolman:/home/app/.local/share/spoolman
+    ports:
+      - "7912:8000"
+    environment:
+      - TZ=Asia/Yekaterinburg
+```
+
+Open the port in the firewall, if you are using one:
+```
+iptables -I INPUT -p tcp --dport 7912 -j ACCEPT
+```
+
+Create the `spoolman` directory:
+```
+mkdir spoolman
+chmod 777 spoolman
+```
+
+Restart Docker:
+```
+docker-compose down && docker-compose up -d
+```
+or
+```
+docker compose down && docker compose up -d
+```
+
+On the printer, add to `mod_data/user.moonraker.conf`
+
+`external_IP` — the external IP address of the server running Docker.
+
+The printer MUST have access to this IP.
+
+```
+[spoolman]
+server: http://external_IP:7912
+sync_rate: 5
+```
 
 #### TimeZone
 
