@@ -34,6 +34,7 @@
 <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B4%D0%BB%D1%8F-armbian-%D0%BE%D1%82-noyhay">Для Armbian</td>
  </tr>
  <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#spoolman">Spoolman</a></td>
   <td align="center"><a href="https://github.com/seligor/web-timelapse">Web Timelaps</a></td>
  </tr>
  </tbody>
@@ -209,6 +210,53 @@ usermod -a -G docker tbot
 Укажите  вашу временную зону. В примере файла указана ```TZ=Asia/Yekaterinburg```
 
 ```docker-compose down && docker-compose up -d``` или ```docker compose down && docker compose up -d```
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+#### Spoolman
+
+Отредактируйте файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml)
+
+Добавьте:
+```
+  spoolman:
+    image: ghcr.io/donkie/spoolman:latest
+    restart: unless-stopped
+    volumes:
+      - ./spoolman:/home/app/.local/share/spoolman
+    ports:
+      - "7912:8000"
+    environment:
+      - TZ=Asia/Yekaterinburg
+```
+
+Откройте порт в фаерволе если он у вас используется
+```iptables -I INPUT -p tcp --dport 7912 -j ACCEPT```
+
+Создайте папку `spoolman`
+```
+mkdir spoolman
+chmod 777 spoolman
+```
+
+Перезапустите docker:
+```docker-compose down && docker-compose up -d``` или ```docker compose down && docker compose up -d```
+
+На принтере пропишите в `mod_data/user.moonraker.conf`
+
+`external_IP` - внешний ИП сервера на котором стоит docker
+
+У принтера ДОЛЖЕН быть доступ к этому IP
+
+```
+[spoolman]
+server: http://external_IP:7912
+sync_rate: 5
+```
 
 <div align="center">
 
