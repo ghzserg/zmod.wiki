@@ -1,5 +1,6 @@
 # Changelog  
 - [Version History](#version-history)
+  - [Version 1.6.0](#version-160)
   - [Version 1.5.4](#version-154)
   - [Version 1.5.3](#version-153)
   - [Version 1.5.2](#version-152)
@@ -35,6 +36,8 @@
 ---
 
 ## Version History
+### Version 1.6.0
+- Support Klipper 13 on AD5M. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_en#update_mcu)
 
 ### Version 1.5.4
 - AD5X - sound works

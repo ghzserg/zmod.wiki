@@ -334,7 +334,7 @@ Probes the bed to verify the loaded mesh matches the physical setup. Triggers a 
 Validate file integrity using MD5 checksums. Corrupted files are deleted.
 - `0` = Disabled
 - `1` = Enabled (default)
-*Add [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) (Windows) or [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) (Linux) to post-processing scripts in your slicer.*
+*Add [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.bat) (Windows) or [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.sh) (Linux) to post-processing scripts in your slicer.*
 **Example:** `SAVE_ZMOD_DATA FORCE_MD5=1`
 
 #### DISABLE_SKEW_CORRECT
@@ -814,7 +814,7 @@ Use the [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_en_old#zssh_on) ma
 - `MOON_PORT`: Moonraker API port (default: 7125).
 - `REMOTE_RUN`: Command to execute on the server (e.g., `./ff5m.sh bot1`).
 
-**Note:** SSH consumes ~300KB of memory. If the printer and server are on the same LAN, SSH tunneling is optional. Configure directly via [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) (located in `mod/telegram/` on the printer).
+**Note:** SSH consumes ~300KB of memory. If the printer and server are on the same LAN, SSH tunneling is optional. Configure directly via [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.conf) (located in `mod/telegram/` on the printer).
 
 ---
 
@@ -838,7 +838,7 @@ bash <(wget --cache=off -qO- https://github.com/ghzserg/zmod_ff5m/raw/1.5/telegr
 2. Downloads `docker-compose.yml` and `telegram.conf`
 3. Creates `tbot` user.
 4. Guides through bot setup (requires `bot_token` and `chat_id`).
-5. Installs [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/ff5m.sh).
+5. Installs [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/ff5m.sh).
 
 *Manually add the SSH public key from `mod_data/ssh.pub.txt` to the server.*
 
@@ -851,7 +851,7 @@ bash <(wget --cache=off -qO- https://github.com/ghzserg/zmod_ff5m/raw/1.5/telegr
    ```bash
    mkdir bot1 && cd bot1
    ```
-3. Add [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) and [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf).
+3. Add [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml) and [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.conf).
 4. Configure `telegram.conf` with your `bot_token` and `chat_id`.
 5. Start the bot:
    ```bash

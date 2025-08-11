@@ -193,12 +193,22 @@ Verify file integrity via MD5 checksum.
 ---
 ### UPDATE_MCU
 
-Update MCU firmware (experimental).
-- Switches between Klipper v11 and v12.
+Update the MCU firmware in the printer.
 
-**Warnings:**
-- Klipper v12 disables extruder heating, temperature monitoring, and load cell functionality.
-- Recovery requires factory reset.
+Switches the MCU firmware between Klipper 11 and Klipper 13, and vice versa.
+
+Klipper 13 (disabled by default). In this version, FIRMWARE_RESTART does not work — you must power cycle the printer to restart.
+
+Parameter FORCE:
+
+- 11 - flash Klipper 11 firmware
+- 13 - flash Klipper 13 firmware
+
+Example: `UPDATE_MCU FORCE=13` — forcibly flash Klipper 13 firmware
+
+If you don't understand how to restore configs and MCU firmware, do not run this command.
+
+If something goes wrong, the only way back is via factory reset.
 
 <div align="center">
 

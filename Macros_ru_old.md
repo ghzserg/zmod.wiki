@@ -174,7 +174,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 - [PRINT_LEVELING](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#print_leveling) - при каждой печати строить карту стола 0-нет, 1-да (0).
 - [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#use_kamp) - Где возможно использовать адаптивную карту стола(KAMP), вместо полной карты стола 0-нет, 1-да (0)
 - [DISABLE_PRIMING](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#disable_priming) - запретить очистку сопла выдавливанием 0-нет, 1-да (0)
-- [FORCE_MD5](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#force_md5) - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#check_md5)
+- [FORCE_MD5](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#force_md5) - если 1 (по умолчанию 1) - проверять MD5 сумму файла, при ошибке - удалять файл. *Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 - [DISABLE_SKEW_CORRECT](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#disable_skew_correct) - 1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
 - AUTO_REBOOT - автоматическая перезагрузка принтера после окончания печати 0-нет, 1-да, 2-FIRMWARE_RESTART(только без родного экрана, с экраном REBOOT) (0).
@@ -585,7 +585,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 Проверять MD5 сумму файла, при ошибке - удалять файл. 0-не проверять, 1 - проверять (1)
 
-*Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#check_md5)
+*Пропишите в скрипты постобработки вызов [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.bat) или [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.sh) для Mac/Linux*(не забудьте  добавить право исполнения на файл `chmod +x addMD5.sh`) он лежит в mod. [Подробнее](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#check_md5)
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 
 Пример: `SAVE_ZMOD_DATA FORCE_MD5=1`
@@ -958,7 +958,7 @@ GuppyScreen - альтернативная реализация экрана:
 - RANDOM - использовать случайные числа  для записи. 1 - да, 0 - нет (0)
 
 На стоке:
-Скачать файл [zfs.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/.shell/zfs.sh)
+Скачать файл [zfs.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/.shell/zfs.sh)
 ```
 chmod +x zfs.sh
 ./zfs.sh 400 1
@@ -1056,9 +1056,9 @@ chmod +x zfs.sh
 
 Обновить MCU в принтере.
 
-Меняет прошивку MCU с Klipper 11 на Klipper 12 и обратно
+Меняет прошивку MCU с Klipper 11 на Klipper 13 и обратно
 
-Klipper 12, в тестовом режиме (по умолчанию отключен). В нем не работает: нагрев экструдера, температура экструдера, весы.
+Klipper 13, в тестовом режиме (по умолчанию отключен). В нем не работает: нагрев экструдера, температура экструдера, весы.
 
 Если не понимаете, как восстановить конфиги и прошивку MCU, не запускайте.
 
@@ -1089,7 +1089,7 @@ Klipper 12, в тестовом режиме (по умолчанию отклю
 - SSH_USER - имя  пользователя на удаленном сервере
 - VIDEO_PORT - порт на удаленном сервере. который будет использоваться для видео (8080)
 - MOON_PORT - порт на удаленном сервере. который будет использоваться для moonraker (7125)
-- REMOTE_RUN - команда, которую нужно вызывать на удаленном сервере ("NONE"), для перезапуска телеграмм бота. Можно использовать скрипт [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/ff5m.sh)(лежит на принтере в папке `mod/telegram/`), записав его вот в таком виде `./ff5m.sh bot1`, где bot1 - каталог в котором  установлен бот.
+- REMOTE_RUN - команда, которую нужно вызывать на удаленном сервере ("NONE"), для перезапуска телеграмм бота. Можно использовать скрипт [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/ff5m.sh)(лежит на принтере в папке `mod/telegram/`), записав его вот в таком виде `./ff5m.sh bot1`, где bot1 - каталог в котором  установлен бот.
 Скрипт можно установить следующим образом (если вы не устанавливали бот одной командной)
 ```
 su - tbot # сменить пользователя на пользователя под которым запускается сервис бота
@@ -1146,7 +1146,7 @@ SSH запускается через 3 минуты  после  старта  
 
 Запуск ssh съедает около 300 килобайт памяти.
 
-**Если принтер и сервер находятся в одной сети, то использовать SSH не обязательно. Читайте файл конфигурации [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf)**
+**Если принтер и сервер находятся в одной сети, то использовать SSH не обязательно. Читайте файл конфигурации [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.conf)**
 Файл конфигурации можно скачать с принтера `mod/telegram/`.
 
 ### Регистрация бота
@@ -1161,7 +1161,7 @@ SSH запускается через 3 минуты  после  старта  
 ### Развертывание сервера
 #### Установка телеграмм бота одной командой на Debian
 
-Установка телеграмм бота [одной командой](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.sh) на Debian:
+Установка телеграмм бота [одной командой](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.sh) на Debian:
 
 Выполнять под пользователем `root`
 ```
@@ -1175,16 +1175,16 @@ apt update && apt install wget -y
 
 Этот скрипт:
 1. Установит docker
-2. Скачает [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) и [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf). 
+2. Скачает [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml) и [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.conf). 
 3. Создаст пользователя tbot
 4. Напишет инструкцию по регистрации телеграмм бота и запросит `bot_token`
 5. Напишет инструкцию по получению `chat_id` и запросит `chat_id`
-6. Установит [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/ff5m.sh)
+6. Установит [ff5m.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/ff5m.sh)
 
 Добавить ssh ключ нужно будет самостоятельно
 
 #### Установка телеграмм бота по шагам
-Берете файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml) из `mod/telegram/` c принтера.
+Берете файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml) из `mod/telegram/` c принтера.
 
 Устанавливаете docker, далее инструкция для Debian
 ```
@@ -1199,7 +1199,7 @@ mkdir bot1
 cd bot1
 ```
 
-Помещаете  туда  [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/docker-compose.yml)
+Помещаете  туда  [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml)
 
 Создаете подкаталоги
 ```
@@ -1207,7 +1207,7 @@ mkdir config log timelapse_finished timelapse
 chmod 777 config log timelapse_finished timelapse
 ```
 
-В каталог config помещаете [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) из [mod/telegram/](https://github.com/ghzserg/zmod_ff5m/blob/1.5/telegram/telegram.conf) и правите его под себя.
+В каталог config помещаете [telegram.conf](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.conf) из [mod/telegram/](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.conf) и правите его под себя.
 
 Больше информации о настройке бота можно почитать [тут](https://github.com/nlef/moonraker-telegram-bot/wiki)
 
