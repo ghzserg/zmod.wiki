@@ -41,9 +41,9 @@
 - AD5M - Temperature sensor in the head
 - Minor fixes
 
-Thanks for mcu support @darksimpson
+Thanks for mcu support (@darksimpson)
 
-Thanks for tenz support @minicx
+Thanks for tenz support (@minicx)
 
 ### Version 1.5.4
 - AD5X - sound works
