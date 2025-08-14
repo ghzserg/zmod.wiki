@@ -35,7 +35,9 @@
 
 ## История версий
 ### Версия 1.6.0
-- Поддержка Klipper 13 на AD5M. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu)
+- AD5M - Поддержка Klipper 13. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu)
+- AD5M - Датчик температуры в голове
+- Мелкие фиксы
 
 ### Версия 1.5.4
 - AD5X - работает звук
