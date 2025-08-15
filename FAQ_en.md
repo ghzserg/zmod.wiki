@@ -42,7 +42,7 @@
 
 Differences between KlipperMod and ZMOD:
 - KlipperMod uses its own Klipper
-- ZMOD uses standard Klipper from the native firmware
+- ZMOD uses standard Klipper from the native firmware (version up 1.6.0 can use Klipper 13)
 - KlipperMod works with KlipperScreen/GuppyScreen and without the native screen
 - ZMOD works with the native screen/GuppyScreen and without the native screen
 - KlipperMod uses Moonraker-timelapse
@@ -70,6 +70,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 #### What's in ZMOD but not in KlipperMod:
 - AD5X support
+- Klipper 13 support
 - Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Global_en#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
 - Native screen support
 - [Print recovery after power loss](https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore)
@@ -93,6 +94,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 #### What's in ZMOD but not in native firmware:
 - Moonraker/Fluidd/Mainsail support
+- Klipper 13 support
 - Telegram bot support
 - All features listed in the comparison with KlipperMod
 
