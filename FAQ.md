@@ -531,6 +531,11 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 `GET_RETRACTION`: запрашивает текущие параметры, используемые при откате, и отображает их на терминале.
 
+Вариант подстановки ретракта от [@minincx](https://github.com/loss-and-quick/)
+```
+SET_RETRACTION RETRACT_LENGTH={if not is_nil(filament_retraction_length[current_extruder])}[filament_retraction_length[current_extruder]]{else}[retraction_length]{endif} RETRACT_SPEED={if not is_nil(filament_retraction_speed[current_extruder])}[filament_retraction_speed[current_extruder]]{else}[retraction_speed]{endif}
+```
+
 ### AD5X
 
 Особенности работы AD5X:
