@@ -19,7 +19,6 @@
       - [What is an alternative camera?](#what-is-an-alternative-camera)
          - [I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!](#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
          - [I have 2 cameras / how to disable/turn the camera](#i-have-2-cameras-how-to-disableturn-the-camera)
-      - [Strain Gauge Reset Error](#strain-gauge-reset-error)
       - [Known features](#known-features)
       - [AD5X Specifics](#ad5x-specifics)
          - [AD5X](#ad5x)
@@ -308,29 +307,6 @@ To turn the camera:
     rotation: 90
 ```
 ---
-
-### Strain Gauge Reset Error
-
-**How to fix:**
-- Update ZMOD. The issue was resolved in version 1.1.1 by Igor Polunovskiy and Alexander K.
-- Clean the nozzle
-- Clean the bed
-- Reboot
-> [!Note]
-> [Calibrate the strain gauges](https://t.me/FF_5M_5M_Pro/151143)
-- Use bed leveling from the original firmware (works in screen mode)
-
-  **Recommended when using the screen**
-
-  ```SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1```
-
-  **Carefully read the documentation for [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data)**
-
-  *To use bed leveling via the printer’s screen, go to the `Settings` -> `WiFi icon` -> `Network Mode` -> enable the `Local Network Only` toggle.*
-
-- Use [automatic printer reboot after printing](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) (`SAVE_ZMOD_DATA AUTO_REBOOT=1` or automatic firmware restart when working without the screen: `SAVE_ZMOD_DATA AUTO_REBOOT=2`).
-
-*baboon*
 
 ---
 
