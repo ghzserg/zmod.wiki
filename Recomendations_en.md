@@ -5,7 +5,6 @@
   - [Disable "Arc Move" Approximation](#disable-arc-move-approximation)  
   - [Disable the Built-in Camera on the Printer Screen](#disable-the-built-in-camera-on-the-printer-screen)  
   - [Disable Chinese Cloud Services](#disable-chinese-cloud-services)  
-  - [Avoid Using Russian Characters in Filenames](#avoid-using-russian-characters-in-filenames)  
   - [Enable [MD5] Checksum Control](#enable-md5-checksum-control)  
   - [Send Files via "Octo/Klipper" for Printing](#send-files-via-octoklipper-for-printing)  
   - [Enable Fix for E0017 Error](#enable-fix-for-e0017-error)  
@@ -74,14 +73,6 @@ Disabling them also enables faster dialog closure after printing and native bed 
 Instead, use the [Telegram Bot](https://github.com/ghzserg/zmod/wiki/Macros_en).  
 
 [More about Chinese cloud services](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud).  
-
----
-
-### Avoid Using Russian Characters in Filenames  
-
-If you use object exclusion and filenames contain non-English characters, the printer may fail to resume prints correctly. Rename files using English characters.  
-
-**Filenames should not start with numbers**, as this breaks print recovery.  
 
 ---
 
