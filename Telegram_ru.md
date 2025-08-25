@@ -37,7 +37,13 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#spoolman">Spoolman</a></td>
   <td align="center"><a href="https://github.com/seligor/web-timelapse">Web Timelaps</a></td>
  </tr>
+ <tr>
+ <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC%
+D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiserg">Установка бота телеграмм через helm в kubernetes</td>
+ </tr>
  </tbody>
+ <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC%
+D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiserg">Установка бота телеграмм через helm в kubernetes</td>
 </table>
 
 
@@ -264,6 +270,7 @@ sync_rate: 5
 
 </div>
 
+---
 #### Установка и настройка для armbian (от noyhay)
 Скачиваем Debian Minimal/IOT images with Armbian с сайта [https://www.armbian.com/download/](https://www.armbian.com/download/)
 
@@ -312,6 +319,46 @@ cat >.ssh/authorized_keys
 Перезагружаем систему
 ```sudo reboot```
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+
+#### Установка бота телеграмм через helm в kubernetes (от aldiserg)
+Скачиваем helm и устанавливаем на компьютер [https://helm.sh/docs/intro/install/](https://helm.sh/docs/intro/install/)
+
+Клонируем репозиторий с helm чартом
+```
+git clone https://github.com/aldiserg/zmod_ff5m_tg_bot.git
+```
+Изменяем:
+
+1. persistence.enabled меняем на false если не планируется долговременно хранить таймлапсы
+
+2. persistence.volumes...storageClass если будем использовать внешний сторадж для таймлапсов
+
+2. configMapAsFile.data.telegram.conf - основной наш конфиг, тут нужно поменять поля:
+   ```
+   [bot]
+   server: 3D_printer_host:7125
+   bot_token: 1111111111:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+   chat_id: 111111111
+
+   [camera]
+   host: http://3D_printer_host:8080/?action=stream
+   host_snapshot: http://3D_printer_host:8080/?action=snapshot
+   ```
+Как получить bot_token и chat_id смотри [тут](https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B1%D0%BE%D1%82%D0%B0)
+
+Установка:
+
+Команды должны выполняться из директории в которой находится чарт
+```
+helm upgrade --install zmod_ff5m_tg_bot ./ -n default -f values.yaml
+```
 ---
 <div align="center">
 

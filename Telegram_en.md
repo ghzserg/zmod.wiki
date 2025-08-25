@@ -37,6 +37,9 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#spoolman">Spoolman</a></td>
   <td align="center"><a href="https://github.com/seligor/web-timelapse">Web Timelaps</a></td>
  </tr>
+  <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_en#telegram-bot-installation-on-kubernetes-via-helm-by-aldiserg">Telegram Bot Installation On Kubernetes Via Helm</a></td>
+ </tr>
  </tbody>
 </table>
 
@@ -311,6 +314,47 @@ Reboot the system:
 ```
 sudo reboot
 ```
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+
+</div>
+
+---
+
+#### Telegram Bot Installation On Kubernetes Via Helm (by aldiserg)
+Download and install helm [https://helm.sh/docs/intro/install/](https://helm.sh/docs/intro/install/)
+
+Clone helm chart from repo
+```
+git clone https://github.com/aldiserg/zmod_ff5m_tg_bot.git
+```
+Changes:
+
+1. persistence.enabled change to "false" if you nont planned to store timelapses
+
+2. persistence.volumes...storageClass change if you will use external storage
+
+2. configMapAsFile.data.telegram.conf - this is main config file, should be changed a few lines:
+   ```
+   [bot]
+   server: 3D_printer_host:7125
+   bot_token: 1111111111:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+   chat_id: 111111111
+
+   [camera]
+   host: http://3D_printer_host:8080/?action=stream
+   host_snapshot: http://3D_printer_host:8080/?action=snapshot
+   ```
+How to get bot_token and chat_id look [here](https://github.com/ghzserg/zmod/wiki/Telegram_en#bot-registration)
+
+Installation:
+
+You should be in helm chart folder to run install/upgrade command
+```
+helm upgrade --install zmod_ff5m_tg_bot ./ -n default -f values.yaml
+```
+
 ---
 <div align="center">
 
