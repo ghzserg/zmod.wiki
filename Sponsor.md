@@ -5,7 +5,7 @@ Since people have been asking, I accept donations but please remember that I wor
 Поскольку люди просили, я принимаю пожертвования, но, пожалуйста, помните, что я работаю над zmod ради удовольствия, а не ради денег. Я не буду принимать пожертвования для работы над конкретными ошибками или функциями.
 
 * BTC: `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
-* [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=0efce2b8-c321-4cb1-a6f9-5b7a9d34e34f)
+* [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=90d13d80-3ffb-4ff0-bcbf-02de31f94eee)
 
 Many thanks to the [FF_5M_5M_Pro](https://t.me/FF_5M_5M_Pro) community for purchasing AD5X for development represented by
 
