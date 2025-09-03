@@ -15,9 +15,9 @@
 1. Reset the printer to default settings.  
 2. Format a USB drive to FAT/FAT16/FAT32.  
 3. Copy the appropriate file from the [Native firmware](https://github.com/ghzserg/zmod/releases/tag/R) to the USB root directory:  
-   - `Adventurer5M-3.1.3-2.2.3-20250107-Factory.tgz` for FF5M  
-   - `Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz` for FF5M **Pro**  
-   - `AD5X-1.0.2-1.0.2-20250120-Factory.tgz` for AD5X  
+   - [Adventurer5M-3.1.9-2.2.3-20250807-Factory.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-3.1.9-2.2.3-20250807-Factory.tgz) for FF5M  
+   - [Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz) for FF5m**Pro** версии 
+   - [AD5X-1.1.6-1.1.0-3.0.6-20250722.tgz](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.1.6-1.1.0-3.0.6-20250722.tgz) for AD5X
 4. Power off the printer.  
 5. Insert the usb drive into printer usb port.  
 6. Power on the printer.  
