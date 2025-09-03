@@ -15,7 +15,7 @@
 3. Поместить файл из [Native firmware](https://github.com/ghzserg/zmod/releases/tag/R) в корневую папку USB Flash
    - `Adventurer5M-3.1.3-2.2.3-20250107-Factory.tgz` для FF5m 
    - `Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz` для FF5m**Pro** версии 
-   - `AD5X-1.0.2-1.0.2-20250120-Factory.tgz` для AD5X
+   - `AD5X-1.1.6-1.1.0-3.0.6-20250722.tgz` для AD5X
 4. Выключить принтер
 5. Вставить флешку в принтер
 6. Включить принтер
