@@ -6,7 +6,7 @@
 4. [Print Menu (`PRINT`)](#4-print-menu-macro-print)  
 5. [How to Manually Specify the Current Filament Spool](#5-how-to-manually-tell-the-printer-which-spool-is-loaded)  
 6. [Configuring Waste Filament During Filament Change](#6-how-to-configure-waste-filament-during-filament-change)  
-   - 🔧 [Basic Parameters](#basic-parameters-to-adjust-most-frequently)  
+   - 🔧 [Basic Parameters](#basic-parameters-most-frequently-adjusted)  
    - ⚙️ [Advanced Parameters](#advanced-parameters-do-not-adjust-if-unsure-of-the-result)
 
 ---
