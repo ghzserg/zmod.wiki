@@ -459,6 +459,24 @@ Example: `SAVE_ZMOD_DATA SILENT=0`
 
 ---
 
+##### AUTOINSERT
+
+AD5X Only
+
+Automatically Load Filament  
+- 0 - Do not automatically load filament  
+- 1 - Automatically load filament (default)  
+
+Example: `SAVE_ZMOD_DATA AUTOINSERT=0`  
+
+<div align="center">  
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg  )](#Global)  
+
+</div>  
+
+---
+
 ##### FIX_SCV
 
 Fix incorrect SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) when rendering acceleration graphs and calculating input shapers.
