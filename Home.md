@@ -8,6 +8,9 @@
 ## Frequently Asked Questions  
 [Must-read](https://github.com/ghzserg/zmod/wiki/FAQ_en)  
 
+## AD5X
+[AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
+
 ## Recommendations for Improving Printer Stability  
 [Read if something isn’t working](https://github.com/ghzserg/zmod/wiki/Recomendations_en)  
 
