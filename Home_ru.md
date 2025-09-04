@@ -7,6 +7,9 @@
 
 [Обязательно к прочтению](https://github.com/ghzserg/zmod/wiki/FAQ)
 
+## AD5X
+[AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
+
 ## Рекомендации по повышению стабильности работы принтера
 
 [Читать - если что-то работает не так](https://github.com/ghzserg/zmod/wiki/Recomendations)
