@@ -91,10 +91,22 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#nice">NICE</a></td>
  </tr>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#silent">SILENT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
   <td align="center"></td>
   <td align="center"></td>
+  <td align="center"></td>
+ </tr>
+</tbody>
+</table>
+
+<table style="width: 100%; table-layout: fixed;" align="center">
+<thead><tr>
+  <th colspan="4"><p align="center"><strong>🔷 AD5X 🔷</strong></p></th>
+</tr></thead>
+<tbody>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#silent">SILENT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#autoinsert">AUTOINSERT</a></td>
  </tr>
 </tbody>
 </table>
