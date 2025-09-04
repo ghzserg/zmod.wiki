@@ -91,10 +91,22 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#nice">NICE</a></td>
  </tr>
  <tr>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#silent">SILENT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
   <td align="center"></td>
   <td align="center"></td>
+  <td align="center"></td>
+ </tr>
+</tbody>
+</table>
+
+<table style="width: 100%; table-layout: fixed;" align="center">
+<thead><tr>
+  <th colspan="4"><p align="center"><strong>🔷 AD5X 🔷</strong></p></th>
+</tr></thead>
+<tbody>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#silent">SILENT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#autoinsert">AUTOINSERT</a></td>
  </tr>
 </tbody>
 </table>
@@ -455,6 +467,24 @@ WEIGHT - вес в граммах (1500)
 - 2 - не показывать окно, не использовать IFS
 
 Пример: `SAVE_ZMOD_DATA SILENT=0`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
+
+##### AUTOINSERT
+
+Только AD5X
+
+Загружать автоматически пруток
+- 0 - не загружать пруток автоматически
+- 1 - автоматически загружать пруток (по умолчанию)
+
+Пример: `SAVE_ZMOD_DATA AUTOINSERT=0`
 
 <div align="center">
 
