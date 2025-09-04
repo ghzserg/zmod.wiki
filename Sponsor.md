@@ -7,9 +7,9 @@ Since people have been asking, I accept donations but please remember that I wor
 * BTC: `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
 * [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=90d13d80-3ffb-4ff0-bcbf-02de31f94eee)
 
-Many thanks to the [FF_5M_5M_Pro](https://t.me/FF_5M_5M_Pro) community for purchasing AD5X for development represented by
+Many thanks to the [FF_5M_5M_Pro](https://t.me/FF_5M_5M_Pro) community for purchasing [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en) for development represented by
 
-Огромное спасибо сообществу [FF_5M_5M_Pro](https://t.me/FF_5M_5M_Pro) за приобретение AD5X для разработки в лице 
+Огромное спасибо сообществу [FF_5M_5M_Pro](https://t.me/FF_5M_5M_Pro) за приобретение [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) для разработки в лице
 - [@Voron_Kor](https://t.me/Voron_Kor)
 - [@solitairweb](https://t.me/solitairweb)
 - [@katerinafotonsk](https://t.me/katerinafotonsk)

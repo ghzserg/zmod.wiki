@@ -34,7 +34,7 @@
 3. Copy the [mod file](https://github.com/ghzserg/zmod/releases/) to the USB root directory:  
    - For FF5M: Adventurer5M-**zmod**-*.tgz  
    - For FF5M Pro: Adventurer5MPro-**zmod**-\*.tgz  
-   - For AD5X: AD5X-**zmod**-*.tgz  
+   - For [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en): AD5X-**zmod**-*.tgz
 4. Power off the printer.  
 5. Insert the USB drive.  
 6. Power on the printer.  
@@ -111,7 +111,7 @@ If ZMOD is outdated:
 2. Install online updates via Fluidd.  
 3. Update the stock firmware.  
 
-AD5X requires [zmod activation](https://github.com/ghzserg/zmod/releases/tag/R) via `AD5X-ENABLE-zmod.tgz` from flash drive, after stock update.
+[AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en) requires [zmod activation](https://github.com/ghzserg/zmod/releases/tag/R) via `AD5X-ENABLE-zmod.tgz` from flash drive, after stock update.
 
 ---
 

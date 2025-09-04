@@ -474,7 +474,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 ### COLOR
 
-*Только AD5X*
+*Только [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)*
 
 Управление типом пластика, цветом пластика, загрузкой и выгрузкой филамента из цветных катушек.
 
