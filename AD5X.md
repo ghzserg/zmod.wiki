@@ -105,6 +105,10 @@ SET_EXTRUDER_SLOT SLOT=1
 - `Head Switch Sensor` - наличия филамента в экструдере
 - `Ifs Motion Sensor` - движения филамента в IFS
 
+Для отключения функции автоматической вставки прутка в экструдер используйте глобальный параметр [AUTOINSERT](https://github.com/ghzserg/zmod/wiki/Global_ru#autoinsert)
+
+```SAVE_ZMOD_DATA AUTOINSERT=0```
+
 
 **Как найти эти настройки:**
 1.  Нажмите на вкладку **«Конфигурация»**.
