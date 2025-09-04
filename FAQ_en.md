@@ -21,7 +21,7 @@
          - [I have 2 cameras / how to disable/turn the camera](#i-have-2-cameras-how-to-disableturn-the-camera)
       - [Known features](#known-features)
       - [AD5X Specifics](#ad5x-specifics)
-         - [AD5X](#ad5x)
+         - [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
       - [How to Contact Support](#how-to-contact-support)
 
 ## Frequently Asked Questions
@@ -68,7 +68,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 ---
 
 #### What's in ZMOD but not in KlipperMod:
-- AD5X support
+- [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) support
 - Klipper 13 support
 - Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Global_en#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
 - Native screen support
@@ -423,7 +423,7 @@ No - all settings are saved
 
 ### Entware in ZMOD: How to Use It
 
-**Warning! There is no Entware in AD5X**
+**Warning! There is no Entware in [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)**
 
 1. SSH into the printer (`root`:`root`, port `22`).
 2. Run:
@@ -447,35 +447,7 @@ No - all settings are saved
 
 #### AD5X
 
-Features of AD5X operation:
-* No Entware, therefore:
-  * Slow closing of dialogs `CLOSE_DILALOGS` does not work, use `FAST_CLOSE_DILAOGS`
-  * `NEW_SAVE_CONFIG` does not work
-* When activating the camera, specify VIDEO3
-* In the mode without a native screen, it is not possible to match colors with plastic in the spools, the color control unit is not available
-
-In the mode with a native screen, the [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_en#color) macro is used to match physical spools and colors 
-
-To send for printing from Fluid, you just need to select the file and click "Print", then the color matching menu will open:
-
-You need to match the colors of the spools loaded into the printer with the colors from the file with gcode.
-
-**Attention!!! Orca numbers only those colors that are used in the model.**
-
-It does not matter how many types of rod you have filled in, Orca will number in order only those that are used.
-
-**It is recommended to remove unnecessary rods**, since there are some nuances.
-
-For example, you have rods with numbers 1, 2, 3, 4.
-
-You use 1 and 3, in the file they will be designated as 1 and 2.
-
-Accordingly, in the menu for selecting and comparing rods, you need to operate with those designated:
-* "In the file: 1 - In the coil..."
-* "In the File: 2 - In the coil...".
-
-> [!IMPORTANT]
-> Before writing a ticket that the colors are selected incorrectly, remember what you pressed.
+[AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
 
 ---
 
