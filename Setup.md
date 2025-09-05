@@ -107,6 +107,8 @@ BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
 
 Рекомендуется **удалять мод через макрос `REMOVE_ZMOD`**, удаление через флешку использовать, только если нет возможности запустить макрос.
 
+Полностью удалить мод ```REMOVE_ZMOD FULL=1```
+
 Удаление мода  через флешку:
 - Отформатируйте флешку в FAT/FAT16/FAT32
 - Поместите файл [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/Native_firmware/rem_zmod/flashforge_init.sh) на эту флешку
