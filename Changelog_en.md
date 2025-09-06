@@ -1,5 +1,6 @@
 # Changelog  
 - [Version History](#version-history)
+  - [Version 1.6.1](#version-161)
   - [Version 1.6.0](#version-160)
   - [Version 1.5.4](#version-154)
   - [Version 1.5.3](#version-153)
@@ -36,6 +37,12 @@
 ---
 
 ## Version History
+### Version 1.6.1
+- [AD5X ](https://github.com/ghzserg/zmod/wiki/AD5X_en) - Klipper 13 support. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_en#update_mcu)
+- [AD5X ](https://github.com/ghzserg/zmod/wiki/AD5X_en) - Temperature sensor in the head
+- [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en) - Work without a native screen. IFS works fully with the reset quantity setting
+- Minor fixes
+
 ### Version 1.6.0
 - AD5M - Klipper 13 support. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu)
 - AD5M - Temperature sensor in the head

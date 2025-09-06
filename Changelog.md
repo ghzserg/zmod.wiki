@@ -1,5 +1,6 @@
 # Changelog
 - [История версий](#история-версий)
+  - [Версия 1.6.1](#версия-161)
   - [Версия 1.6.0](#версия-160)
   - [Версия 1.5.4](#версия-154)
   - [Версия 1.5.3](#версия-153)
@@ -34,6 +35,12 @@
   - [Версия 0.0.9](#версия-009)
 
 ## История версий
+### Версия 1.6.1
+- [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) - Поддержка Klipper 13. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu)
+- [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) - Датчик температуры в голове
+- [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) - Работа без родного экрана. IFS работает полноценно с настройкой количества сброса
+- Мелкие фиксы
+
 ### Версия 1.6.0
 - AD5M - Поддержка Klipper 13. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu)
 - AD5M - Датчик температуры в голове
