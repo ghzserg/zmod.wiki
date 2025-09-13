@@ -61,6 +61,8 @@ If the mod displays `Обновите ZMOD с флешки` ("Update ZMOD via US
 After installation:  
 1. Go to Fluidd/Mainsail → `Settings` → `Software Update`.  
 2. Click `Check Updates` and install the latest ZMOD updates.  
+<img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
+
 
 **Version Compatibility:**  
 - The OS version (under `System` → `Distribution`) must match the first two digits of the ZMOD version (`Settings` → `Updates` → `ffm5/zmod`).  
