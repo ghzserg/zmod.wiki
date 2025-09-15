@@ -163,10 +163,10 @@ In this file, each material type (PLA, ABS, PETG, etc.) has a list of values. He
 *   **`filament_tube_length`** — Total PTFE tube length from IFS module to extruder. Useful for non-standard tubes. **Default: 1000 mm.**  
 *   **`filament_unload_before_cutting`** — Filament lift distance **before** cutting. **Default: 0 mm.**  
 *   **`filament_unload_after_cutting`** — Filament lift distance **after** cutting, before moving to the waste bin. **Default: 5 mm.**  
+*   **`nozzle_cleaning_length`** — Filament lift distance during a color change **after** moving to the waste bin. **Default: 60 mm.**  
 *   **`filament_unload_after_drop`** — Retraction distance after purging to prevent oozing. **Default: 3 mm.**  
 *   **`filament_load_speed`** — Filament loading speed (mm/min). **Default: 300 mm/min (5 mm/s).**  
 *   **`filament_unload_speed`** — Filament unloading speed (mm/min). IFS operates twice as fast. **Default: 600 mm/min (10 mm/s).**  
-*   **`nozzle_cleaning_length`** — Filament pull length for nozzle cleaning when a spool is no longer used. **Default: 60 mm.**  
 *   **`filament_fan_speed`** — Fan speed (0–255) during purging to cool oozing. **Default: 102.**  
 *   **`filament_autoinsert_empty_length`** — Filament length pulled when auto-loading into an empty extruder. **Default: 600 mm.**  
 *   **`filament_autoinsert_full_length`** — Filament length pulled when replacing existing filament. **Default: 550 mm.**  
