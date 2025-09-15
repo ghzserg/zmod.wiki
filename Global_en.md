@@ -107,6 +107,7 @@ It can be called from:
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#silent">SILENT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#autoinsert">AUTOINSERT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#use_trash_on_print">USE_TRASH_ON_PRINT</a></td>
  </tr>
 </tbody>
 </table>
@@ -474,6 +475,24 @@ Example: `SAVE_ZMOD_DATA AUTOINSERT=0`
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg  )](#Global)  
 
 </div>  
+
+---
+
+##### USE_TRASH_ON_PRINT
+
+AD5X only
+
+Use trash on color change during printing
+- 0 - do not use
+- 1 - use (default)
+
+Example: `SAVE_ZMOD_DATA USE_TRASH_ON_PRINT=0`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
 
 ---
 
