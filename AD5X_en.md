@@ -128,6 +128,12 @@ To disable automatic filament insertion into the extruder, use the global parame
 SAVE_ZMOD_DATA AUTOINSERT=0
 ```  
 
+To disable dumping of filament into the trash when printing, use the [USE_TRASH_ON_PRINT](https://github.com/ghzserg/zmod/wiki/Global_en#use_trash_on_print) parameter.
+
+```gcode
+SAVE_ZMOD_DATA USE_TRASH_ON_PRINT=0
+```  
+
 **How to find these settings:**  
 1.  Open the **"Configuration"** tab.  
 2.  Navigate to the **`mod_data`** folder.  
