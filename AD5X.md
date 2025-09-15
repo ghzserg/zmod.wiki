@@ -121,9 +121,11 @@ SET_EXTRUDER_SLOT SLOT=1
 
 Для отключения функции автоматической вставки прутка в экструдер используйте глобальный параметр [AUTOINSERT](https://github.com/ghzserg/zmod/wiki/Global_ru#autoinsert)
 
-```SAVE_ZMOD_DATA AUTOINSERT=0```
+```gcode
+SAVE_ZMOD_DATA AUTOINSERT=0
+```
 
-Чтобы отключить сброс филамента в корзину при печати, используйте параметр [USE_TRASH_ON_PRINT](https://github.com/ghzserg/zmod/wiki/Global_en#use_trash_on_print).
+Чтобы отключить сброс филамента в корзину при печати, используйте параметр [USE_TRASH_ON_PRINT](https://github.com/ghzserg/zmod/wiki/Global_ru#use_trash_on_print).
 
 ```gcode
 SAVE_ZMOD_DATA USE_TRASH_ON_PRINT=0
