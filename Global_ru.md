@@ -107,6 +107,7 @@
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#silent">SILENT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#autoinsert">AUTOINSERT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#use_trash_on_print">USE_TRASH_ON_PRINT</a></td>
  </tr>
 </tbody>
 </table>
@@ -494,6 +495,23 @@ WEIGHT - вес в граммах (1500)
 
 ---
 
+##### USE_TRASH_ON_PRINT
+
+Только AD5X
+
+Использовать сброс в корзину при смене цвета во время печати
+- 0 - не использовать
+- 1 - использовать (по умолчанию)
+
+Пример: `SAVE_ZMOD_DATA USE_TRASH_ON_PRINT=0`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
 ##### FIX_SCV
 
 Исправить некорректный SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) при отрисовке графиков ускорений и расчете 
