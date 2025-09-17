@@ -140,7 +140,7 @@
  <tr>
   <td align="center"></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
-  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#wifi">WIFI</a></td>
   <td align="center"></td>
  </tr>
 </tbody>

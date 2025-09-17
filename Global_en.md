@@ -92,7 +92,7 @@ It can be called from:
  </tr>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
-  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#wifi">WIFI</a></td>
   <td align="center"></td>
   <td align="center"></td>
  </tr>
@@ -526,6 +526,28 @@ This reduces cornering speeds and generally improves print quality with a slight
 </div>
 
 ---
+
+##### WIFI
+
+On some firmware versions, Wi-Fi occasionally fails to start.
+
+To fix this, connect to a Wi-Fi network via the native screen.
+
+Execute `SAVE_ZMOD_DATA WIFI=1`
+
+Then disable Wi-Fi on the native screen.
+
+- 0 — use Wi-Fi from the native screen
+- 1 — use Wi-Fi through zmod
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
+
 ##### FIX_E0011
 
 **This is an experimental parameter**

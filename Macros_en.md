@@ -140,6 +140,7 @@ It can be called from:
  <tr>
   <td align="center"></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#wifi">WIFI</a></td>
   <td align="center"></td>
   <td align="center"></td>
  </tr>

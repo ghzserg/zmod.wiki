@@ -92,7 +92,7 @@
  </tr>
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#pro_poweroff_timeout">PRO_POWEROFF_TIMEOUT</a></td>
-  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#wifi">WIFI</a></td>
   <td align="center"></td>
   <td align="center"></td>
  </tr>
@@ -536,6 +536,26 @@ square_corner_velocity: 9
 ```
 
 Это уменьшит скорости в поворотах, и в общем улучшит качество печати, за счет небольшого снижения скорости
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
+##### WIFI
+
+На некоторых прошивках периодически не запускется Wi-Fi.
+
+Чтобы это исправить. Нужно подключиться к сети wifi через родной экран.
+
+Вызывать `SAVE_ZMOD_DATA WIFI=1`
+
+Отключить WiFi на родном экране
+
+- 0 использовать WiFi с родного экрана
+- 1 использовать WiFi через zmod
 
 <div align="center">
 
