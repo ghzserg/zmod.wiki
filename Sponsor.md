@@ -20,3 +20,8 @@ Many thanks to the [FF_5M_5M_Pro](https://t.me/FF_5M_5M_Pro) community for purch
 - [@AWPYNAO](https://t.me/AWPYNAO)
 - [@moscowpan](https://t.me/moscowpan) 
 - Bulat M.
+
+[BTC sponsor](https://github.com/ghzserg/zmod/discussions/151):
+- [@cackmobile](https://github.com/cackmobile)
+- [@ck0neGit](https://github.com/ck0neGit)
+
