@@ -1,4 +1,7 @@
 # Setup
+
+[На русском](https://github.com/ghzserg/zmod/wiki/Setup)
+
 - [Restoring Printer to Factory Settings (Required for Mod Installation)](#restoring-printer-to-factory-settings-required-for-mod-installation)  
 - [Installing the Mod](#installing-the-mod)  
 - [Updating the Mod](#updating-the-mod)  
