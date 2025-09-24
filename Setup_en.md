@@ -41,7 +41,7 @@
 7. Wait for the mod installation to complete.  
 8. Remove the USB drive.  
 9. Power cycle the printer.
-10. **Открыть в браузере ip принтера**
+10. **Open the printer's IP address in the browser**
 11. Go to Fluidd/Mainsail → Settings → Software Update. Click Check Updates and install the latest ZMOD updates.
 <img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
 
