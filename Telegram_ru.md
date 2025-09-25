@@ -40,10 +40,9 @@
  <tr>
  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC%
 D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiserg">Установка бота телеграмм через helm в kubernetes</td>
+ <td align="center"><a href="">Возможные ошибки</td>
  </tr>
  </tbody>
- <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Telegram_ru#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC%
-D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiserg">Установка бота телеграмм через helm в kubernetes</td>
 </table>
 
 
@@ -359,6 +358,72 @@ git clone https://github.com/aldiserg/zmod_ff5m_tg_bot.git
 ```
 helm upgrade --install zmod_ff5m_tg_bot ./ -n default -f values.yaml
 ```
+---
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_ru)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#telegram-bot)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Pro_en)
+
+</div>
+#### Решение проблемы с подключением принтера к серверу через SSH
+
+После переустановки ОС на сервере меняются **SSH host-ключи**, и принтер отказывается подключаться с ошибкой:
+```
+ssh-ed25519 host key mismatch ...
+```
+
+##### Решение
+
+###### 1. Очистка сохранённых ключей на принтере
+
+Подключитесь к принтеру по SSH:
+
+``` bash
+ssh root@<IP_принтера> -p 22
+```
+
+Пароль по умолчанию:
+```
+    root
+```
+
+Далее выполните команды:
+
+``` bash
+cd ~/.ssh
+rm -f know*
+```
+
+Это удалит старые сохранённые host-ключи сервера.
+
+------------------------------------------------------------------------
+
+###### 2. Пересоздание пары SSH-ключей на принтере (при необходимости)
+
+Если требуется сгенерировать новую пару ключей, нужно удалить старые файлы:
+
+``` bash
+cd ~/mod_data
+rm -f ssh.pub.txt ssh.key
+```
+
+После перезапуска сервис автоматически создаст новые ключи.
+
+Публичный ключ (`ssh.pub.txt`) нужно будет снова добавить на сервер в файл:
+```
+    ~/.ssh/authorized_keys
+```
+для пользователя, через которого работает подключение (например, `tbot`).
+
+------------------------------------------------------------------------
+
+###### 3. Проверка подключения
+
+После очистки ключей на принтере и обновления `authorized_keys` на
+сервере --- запустите ZSSH макрос на принтере.
+Теперь соединение должно устанавливаться без ошибок.
+
 ---
 <div align="center">
 
