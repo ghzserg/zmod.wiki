@@ -366,6 +366,7 @@ helm upgrade --install zmod_ff5m_tg_bot ./ -n default -f values.yaml
 [![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Pro_en)
 
 </div>
+
 #### Решение проблемы с подключением принтера к серверу через SSH
 
 После переустановки ОС на сервере меняются **SSH host-ключи**, и принтер отказывается подключаться с ошибкой:
