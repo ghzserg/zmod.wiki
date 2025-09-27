@@ -193,22 +193,25 @@ Verify file integrity via MD5 checksum.
 ---
 ### UPDATE_MCU
 
-Update the MCU firmware in the printer.
+Updates the printer's MCU.
 
-Switches the MCU firmware between Klipper 11 and Klipper 13, and vice versa.
+Changes the MCU firmware from the native Klipper version (11 for FF5M/FF5MPRO, 12 for AD5X) to Klipper 13 and back.
 
-Klipper 13 (disabled by default). In this version, FIRMWARE_RESTART does not work — you must power cycle the printer to restart.
+Klipper 13 (disabled by default).
 
-Parameter FORCE:
+FORCE parameter:
 
-- 11 - flash Klipper 11 firmware
-- 13 - flash Klipper 13 firmware
+- 11 - load Klipper 11 firmware - FF5M
+- 12 - load Klipper 12 firmware - AD5X
+- 13 - load Klipper 13 firmware
 
-Example: `UPDATE_MCU FORCE=13` — forcibly flash Klipper 13 firmware
+Without parameters, changes the firmware to the opposite version.
 
-If you don't understand how to restore configs and MCU firmware, do not run this command.
+Example: `UPDATE_MCU FORCE=13` forces the download of Klipper 13 firmware.
 
-If something goes wrong, the only way back is via factory reset.
+If you don't understand how to restore the configs and MCU firmware, do not run this command.
+
+If something goes wrong, the only way back is through [factory](https://github.com/ghzserg/zmod/releases/tag/R).
 
 <div align="center">
 
