@@ -8,6 +8,7 @@
 6. [Configuring Waste Filament During Filament Change](#6-how-to-configure-waste-filament-during-filament-change)  
    - 🔧 [Basic Parameters](#basic-parameters-most-frequently-adjusted)  
    - ⚙️ [Advanced Parameters](#advanced-parameters-do-not-adjust-if-unsure-of-the-result)
+7. [Maximum waste reduction by ninjamida](https://github.com/ghzserg/zmod/wiki/AD5X_ninjamida_en)
 
 ---
 
