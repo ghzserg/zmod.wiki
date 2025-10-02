@@ -4,8 +4,8 @@ To use this mod for your Flashforge AD5X (it likely won't work with, and at any 
 
 1. Install zMod: https://github.com/ghzserg/zmod
 2. Disable the native screen (you can still have a touchscreen interface, it just won't be Flashforge's one; zMod offers GuppyScreen as an alternative)
-3. Upload the customized [filament.json]() and user-nopoop.cfg to your mod_data folder (if accessing via SSH: upload to /root/)
-4. Add the following line at the END of your user.cfg file (brackets included): [include user-nopoop.cfg]
+3. Upload the customized [filament.json](https://github.com/ghzserg/zmod/wiki/AD5X_ninjamida_en/ninjamida/filament.json) and user-nopoop.cfg to your mod_data folder (if accessing via SSH: upload to /root/)
+4. Add the following line at the END of your `user.cfg` file (brackets included): ```[include user-nopoop.cfg]```
 5. Restart your printer
 6. Modify your slicer settings as described below
 7. Run this command: SAVE_ZMOD_DATA use_trash_on_print=0
