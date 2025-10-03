@@ -49,6 +49,18 @@
 12. [Send Files via "Octo/Klipper" for Printing](https://github.com/ghzserg/zmod/wiki/Recomendations_en#send-files-via-octoklipper-for-printing)
 <img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
 
+### AD5X Warning
+
+[@Khamai](https://t.me/Khamai)
+
+After installing the Native Firmware, the print head may not be correctly positioned against the filament receiver (the receiver shutter may not be fully closed, filament may be pushed onto the table, etc.).
+If you encounter this issue, you need to calibrate the print head position using the following algorithm:
+1. Download the [Set.XY.Offset.zip](https://github.com/ghzserg/zmod/releases/download/R/Set.XY.Offset.zip) archive and unzip it to the root of a flash drive.
+2. Insert the flash drive into the turned-off printer and turn it on.
+3. The calibration interface will appear on the printer screen. Press Reset.
+4. Use the control arrows to position the print head against the receiver so that the print head presses the shutter lever firmly, the nozzle is behind the movable shutter, and the shutter itself is flush with the front surface of the receiver.
+5. Press the Set button to confirm the calibration result.
+6. Remove the flash drive and reboot the printer.
 
 ---
 
