@@ -143,6 +143,8 @@ BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
 
 Если вы сначала  обновили сток, и что то пошло не так, то установите zmod с флешки и обновите  его через fluidd.
 
+Внимаение! Если у вас используется Klipper 13, то перед обновлением родной прошивки надо выполнить ```UPDATE_MCU```. Это позволит избежать ситуации, когда MCU и Klipper разных версий.
+
 Для [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) требуется [активация zmod](https://github.com/ghzserg/zmod/releases/tag/R) через `AD5X-ENABLE-zmod.tgz` с флешки, после обновления стока.
 
 ## Работа на  относительно стабильном релизе

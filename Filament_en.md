@@ -41,7 +41,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 ### COLDPULL
 
-Cold pull (nozzle cleaning) without force.  
+Cold pull (nozzle cleaning) without force.
 Implements [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172).
 
 - Select cleaning material (PETG, ABS, NYLON)
@@ -69,9 +69,9 @@ Pause and filament change.
 
 ### COLOR
 
-*AD5X only*  
+*AD5X only*
 
-Manage filament type, color, and load/unload from colored spools.  
+Manage filament type, color, and load/unload from colored spools.
 Works only in native screen mode.
 
 <div align="center">

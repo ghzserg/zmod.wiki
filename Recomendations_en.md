@@ -1,144 +1,144 @@
-# Recommendations  
-- [Recommendations to Improve Printer Stability](#recommendations-to-improve-printer-stability)  
-  - [Install the Latest Stock Firmware and ZMOD Updates](#install-the-latest-stock-firmware-and-zmod-updates)  
-  - [Replace Spiral/Auto Z-Hop](#replace-spiralauto-z-hop)  
-  - [Disable "Arc Move" Approximation](#disable-arc-move-approximation)  
-  - [Disable the Built-in Camera on the Printer Screen](#disable-the-built-in-camera-on-the-printer-screen)  
-  - [Disable Chinese Cloud Services](#disable-chinese-cloud-services)  
-  - [Enable [MD5] Checksum Control](#enable-md5-checksum-control)  
-  - [Send Files via "Octo/Klipper" for Printing](#send-files-via-octoklipper-for-printing)  
-  - [Enable Fix for E0017 Error](#enable-fix-for-e0017-error)  
-  - [Enable Fix for E0011 Error](#enable-fix-for-e0011-error)  
-  - [Verify Stock OS File Integrity](#verify-stock-os-file-integrity)  
-  - [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection)  
+# Recommendations
+- [Recommendations to Improve Printer Stability](#recommendations-to-improve-printer-stability)
+  - [Install the Latest Stock Firmware and ZMOD Updates](#install-the-latest-stock-firmware-and-zmod-updates)
+  - [Replace Spiral/Auto Z-Hop](#replace-spiralauto-z-hop)
+  - [Disable "Arc Move" Approximation](#disable-arc-move-approximation)
+  - [Disable the Built-in Camera on the Printer Screen](#disable-the-built-in-camera-on-the-printer-screen)
+  - [Disable Chinese Cloud Services](#disable-chinese-cloud-services)
+  - [Enable [MD5] Checksum Control](#enable-md5-checksum-control)
+  - [Send Files via "Octo/Klipper" for Printing](#send-files-via-octoklipper-for-printing)
+  - [Enable Fix for E0017 Error](#enable-fix-for-e0017-error)
+  - [Enable Fix for E0011 Error](#enable-fix-for-e0011-error)
+  - [Verify Stock OS File Integrity](#verify-stock-os-file-integrity)
+  - [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection)
 
 ---
 
-## Recommendations to Improve Printer Stability  
+## Recommendations to Improve Printer Stability
 
-These recommendations apply to both stock firmware and ZMOD.  
-
----
-
-### Install the Latest Stock Firmware and ZMOD Updates  
-
-Only the latest version of ZMOD is actively supported.  
-
-The developer lacks resources to maintain older versions, so [install the latest stock firmware and ZMOD updates](https://github.com/ghzserg/zmod/wiki/Setup_en).  
+These recommendations apply to both stock firmware and ZMOD.
 
 ---
 
-### Replace Spiral/Auto Z-Hop  
+### Install the Latest Stock Firmware and ZMOD Updates
 
-The printer does not support this feature.  
+Only the latest version of ZMOD is actively supported.
 
-**In Orca:**  
-`Printer Profile` -> `Extruder 1` -> `Z Hop Type` -> Set to `Normal` or `Slanted`.  
-
----
-
-### Disable "Arc Move" Approximation  
-
-While the printer supports arc moves, they reduce print quality and may cause errors.  
-
-**In Orca:**  
-`Process Profile` -> `Quality` -> `Precision` -> Uncheck `Arc Move Approximation`.  
+The developer lacks resources to maintain older versions, so [install the latest stock firmware and ZMOD updates](https://github.com/ghzserg/zmod/wiki/Setup_en).
 
 ---
 
-### Disable the Built-in Camera on the Printer Screen  
+### Replace Spiral/Auto Z-Hop
 
-The built-in camera consumes excessive memory and offers poor image quality. Use an alternative camera instead.  
+The printer does not support this feature.
 
-**On the printer screen:**  
-`Settings` -> `Camera Tab` -> Disable `Camera` and `Video` toggles.  
-
-Then, run the [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on) macro.  
-
-- [What is an alternative camera?](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-is-an-alternative-camera)  
-- [I installed ZMOD, and my camera disappeared! It worked in Orca-FF!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)  
+**In Orca:**
+`Printer Profile` -> `Extruder 1` -> `Z Hop Type` -> Set to `Normal` or `Slanted`.
 
 ---
 
-### Disable Chinese Cloud Services  
+### Disable "Arc Move" Approximation
 
-These services are unstable and may disconnect intermittently. Reconnection attempts can overload the printer with queued requests, causing errors.  
+While the printer supports arc moves, they reduce print quality and may cause errors.
 
-Disabling them also enables faster dialog closure after printing and native bed leveling via the screen.  
-
-**On the printer screen:**  
-1. `Settings` -> `WiFi Tab` -> `Network Mode` -> Enable `Local Network Only`.  
-2. `Settings` -> `Cloud Tab` -> Disable `FlashCloud` and `Polar3d`.  
-
-Instead, use the [Telegram Bot](https://github.com/ghzserg/zmod/wiki/Macros_en).  
-
-[More about Chinese cloud services](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud).  
+**In Orca:**
+`Process Profile` -> `Quality` -> `Precision` -> Uncheck `Arc Move Approximation`.
 
 ---
 
-### Enable [MD5] Checksum Control  
+### Disable the Built-in Camera on the Printer Screen
 
-1. Add [CHECK_MD5](https://github.com/ghzserg/zmod/wiki/System_en#check_md5) to your workflow.  
-2. Modify post-processing scripts to include [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.bat) (Windows) or [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.sh) (Linux).  
+The built-in camera consumes excessive memory and offers poor image quality. Use an alternative camera instead.
 
-**In Orca:**  
-`Process Profile` -> `Advanced` -> `Post-Processing Scripts` -> Add:  
-```  
-C:\path\to\addMD5.bat;  
-```  
+**On the printer screen:**
+`Settings` -> `Camera Tab` -> Disable `Camera` and `Video` toggles.
 
-[Details](https://github.com/ghzserg/zmod/wiki/System_en#check_md5)  
+Then, run the [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on) macro.
 
-*hamster*  
+- [What is an alternative camera?](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-is-an-alternative-camera)
+- [I installed ZMOD, and my camera disappeared! It worked in Orca-FF!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
 
 ---
 
-### Send Files via "Octo/Klipper" for Printing  
+### Disable Chinese Cloud Services
 
-The native FF protocol occasionally transfers corrupted files and lacks metadata support for the Telegram bot.  
+These services are unstable and may disconnect intermittently. Reconnection attempts can overload the printer with queued requests, causing errors.
 
-**In Orca:**  
-1. Click the WiFi icon next to the printer.  
-2. Set:  
-   - **Protocol**: `Octo/Klipper`  
-   - **Hostname**: `Printer_IP:7125`  
-   - **Host URL**: `Printer_IP`  
+Disabling them also enables faster dialog closure after printing and native bed leveling via the screen.
 
----
+**On the printer screen:**
+1. `Settings` -> `WiFi Tab` -> `Network Mode` -> Enable `Local Network Only`.
+2. `Settings` -> `Cloud Tab` -> Disable `FlashCloud` and `Polar3d`.
 
-### Enable Fix for E0017 Error  
+Instead, use the [Telegram Bot](https://github.com/ghzserg/zmod/wiki/Macros_en).
 
-[E0017 Fix](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)  
-
-Enabled by default.  
+[More about Chinese cloud services](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud).
 
 ---
 
-### Enable Fix for E0011 Error  
+### Enable [MD5] Checksum Control
 
-Resolves `E0011` and `Communication timeout during homing` errors.  
+1. Add [CHECK_MD5](https://github.com/ghzserg/zmod/wiki/System_en#check_md5) to your workflow.
+2. Modify post-processing scripts to include [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.bat) (Windows) or [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.4/addMD5.sh) (Linux).
 
-[E0011 Fix](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0011)  
+**In Orca:**
+`Process Profile` -> `Advanced` -> `Post-Processing Scripts` -> Add:
+```
+C:\path\to\addMD5.bat;
+```
 
-**Experimental feature** — disabled by default.  
+[Details](https://github.com/ghzserg/zmod/wiki/System_en#check_md5)
+
+*hamster*
 
 ---
 
-### Verify Stock OS File Integrity  
+### Send Files via "Octo/Klipper" for Printing
 
-Improper printer shutdowns can corrupt the filesystem, leading to minor or major bugs.  
+The native FF protocol occasionally transfers corrupted files and lacks metadata support for the Telegram bot.
 
-The [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_en#check_system) macro checks file MD5 hashes and repairs symbolic links if needed.  
+**In Orca:**
+1. Click the WiFi icon next to the printer.
+2. Set:
+   - **Protocol**: `Octo/Klipper`
+   - **Hostname**: `Printer_IP:7125`
+   - **Host URL**: `Printer_IP`
 
 ---
 
-### Enable Nozzle Collision Detection  
+### Enable Fix for E0017 Error
 
-Disabled by default. Enable using the [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control) macro:  
+[E0017 Fix](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)
 
-```  
-NOZZLE_CONTROL WEIGHT=0  
-```  
+Enabled by default.
 
-This halts Klipper if the nozzle scratches the bed or a part detaches. **Highly recommended for users employing nozzle pre-cleaning routines.**  
+---
+
+### Enable Fix for E0011 Error
+
+Resolves `E0011` and `Communication timeout during homing` errors.
+
+[E0011 Fix](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0011)
+
+**Experimental feature** — disabled by default.
+
+---
+
+### Verify Stock OS File Integrity
+
+Improper printer shutdowns can corrupt the filesystem, leading to minor or major bugs.
+
+The [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_en#check_system) macro checks file MD5 hashes and repairs symbolic links if needed.
+
+---
+
+### Enable Nozzle Collision Detection
+
+Disabled by default. Enable using the [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control) macro:
+
+```
+NOZZLE_CONTROL WEIGHT=0
+```
+
+This halts Klipper if the nozzle scratches the bed or a part detaches. **Highly recommended for users employing nozzle pre-cleaning routines.**
 

@@ -464,17 +464,17 @@ Example: `SAVE_ZMOD_DATA SILENT=0`
 
 AD5X Only
 
-Automatically Load Filament  
-- 0 - Do not automatically load filament  
-- 1 - Automatically load filament (default)  
+Automatically Load Filament
+- 0 - Do not automatically load filament
+- 1 - Automatically load filament (default)
 
-Example: `SAVE_ZMOD_DATA AUTOINSERT=0`  
+Example: `SAVE_ZMOD_DATA AUTOINSERT=0`
 
-<div align="center">  
+<div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg  )](#Global)  
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg  )](#Global)
 
-</div>  
+</div>
 
 ---
 

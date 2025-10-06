@@ -43,17 +43,17 @@ Printer settings:
 
 Filament settings:
   You do not need to change anything here. The "Multimaterial" settings will be ignored.
-  
+
 Print profile:
   Multimaterial -> Prime tower: Enable
   Multimaterial -> Prime tower: Extra flow for purging 200% (it seems that a higher flow when purging, means less actual purge volume is needed - presumably the faster flow helps pull residue out with it).
   Multimaterial -> Flush into objects' infill: Enable if you want (it will actually work now).
   Multimaterial -> Flush into objects' support: Enable if you want (it will actually work now).
   You might also want to increase the prime tower's brim (since the wipe tower will be taking a lot more punishment now, especially with PETG or mixed-material prints) and/or set the wall type to Rib
-  
+
 Flushing volumes:
   These are actually meaningful now! They will determine how much filament gets flushed into the wipe tower (or supports / infill if enabled).
-  
+
 ---
 
 Notes on materials

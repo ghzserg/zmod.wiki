@@ -1,4 +1,4 @@
-- [Главная страница](https://github.com/ghzserg/zmod) | [Home Page](https://github.com/ghzserg/zmod/blob/main/README.en.md)  
+- [Главная страница](https://github.com/ghzserg/zmod) | [Home Page](https://github.com/ghzserg/zmod/blob/main/README.en.md)
 - [История версий](https://github.com/ghzserg/zmod/wiki/Changelog) | [Version History](https://github.com/ghzserg/zmod/wiki/Changelog_en)
 - [Часто задаваемые вопросы](https://github.com/ghzserg/zmod/wiki/FAQ) | [Frequently Asked Questions](https://github.com/ghzserg/zmod/wiki/FAQ_en)
 - [Рекомендации по повышению стабильности работы принтера](https://github.com/ghzserg/zmod/wiki/Recomendations) | [Recommendations for Improving Printer Stability](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
