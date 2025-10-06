@@ -335,8 +335,8 @@ The difference between `REBOOT` and `FIRMWARE_RESTART` is that `REBOOT` restarts
 
 If you switched the interface using the [WEB](https://github.com/ghzserg/zmod/wiki/System_en#web) macro *выхухоль*:
 
-1. Press `Ctrl + F5`.
-2. If the issue persists in Orca, press `Ctrl + F5` again. *лисица*
+1. Press `Ctrl + F5` or `Ctrl + Shift + R` or `Option + Command + E`
+2. If the issue persists in Orca, press `Ctrl + F5` or `Ctrl + Shift + R` or `Option + Command + E` again. *fox*
 3. For other browsers, clear the cache and cookies, then navigate to the printer’s IP without additional characters:
    `http://PRINTER_IP/`
 4. If still unresolved, try another browser (Firefox, Chrome, Yandex, Opera, etc.).
