@@ -167,7 +167,7 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_get">DATE_GET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_set">DATE_SET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#update_mcu">UPDATE_MCU</a></td>
-  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#reset_passwd">RESET_PASSWD</a></td>
  </tr>
  </tbody>
 </table>

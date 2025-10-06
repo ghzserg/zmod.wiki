@@ -33,7 +33,7 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_get">DATE_GET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#date_set">DATE_SET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#update_mcu">UPDATE_MCU</a></td>
-  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#reset_passwd">RESET_PASSWD</a></td>
  </tr>
 </tbody>
 </table>
@@ -212,6 +212,18 @@ Example: `UPDATE_MCU FORCE=13` forces the download of Klipper 13 firmware.
 If you don't understand how to restore the configs and MCU firmware, do not run this command.
 
 If something goes wrong, the only way back is through [factory](https://github.com/ghzserg/zmod/releases/tag/R).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+
+### RESET_PASSWD
+
+Set ssh root password to root
 
 <div align="center">
 

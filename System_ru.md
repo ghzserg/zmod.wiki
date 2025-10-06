@@ -33,7 +33,7 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#date_get">DATE_GET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#date_set">DATE_SET</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu">UPDATE_MCU</a></td>
-  <td align="center"></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#reset_passwd">RESET_PASSWD</a></td>
  </tr>
 </tbody>
 </table>
@@ -242,6 +242,17 @@ Klipper 13 (по умолчанию отключен).
 Если не понимаете, как восстановить конфиги и прошивку MCU, не запускайте.
 
 Если что-то пойдет не так, обратно только через [factory](https://github.com/ghzserg/zmod/releases/tag/R).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+
+</div>
+
+---
+### RESET_PASSWD
+
+Сбросить пароль пользователя root на root
 
 <div align="center">
 
