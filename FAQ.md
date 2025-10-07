@@ -381,6 +381,8 @@ rotation: 90
 - Обновите все компоненты *древолаз*
 - Перезагрузите принтер
 
+<img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
+
 ### Can not update MCU
 
 После перезагрузки появляется ошибка 
