@@ -104,9 +104,11 @@ The native FF protocol occasionally transfers corrupted files and lacks metadata
    - **Hostname**: `Printer_IP:7125`
    - **Host URL**: `Printer_IP`
 
-Specify only these thumbnail sizes: ```140x110/PNG, 64x64/PNG```
+If using Mainsail, specify only these thumbnail sizes: ```140x110/PNG, 64x64/PNG```
 
-In Orca, `Printer Profile` -> `General Information` -> `Advanced` -> `G-code Thumbnails`
+In Orca, `Printer Profile` -> `General Information` -> `Advanced` -> `G-Code Thumbnails`
+
+Note that the native screen will no longer display thumbnails.
 
 ---
 
