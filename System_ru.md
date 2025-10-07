@@ -158,6 +158,8 @@ chmod +x zfs.sh
 
 Сменить веб интерфейс fluidd/mainsail
 
+Внимание! Автор использует Fluidd, Mainsail тестируется только пользователями. Если есть проблемы с Mainsail создавайте [тикет](https://github.com/ghzserg/zmod/wiki/FAQ#help)
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)

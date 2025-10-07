@@ -151,6 +151,8 @@ Set system date and time.
 
 Switch between Fluidd and Mainsail web interfaces.
 
+Attention! The author uses Fluidd; Mainsail is user-tested only. If you have any issues with Mainsail, please create a [ticket](https://github.com/ghzserg/zmod/wiki/FAQ_en#help)
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
