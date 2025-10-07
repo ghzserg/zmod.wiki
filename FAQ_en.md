@@ -413,6 +413,7 @@ Settings-> Software updates-> Press Check for update
 - Update all components *tree climber*
 - Reboot the printer
 
+<img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
 ---
 
 ### I want to remove ZMOD - I have to recalib?
