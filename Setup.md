@@ -43,6 +43,9 @@
 13. Нажать `Проверить обновления`
 14. **Установить обновления**
 15. [Настройте  Orca](https://github.com/ghzserg/zmod/wiki/Recomendations#%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B-%D0%BD%D0%B0--%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-octoklipper)
+16. [Включите контроль MD5](https://github.com/ghzserg/zmod/wiki/Recomendations#%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D0%B5--%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C-md5)
+17. [Прочитайте рекомендации](https://github.com/ghzserg/zmod/wiki/Recomendations)
+18. [Прочитайте FAQ](https://github.com/ghzserg/zmod/wiki/FAQ)
 <img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
 
 ### Внимание AD5X
