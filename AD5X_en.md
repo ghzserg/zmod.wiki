@@ -189,3 +189,78 @@ filament_NEWTYPE: 300
 Where NEWTYPE is replaced with the desired filament type (e.g., HIPS), and the number is the melting point of this filament.
 
 ```IFS_PRINT_DEFAULTS``` - displays available filament types and their melting points
+
+## 8. Fixing Trash Bin and Filament Cutting Knife Operation
+
+Different AD5X printers may have different coordinates for the trash bin and knife. Sometimes the difference can reach up to 4 mm.
+
+Because of this:
+- Filament may not reach the trash bin;
+- Knife does not cut the filament;
+- Printer head may hit the wall.
+
+To fix this, you need to:
+1. Update zmod.
+2. Open the file `/rw/Adventurer5M.json`.
+3. Find these lines:
+```json
+{
+        "CutXOffset" : 0.5,
+        "CutYOffset" : -0.20000001788139343,
+        "xOffset" : 0.0,
+        "yOffset" : -0.20000001788139343,
+        "zOffset" : 0.0,
+        "zProbeOffset" : 0.004999995231628418
+},
+```
+<img width="504" height="241" alt="image" src="https://github.com/user-attachments/assets/8647b1fe-594c-4bb3-91ee-560cfe4a58fd  " />
+
+Replace **only** these values:
+```json
+"CutXOffset": 0.0,
+"CutYOffset": 0.0,
+"yOffset": 0.0,
+```
+4. Enter the command: `UPDATE_FF_OFFSET` (this will update the settings).
+5. Then enter: `G28` (this will home the printer).
+
+---
+
+### Trash Bin Calibration
+
+1. Enter the command `_GOTO_TRASH` — the printer head will move to the trash bin.
+2. If the bin doesn't close, use the screen (or programs like Fluidd, Mainsail, GuppyScreen, etc.) to carefully move the head until the bin closes.
+3. Check what **Y** coordinate you now have.
+4. Subtract 229 from this number. The result will be your `yOffset`.
+
+Examples:
+- If Y = 230.2, then `yOffset = 230.2 - 229 = 1.2`
+- If Y = 228.4, then `yOffset = 228.4 - 229 = -0.6`
+- Formula: `yOffset = Y - 229`
+
+Write this number to the file `/rw/Adventurer5M.json`. The bin is calibrated.
+
+---
+
+### Knife Calibration
+
+1. Enter the command `_REZGEM_PRUTOK` — the head will move to the knife.
+2. Using the screen, move the head until the knife activates.
+3. Check what X and Y coordinates you have.
+4. For **Y**:
+   - Subtract your Y-coordinate from **7.5** by absolute value.
+   - Example: if Y = -7.7, then `CutYOffset = 7.5 - 7.7 = -0.2`
+   - Example: if Y = -5.9, then `CutYOffset = 7.5 - 5.9 = 1.6`
+   - Formula: `CutYOffset = 7.5 + Y`
+
+5. For **X**:
+   - Subtract your X-coordinate from **2.5** by absolute value.
+   - Example: if X = -1.7, then `CutXOffset = 2.5 - 1.7 = 0.8`
+   - Example: if X = -2.8, then `CutXOffset = 2.5 - 2.8 = -0.3`
+   - Formula: `CutXOffset = 2.5 + X`
+
+Write these numbers to the file `/rw/Adventurer5M.json`. The knife is calibrated.
+
+---
+
+Restart the printer — everything is ready.
