@@ -8,7 +8,8 @@
 6. [Configuring Waste Filament During Filament Change](#6-how-to-configure-waste-filament-during-filament-change)
    - 🔧 [Basic Parameters](#basic-parameters-most-frequently-adjusted)
    - ⚙️ [Advanced Parameters](#advanced-parameters-do-not-adjust-if-unsure-of-the-result)
-7. [Maximum waste reduction by ninjamida](https://github.com/ghzserg/zmod/wiki/AD5X_ninjamida_en)
+7. [Add custom filament types](#7-add-custom-filament-types)
+8. [Maximum waste reduction by ninjamida](https://github.com/ghzserg/zmod/wiki/AD5X_ninjamida_en)
 
 ---
 
@@ -177,3 +178,14 @@ In this file, each material type (PLA, ABS, PETG, etc.) has a list of values. He
 **Warning!** Modifying advanced parameters may cause printer malfunctions, filament jams, or hardware damage. Adjust only if you fully understand each parameter’s purpose and potential consequences.
 
 **Key takeaway:** To reduce waste, start by decreasing **`filament_drop_length`** and **`filament_drop_length_add`** for your material. Don’t forget to save the file after changes!
+
+## **7. Add custom filament types**
+
+To add a new filament type, add the following to ```mod_data/user.cfg```:
+```
+[zmod_ifs]
+filament_NEWTYPE: 300
+```
+Where NEWTYPE is replaced with the desired filament type (e.g., HIPS), and the number is the melting point of this filament.
+
+``IFS_PRINT_DEFAULTS``` - displays available filament types and their melting points
