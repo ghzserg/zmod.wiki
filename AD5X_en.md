@@ -188,4 +188,4 @@ filament_NEWTYPE: 300
 ```
 Where NEWTYPE is replaced with the desired filament type (e.g., HIPS), and the number is the melting point of this filament.
 
-``IFS_PRINT_DEFAULTS``` - displays available filament types and their melting points
+```IFS_PRINT_DEFAULTS``` - displays available filament types and their melting points
