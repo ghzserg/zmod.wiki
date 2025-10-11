@@ -69,14 +69,14 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 #### What's in ZMOD but not in KlipperMod:
 - [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) support
-- Klipper 13 support
+- Klipper 13 support (introduced in KlipperMod 0.6)
+- [Bed screw adjustment](https://github.com/ghzserg/zmod/wiki/Calibrations_en#bed_level_screws_tune) (introduced in KlipperMod 0.6)
 - Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Global_en#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
 - Native screen support
 - [Print recovery after power loss](https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore)
 - [Automatic print stop on part detachment or nozzle collision](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control)
 - Adaptive bed leveling [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp)
 - [Shaper calibration with graphs](https://github.com/ghzserg/zmod/wiki/Calibrations_en#zshaper) considering [SCV](https://github.com/ghzserg/zmod/wiki/Global_en#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer))
-- [Bed screw adjustment](https://github.com/ghzserg/zmod/wiki/Calibrations_en#bed_level_screws_tune)
 - PID calibration for [extruder](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_extruder) and [bed](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_bed), including via GuppyScreen
 - [MD5 checksum](https://github.com/ghzserg/zmod/wiki/System_en#check_md5) for network file transfers
 - Automatic updates for `Fluidd`/`Mainsail`/`Moonraker` and ZMOD over the network

@@ -65,14 +65,14 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 
 #### Что есть в ZMOD и чего нет в KlipperMod:
 - Поддержка [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
-- Поддержка Klipper 13
+- Поддержка Klipper 13 (появилась в KlipperMod 0.6)
+- [Регулировка винтов стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#bed_level_screws_tune) (появилась в KlipperMod 0.6)
 - Поддержка [следующих языков](https://github.com/ghzserg/zmod/wiki/Global_ru#lang): Английский, Немецкий, Французский, Итальянский, Испанский, Китайский, Японский, Корейский 
 - Работа с родным экраном
 - [Восстановление печати при сбое питания](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zrestore)
 - [Автоматическая остановка печати при отрыве детали или ударе сопла о стол](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control).
 - Адаптивное снятие карты стола [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#kamp)
 - [Снятие шейперов c генерацией графиков](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#zshaper) с учетом [SCV](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)).
-- [Регулировка винтов стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#bed_level_screws_tune)
 - Калибровка PID [экструдера](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_extruder) и [стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_bed) в том числе через GuppyScreen.
 - [Контроль MD5](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5), при передаче файла по сети 
 - Автоматическое обновление `Fluidd`/`Mainsail`/`Moonraker` и ZMOD по сети
