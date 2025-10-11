@@ -61,7 +61,7 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 - [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера. В ZMOD вместо KlipperScreen родной экран.
 - [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в ZMOD используется Телеграм бот
 - Настройка сети через [iwd](https://iwd.wiki.kernel.org/) - в zmod настройка сети через родной экран.
-- Автоматическое подключение USB-Flash. В zmod работа с флэшками возможна только через родной экран. Запросов на реализацию работы с флэшками без родного экрана не поступало.
+- Автоматическое подключение USB-Flash. В zmod работа с флэшками возможна только через родной экран. Запросов на реализацию работы с флэшками без родного экрана не поступало. Если вам нужна эта функция - создайте [тикет](https://github.com/ghzserg/zmod/wiki/FAQ#help)
 
 #### Что есть в ZMOD и чего нет в KlipperMod:
 - Поддержка [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
