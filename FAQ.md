@@ -37,12 +37,12 @@
 > Решили, что готовы двигаться дальше - двигаетесь - читая документацию.
 
 ### Чем ZMOD отличается от KlipperMod/родной прошивки
- 
+
    Разница между KlipperMod и ZMOD:
-  - KlipperMod использует собственный клиппер
-  - ZMOD использует стандартный Klipper из родной прошивки, а также  13 Klipper начиная с версии 1.6.0
-  - KlipperMod работает с KlipperScreen/GuppyScreen и без родного экрана
-  - ZMOD работает с родным экраном/GuppyScreen и без родного экрана.
+  - KlipperMod использует чистый klipper с минимум специфичных для flashforge 5m(pro) изменений
+  - ZMOD использует стандартный Klipper из родной прошивки, а также Klipper 13
+  - KlipperMod - KlipperScreen - экран для принтера.
+  - В ZMOD вместо KlipperScreen родной экран или GuppyScreen
   - KlipperMod использует Moonraker-timelapse
   - ZMOD использует moonraker-telegram-bot на ВНЕШНЕМ хосте с поддержкой таймлапс
 
@@ -58,32 +58,25 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 **ZMOD бинарно не совместим к KlipperMod.**
 
 #### Что есть в KlipperMod и чего нет в ZMOD:
-- [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера. В ZMOD вместо KlipperScreen родной экран.
+- [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера. В ZMOD вместо KlipperScreen родной экран или GuppyScreen
 - [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в ZMOD используется Телеграм бот
-- Настройка сети через [iwd](https://iwd.wiki.kernel.org/) - в zmod настройка сети через родной экран.
-- Автоматическое подключение USB-Flash. В zmod работа с флэшками возможна только через родной экран. Запросов на реализацию работы с флэшками без родного экрана не поступало. Если вам нужна эта функция - создайте [тикет](https://github.com/ghzserg/zmod/wiki/FAQ#help)
+- Настройка сети через iwd/wpa_supplicant( в случае с guppyscreen) - в zmod настройка сети через родной экран, запуск сети возможен и без рожного экрана
 
 #### Что есть в ZMOD и чего нет в KlipperMod:
 - Поддержка [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
-- Поддержка Klipper 13 (появилась в KlipperMod 0.6)
-- [Регулировка винтов стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#bed_level_screws_tune) (появилась в KlipperMod 0.6)
 - Поддержка [следующих языков](https://github.com/ghzserg/zmod/wiki/Global_ru#lang): Английский, Немецкий, Французский, Итальянский, Испанский, Китайский, Японский, Корейский 
 - Работа с родным экраном
 - [Восстановление печати при сбое питания](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zrestore)
-- [Автоматическая остановка печати при отрыве детали или ударе сопла о стол](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control).
-- Адаптивное снятие карты стола [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#kamp)
 - [Снятие шейперов c генерацией графиков](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#zshaper) с учетом [SCV](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)).
-- Калибровка PID [экструдера](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_extruder) и [стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_bed) в том числе через GuppyScreen.
-- [Контроль MD5](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5), при передаче файла по сети 
-- Автоматическое обновление `Fluidd`/`Mainsail`/`Moonraker` и ZMOD по сети
-- Реализован [COLDPULL/Колдпул](https://github.com/ghzserg/zmod/wiki/Filament_ru#coldpull) (очистка сопла) без насилия. Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
-- [Entware](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%B2-zmod-%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82-entware---%D0%BA%D0%B0%D0%BA-%D0%B8%D0%BC-%D0%B2%D0%BE%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F)
-- Исправлена ошибка [E0011](https://github.com/ghzserg/zmod/wiki/System_ru#fix_e0011)
-- Исправлена ошибка [E0017](https://github.com/ghzserg/zmod/wiki/System_ru#fix_e0017)
 - [Проверка и восстановление файлов/прав/символических ссылок родной файловой системы](https://github.com/ghzserg/zmod/wiki/System_ru#check_system)
+- Автоматическое обновление `Fluidd`/`Mainsail`/`Moonraker` и ZMOD по сети
+- [Entware](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%B2-zmod-%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82-entware---%D0%BA%D0%B0%D0%BA-%D0%B8%D0%BC-%D0%B2%D0%BE%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%D1%81%D1%8F)
+- Исправлена ошибка [E0017](https://github.com/ghzserg/zmod/wiki/System_ru#fix_e0017)
 - Дополнительно GuppyScreen поддерживает: калибровка PID, управление заслонкой, откат из прошивки, очистка сопла, сброс тензодатчиков, регулировка винтов, ColdPull, доработана карта стола
-- [Отключаются китайские облака](https://github.com/ghzserg/zmod/wiki/Global_ru#china_cloud)
 - Исправлена работа вентиляторов обдува драйверов. Они автоматически включаются при работе моторов. На родной прошивке - только при печати.
+- Адаптивное снятие карты стола [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#kamp)
+- Калибровка PID [экструдера](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_extruder) и [стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_bed) в том числе через GuppyScreen.
+- Реализован [COLDPULL/Колдпул](https://github.com/ghzserg/zmod/wiki/Filament_ru#coldpull) (очистка сопла) без насилия. Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
 
 #### Что есть в ZMOD и чего нет в родной прошивке:
 - Поддержки Moonraker/Fluidd/Mainsail
