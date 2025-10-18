@@ -39,8 +39,6 @@
 
 ### How is ZMOD different from KlipperMod/native firmware?
 
-### How is ZMOD different from KlipperMod/native firmware?
-
 Differences between KlipperMod and ZMOD:
 - KlipperMod uses pure Klipper with minimal Flashforge 5m (pro)-specific changes.
 - ZMOD uses the standard Klipper from the native firmware, as well as Klipper 13.
