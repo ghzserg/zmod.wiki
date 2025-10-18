@@ -39,13 +39,15 @@
 
 ### How is ZMOD different from KlipperMod/native firmware?
 
+### How is ZMOD different from KlipperMod/native firmware?
+
 Differences between KlipperMod and ZMOD:
-- KlipperMod uses its own Klipper
-- ZMOD uses standard Klipper from the native firmware (version up 1.6.0 can use Klipper 13)
-- KlipperMod works with KlipperScreen/GuppyScreen and without the native screen
-- ZMOD works with the native screen/GuppyScreen and without the native screen
-- KlipperMod uses Moonraker-timelapse
-- ZMOD uses moonraker-telegram-bot on an EXTERNAL host with timelapse support
+- KlipperMod uses pure Klipper with minimal Flashforge 5m (pro)-specific changes.
+- ZMOD uses the standard Klipper from the native firmware, as well as Klipper 13.
+- KlipperMod uses KlipperScreen as a printer screen.
+- ZMOD uses the native screen or GuppyScreen instead of KlipperScreen.
+- KlipperMod uses Moonraker-timelapse.
+- ZMOD uses moonraker-telegram-bot on an EXTERNAL host with timelapse support.
 
 Different philosophies:
 - KlipperMod is essentially an alternative firmware implementation.
@@ -60,35 +62,27 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 ---
 
 #### What's in KlipperMod but not in ZMOD:
-- [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - printer screen. ZMOD uses the native screen instead.
-- [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - ZMOD uses a Telegram bot
-- Network configuration via [iwd](https://iwd.wiki.kernel.org/) - ZMOD configures the network via the native screen
-- Automatic USB-Flash connection. In ZMOD, USB drives work only via the native screen. No requests for USB support without the native screen have been made.
+*   [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - screen for the printer. In ZMOD, native screen or GuppyScreen is used instead of KlipperScreen
+*   [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - ZMOD uses Telegram bot
+*   Network configuration via iwd/wpa_supplicant (in case of guppyscreen) - in ZMOD network configuration is done through the native screen, network startup is possible even without the native screen
 
 ---
 
 #### What's in ZMOD but not in KlipperMod:
-- [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) support
-- Klipper 13 support (introduced in KlipperMod 0.6)
-- [Bed screw adjustment](https://github.com/ghzserg/zmod/wiki/Calibrations_en#bed_level_screws_tune) (introduced in KlipperMod 0.6)
-- Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Global_en#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
-- Native screen support
-- [Print recovery after power loss](https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore)
-- [Automatic print stop on part detachment or nozzle collision](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control)
-- Adaptive bed leveling [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp)
-- [Shaper calibration with graphs](https://github.com/ghzserg/zmod/wiki/Calibrations_en#zshaper) considering [SCV](https://github.com/ghzserg/zmod/wiki/Global_en#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer))
-- PID calibration for [extruder](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_extruder) and [bed](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_bed), including via GuppyScreen
-- [MD5 checksum](https://github.com/ghzserg/zmod/wiki/System_en#check_md5) for network file transfers
-- Automatic updates for `Fluidd`/`Mainsail`/`Moonraker` and ZMOD over the network
-- [COLDPULL](https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
-- [Entware](https://github.com/ghzserg/zmod/wiki/FAQ_en#entware-in-zmod-how-to-use-it)
-- Fixed [E0011 error](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0011)
-- Fixed [E0017 error](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)
-- [File/permission/symlink check and repair for the native filesystem](https://github.com/ghzserg/zmod/wiki/System_en#check_system)
-- GuppyScreen additions: PID calibration, damper control, firmware rollback, nozzle cleaning, strain gauge reset, screw adjustment, ColdPull, enhanced bed leveling
-- [Disabled Chinese clouds](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud)
-- Fixed driver cooling fans. They auto-activate when motors run. On native firmware - only during printing.
-
+*   [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) support
+*   Support for [the following languages](https://github.com/ghzserg/zmod/wiki/Global_en#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean
+*   Native screen support
+*   [Print recovery after power loss](https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore)
+*   [Shaper calibration with graphs](https://github.com/ghzserg/zmod/wiki/Calibrations_en#zshaper) considering [SCV](https://github.com/ghzserg/zmod/wiki/Global_en#fix_scv) ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer))
+*   [File/permission/symlink check and repair for the native filesystem](https://github.com/ghzserg/zmod/wiki/System_en#check_system)
+*   Automatic updates for `Fluidd`/`Mainsail`/`Moonraker` and ZMOD over the network
+*   [Entware](https://github.com/ghzserg/zmod/wiki/FAQ_en#entware-in-zmod-how-to-use-it)
+*   Fixed [E0017 error](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)
+*   Additionally, GuppyScreen supports: PID calibration, damper control, firmware rollback, nozzle cleaning, strain gauge reset, screw adjustment, ColdPull, enhanced bed leveling
+*   Fixed driver cooling fans operation. They automatically turn on when motors are running. On native firmware - only during printing.
+*   Adaptive bed leveling [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp)
+*   PID calibration for [extruder](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_extruder) and [bed](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_bed), including via GuppyScreen
+*   Implemented [COLDPULL](https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
 ---
 
 #### What's in ZMOD but not in native firmware:
