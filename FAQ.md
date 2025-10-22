@@ -60,7 +60,7 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 #### Что есть в KlipperMod и чего нет в ZMOD:
 - [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера. В ZMOD вместо KlipperScreen родной экран или GuppyScreen
 - [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в ZMOD используется Телеграм бот
-- Настройка сети через iwd/wpa_supplicant( в случае с guppyscreen) - в zmod настройка сети через родной экран, запуск сети возможен и без рожного экрана
+- Настройка сети через iwd/wpa_supplicant( в случае с guppyscreen) - в zMod настройка сети через родной экран, запуск сети возможен и без рожного экрана
 
 #### Что есть в ZMOD и чего нет в KlipperMod:
 - Поддержка [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
@@ -515,7 +515,7 @@ SET_RETRACTION RETRACT_LENGTH={if not is_nil(filament_retraction_length[current_
 ### help
 ### Как обратиться в поддержку к разработчику
 
-0. [Обновить zmod до последней версии](https://github.com/ghzserg/zmod/wiki/Setup#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0)
+0. [Обновить zMod до последней версии](https://github.com/ghzserg/zmod/wiki/Setup#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0)
 1. Перевести мод на русский язык ```LANG LANG=ru```
 2. Четко сформулировать проблему. Скрины, фото, текстовое описание.
 3. Вызвать [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/System_ru#clear_emmc) для очистки логов

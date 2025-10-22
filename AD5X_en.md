@@ -203,7 +203,7 @@ Because of this:
 - Printer head may hit the wall.
 
 To fix this, you need to:
-1. Update zmod.
+1. Update zMod.
 2. Open the file `/rw/Adventurer5M.json`.
 3. Find these lines:
 ```json

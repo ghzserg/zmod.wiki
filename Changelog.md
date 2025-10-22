@@ -118,7 +118,7 @@
 - Исправлена ошибка [#27](https://github.com/ghzserg/zmod/issues/27) (AD5X. Ошибка инсталлятора)
 
 ### Версия 1.4.1
-- При установке zmod проверяется MD5 сумма распакованных файлов. Принтер при копировании файлов с флешки в файловую систему периодически портит файлы.
+- При установке zMod проверяется MD5 сумма распакованных файлов. Принтер при копировании файлов с флешки в файловую систему периодически портит файлы.
 - В макросе CHECK_SYSTEM введен самоконтроль системы
 - Работает кнопка выключения на Pro версии
 - Возможность установить не MJPEG камеры
@@ -336,7 +336,7 @@
 ### Версия 0.1.3
 - Добавлено воспроизведение MIDI. Файлы хранятся в mod_data/midi - доступ через вкладку конфигурация. Спасибо [@drmax_gc](https://t.me/drmax_gc)
 - Макрос [PLAY_MIDI](https://github.com/ghzserg/zmod/wiki/Macros#play_midi). Играет мелодию PLAY_MIDI FILE=Pain-Shut-your-mouth.mid
-- Макрос [SOFT_REMOVE](https://github.com/ghzserg/zmod/wiki/Macros#soft_remove). Удаляет только zmod, оставляет audio, md5, root
+- Макрос [SOFT_REMOVE](https://github.com/ghzserg/zmod/wiki/Macros#soft_remove). Удаляет только zMod, оставляет audio, md5, root
 - После обновления настройки moonraker сохраняются
 - Настройки пользователя для klipper пернесены в mod_data/user.cfg
 - Настройки пользователя для moonraker перенесены в mod_data/user.moonraker.cfg

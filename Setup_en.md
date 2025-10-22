@@ -137,7 +137,7 @@ If ZMOD is outdated:
 
 Attention! If you're using Klipper 13, you must run ```UPDATE_MCU``` before updating the stock firmware. This will prevent situations where the MCU and Klipper are different versions.
 
-[AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en) requires [zmod activation](https://github.com/ghzserg/zmod/releases/tag/R) via `AD5X-ENABLE-zmod.tgz` from flash drive, after stock update.
+[AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en) requires [zMod activation](https://github.com/ghzserg/zmod/releases/tag/R) via `AD5X-ENABLE-zmod.tgz` from flash drive, after stock update.
 
 ---
 

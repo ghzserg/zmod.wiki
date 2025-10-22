@@ -116,7 +116,7 @@
 ## Основное
 ### LANG
 
-Задать язык для работы zmod.
+Задать язык для работы zMod.
 
 - LANG - язык, en - Английский, ru - Русский, de - Немецкий, fr - Французский, it - Итальянский, es - Испанский, zh - Китайский, ja - Японский, ko - Корейский (en)
 
@@ -898,7 +898,7 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 
 ### REMOVE_ZMOD
 
-Удалить zmod.
+Удалить zMod.
 
 - FULL: 0 - оставить папку `/opt/config/mod_data`, 1 - удалить папку `/opt/config/mod_data` (0)
 
@@ -907,7 +907,7 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 Она не удаляется по умолчанию, т.к. часто люди по ошибке вызывают макрос `REMOVE_ZMOD`
 ### SKIP_ZMOD
 
-Перезагрузка в оригинальную систему. Без запуска zmod.
+Перезагрузка в оригинальную систему. Без запуска zMod.
 
 Отключаются файлы конфигурации ZMOD, Moonraker, Fluidd.
 

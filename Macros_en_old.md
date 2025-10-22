@@ -12,7 +12,7 @@ It can be called from:
 ## Main
 ### LANG
 
-Set the language for zmod to work in.
+Set the language for zMod to work in.
 
 - LANG - language, en - English, ru - Russian, de - German, fr - French, it - Italian, es - Spanish, zh - Chinese, ja - Japanese, ko - Korean (en)
 
@@ -586,7 +586,7 @@ Power off the printer.
 
 ### REMOVE_ZMOD
 
-Remove zmod.
+Remove zMod.
 
 - **FULL**: 0 – keep the `/opt/config/mod_data` folder, 1 – delete the `/opt/config/mod_data` folder (0)
 
@@ -598,7 +598,7 @@ By default, it is not deleted because users often accidentally run the `REMOVE_Z
 
 ### SKIP_ZMOD
 
-Reboot into the original system without launching zmod.
+Reboot into the original system without launching zMod.
 
 Disables configuration files for ZMOD, Moonraker, and Fluidd.
 
