@@ -11,7 +11,7 @@
 7. [Add custom filament types](#7-add-custom-filament-types)
 8. [Fixing Trash Bin and Filament Cutting Knife Operation](#8-fixing-trash-bin-and-filament-cutting-knife-operation)
 
-[Plugins](https://github.com/ghzserg/nopoop/blob/master/Plugin_en.md):
+[Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md):
 - [Maximum waste reduction by ninjamida](https://github.com/ghzserg/nopoop/tree/master)
 
 ---

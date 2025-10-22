@@ -24,4 +24,4 @@ All functionality works through macros.
 
 ## Plugins
 
-[Support plugins](https://github.com/ghzserg/nopoop/blob/master/Plugin_en.md)
+[Support plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)

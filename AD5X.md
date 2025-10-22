@@ -11,7 +11,7 @@
 7. [Добавить свои типы филамента](#7-добавить-свои-типы-филамента)
 8. [Исправление парковки в корзину и отрезание филамента](#8-исправление-работы-с-корзиной-и-ножом-для-отрезания-филамента)
 
-[Плагины](https://github.com/ghzserg/nopoop/blob/master/Plugin_ru.md):
+[Плагины](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_ru.md):
 - [Максимальное уменьшение количества отходов от ninjamida](https://github.com/ghzserg/nopoop/blob/master/Readme_ru.md)
 
 ---

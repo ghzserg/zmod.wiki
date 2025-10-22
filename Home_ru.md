@@ -26,4 +26,4 @@
 
 ## Плагины
 
-[Поддерживаются плагины](https://github.com/ghzserg/nopoop/blob/master/Plugin_en.md)
+[Поддерживаются плагины](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
