@@ -24,3 +24,6 @@
 
 [Установка/Обновление/Удаление мода](https://github.com/ghzserg/zmod/wiki/Setup)
 
+## Плагины
+
+[Поддерживаются плагины](https://github.com/ghzserg/nopoop/blob/master/Plugin_en.md)
