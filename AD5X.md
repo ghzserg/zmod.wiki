@@ -12,7 +12,9 @@
 8. [Исправление парковки в корзину и отрезание филамента](#8-исправление-работы-с-корзиной-и-ножом-для-отрезания-филамента)
 
 [Плагины](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_ru.md):
-- [Максимальное уменьшение количества отходов от ninjamida](https://github.com/ghzserg/nopoop/blob/master/Readme_ru.md)
+- [bambufy](https://github.com/function3d/bambufy) - Совместим с Bambu Studio, улучшает управление башней подачи, обеспечивает точную оценку времени и расхода материала, снижает отходы, поддерживает Mainsail,
+быструю смену цвета и расширенные функции печати.
+- [nopoop](https://github.com/ghzserg/nopoop) - Максимальное уменьшение количества отходов от ninjamida
 
 ---
 

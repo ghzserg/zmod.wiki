@@ -12,7 +12,9 @@
 8. [Fixing Trash Bin and Filament Cutting Knife Operation](#8-fixing-trash-bin-and-filament-cutting-knife-operation)
 
 [Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md):
-- [Maximum waste reduction by ninjamida](https://github.com/ghzserg/nopoop/tree/master)
+- [bambufy](https://github.com/function3d/bambufy) - Compatible with Bambu Studio, improves prime tower management, provides accurate time/material estimates, reduces waste, supports Mainsail, fast color chang
+es, and advanced printing features
+- [nopoop](https://github.com/ghzserg/nopoop) - Maximum waste reduction by ninjamida
 
 ---
 
