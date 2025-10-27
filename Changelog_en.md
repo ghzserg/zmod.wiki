@@ -1,5 +1,6 @@
 # Changelog
 - [Version History](#version-history)
+  - [Version 1.6.2](#version-162)
   - [Version 1.6.1](#version-161)
   - [Version 1.6.0](#version-160)
   - [Version 1.5.4](#version-154)
@@ -37,6 +38,25 @@
 ---
 
 ## Version History
+### Version 1.6.2
+* [Plugin Support](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
+* [g28_tenz Plugin](https://github.com/ghzserg/g28_tenz) - Z-Axis Parking Using Load Cells
+* [bambufy Plugin](https://github.com/function3d/bambufy) - Compatible with Bambu Studio and Orca Slicer, improves turret control, provides accurate time and material consumption estimates, reduces waste, supports quick color changes, and offers advanced printing features. From @function3d
+* [nopoop Plugin](https://github.com/ghzserg/nopoop) - Maximum Waste Reduction by @ninjamida
+* Fluidd: Color Support
+* Mainsail: Color Support, Fixed 404 Errors After Refreshing
+* Guppy: Color Support. Fixed HA Integration.
+* Added automatic connection of flash drives when working with Guppy
+* Added [WiFi](https://github.com/ghzserg/zmod/wiki/Global_en#wifi) enabling directly without using the native screen
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en): Solved the problem with the trash bin and filament cutting in new revisions
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en): Color support when restoring print
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en): Ability to create [custom filament types and colors](https://github.com/ghzserg/zmod/wiki/AD5X_en#7-add-custom-filament-types) when working without a native screen
+* Updated Klipper and Monnraker
+* Added support for ens160.py by @minicx
+* Added Portuguese language
+* Bug fixes
+* Improved compatibility with the latest versions of the native firmware
+
 ### Version 1.6.1
 - [AD5X ](https://github.com/ghzserg/zmod/wiki/AD5X_en) - Klipper 13 support. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_en#update_mcu)
 - [AD5X ](https://github.com/ghzserg/zmod/wiki/AD5X_en) - Temperature sensor in the head

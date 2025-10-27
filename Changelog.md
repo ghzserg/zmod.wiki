@@ -1,5 +1,6 @@
 # Changelog
 - [История версий](#история-версий)
+  - [Версия 1.6.2](#версия-162)
   - [Версия 1.6.1](#версия-161)
   - [Версия 1.6.0](#версия-160)
   - [Версия 1.5.4](#версия-154)
@@ -35,6 +36,25 @@
   - [Версия 0.0.9](#версия-009)
 
 ## История версий
+### Версия 1.6.2
+* [Поддержка плагинов](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_ru.md)
+* [Плагин g28_tenz](https://github.com/ghzserg/g28_tenz) - Парковка оси Z по тензодатчикам
+* [Плагин bambufy](https://github.com/function3d/bambufy) - Совместим с Bambu Studio и Orca Slicer, улучшает управление башней подачи, обеспечивает точную оценку времени и расхода материала, снижает отходы, поддерживает быструю смену цвета и расширенные функции печати. От @function3d
+* [Плагин nopoop](https://github.com/ghzserg/nopoop) - Максимальное уменьшение количества отходов от @ninjamida
+* Fluidd: Поддержка цвета
+* Mainsail: Поддержка цвета, исправлена проблема 404 ошибки после обновления страницы
+* Guppy: Поддержка цвета. Исправлена интеграция с HA.
+* Добавлено автоподключение флешек при работе с Guppy
+* Добавлено включение [WiFi](https://github.com/ghzserg/zmod/wiki/Global_ru#wifi) напрямую без использования родного экрана
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Решена проблема с корзиной и отрезанием филамента в новых ревизиях
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Поддержка цвета при восстановлении печати
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Возможность создавать [свои типы филамента и цвета](https://github.com/ghzserg/zmod/wiki/AD5X#7-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D1%81%D0%B2%D0%BE%D0%B8-%D1%82%D0%B8%D0%BF%D1%8B-%D1%84%D0%B8%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0) при работе без родного экрана
+* Обновлен Klipper и Monnraker
+* Добавлена поддержка ens160.py от @minicx
+* Добавлен португальский язык
+* Исправлены ошибки
+* Повышена совместимость с последними версиями родной прошивки
+
 ### Версия 1.6.1
 - [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) - Поддержка Klipper 13. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu)
 - [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) - Датчик температуры в голове
