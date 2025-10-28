@@ -1,27 +1,18 @@
-[https://ghzserg.github.io/](https://ghzserg.github.io/)
+# Webpage: [https://ghzserg.github.io/](https://ghzserg.github.io/)
 
-[На русском](https://github.com/ghzserg/zmod/wiki/Home_ru)
+## ZMod
 
-## Version History
-[Version History](https://github.com/ghzserg/zmod/wiki/Changelog_en)
+🌍 **Languages/Языки:**
 
-## Frequently Asked Questions
-[Must-read](https://github.com/ghzserg/zmod/wiki/FAQ_en)
+*   [🇬🇧 English Documentation](en/Home)
+*   [🇷🇺 Русская документация](ru/Home)
 
-## AD5X
-[AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en)
+## Version History/История версий
 
-## Recommendations for Improving Printer Stability
-[Read if something isn’t working](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
+[Changelog/Список изменений](Changelog)
 
-## Macro List
-All functionality works through macros.
+[Sponsorship & Credits/Спонсорство и кредиты](Sponsor)
 
-[Macro List](https://github.com/ghzserg/zmod/wiki/Macros_en)
+## How to Translate or Update the WIKI
 
-## Installation/Update/Removal of the Mod/Restoring Bootloader
-[Installation/Update/Removal of the Mod](https://github.com/ghzserg/zmod/wiki/Setup_en)
-
-## Plugins
-
-[Support plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
+[Please read/Пожалуйста, прочтите](https://github.com/ghzserg/zmod/issues/89)

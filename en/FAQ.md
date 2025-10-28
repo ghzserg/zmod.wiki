@@ -1,0 +1,507 @@
+> [🏠](Home) **Languages:** [🇬🇧 English](en/FAQ) | [🇷🇺 Русский](ru/FAQ)
+
+# FAQ
+
+*   [FAQ](#faq)
+    *   [Frequently Asked Questions](#frequently-asked-questions)
+        *   [How is ZMOD different from KlipperMod/native firmware?](#how-is-zmod-different-from-klippermodnative-firmware)
+            *   [What's in KlipperMod but not in ZMOD:](#whats-in-klippermod-but-not-in-zmod)
+            *   [What's in ZMOD but not in KlipperMod:](#whats-in-zmod-but-not-in-klippermod)
+            *   [What's in ZMOD but not in native firmware:](#whats-in-zmod-but-not-in-native-firmware)
+        *   [What is a MACRO? How to Run, Download, and Use It](#what-is-a-macro-how-to-run-download-and-use-it)
+        *   [I'm using the screen version. I send a file to print, but the screen shows temperature 0 0 and printing doesn't start.](#im-using-the-screen-version-i-send-a-file-to-print-but-the-screen-shows-temperature-0-0-and-printing-doesnt-start)
+        *   [Do I need to change anything in the start code?](#do-i-need-to-change-anything-in-the-start-code)
+        *   [How does Z-Offset work?](#how-does-z-offset-work)
+        *   [What options are available for bed leveling?](#what-options-are-available-for-bed-leveling)
+            *   [Via global parameters](#via-global-parameters)
+            *   [By modifying the start code and START\_PRINT macro](#by-modifying-the-start-code-and-start_print-macro)
+            *   [Via macros and buttons in Fluidd](#via-macros-and-buttons-in-fluidd)
+        *   [Why are animal names periodically mentioned in the documentation?](#why-are-animal-names-periodically-mentioned-in-the-documentation)
+        *   [Where are settings stored? How to make changes to moonraker/klipper/zmod?](#where-are-settings-stored-how-to-make-changes-to-moonrakerklipperzmod)
+        *   [What's the difference between using the screen and without the native screen?](#whats-the-difference-between-using-the-screen-and-without-the-native-screen)
+        *   [What is an alternative camera?](#what-is-an-alternative-camera)
+            *   [I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!](#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
+            *   [I have 2 cameras / how to disable/turn the camera](#i-have-2-cameras-how-to-disableturn-the-camera)
+        *   [Known features](#known-features)
+        *   [AD5X Specifics](#ad5x-specifics)
+            *   [AD5X](AD5X)
+        *   [How to Contact Support](#how-to-contact-support)
+
+## Frequently Asked Questions
+
+> \[!Note\]  
+> Installed the mod.
+> 
+> Don't want to figure anything out - print as you did before.
+> 
+> No need to configure or change anything anywhere.
+> 
+> Decided you're ready to move forward - proceed by reading the documentation.
+
+---
+
+### How is ZMOD different from KlipperMod/native firmware?
+
+Differences between KlipperMod and ZMOD:
+
+*   KlipperMod uses pure Klipper with minimal Flashforge 5m (pro)-specific changes.
+*   ZMOD uses the standard Klipper from the native firmware, as well as Klipper 13.
+*   KlipperMod uses KlipperScreen as a printer screen.
+*   ZMOD uses the native screen or GuppyScreen instead of KlipperScreen.
+*   KlipperMod uses Moonraker-timelapse.
+*   ZMOD uses moonraker-telegram-bot on an EXTERNAL host with timelapse support.
+
+Different philosophies:
+
+*   KlipperMod is essentially an alternative firmware implementation.
+*   ZMOD has minimal intervention in the native firmware. All native firmware features are preserved.
+
+This is why ZMOD won't include G17, G18, G19 - even though it's simple. There won't be updates to native Klipper, no renaming or changes to standard macros, settings, pin names, etc.
+
+ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses some macros and scripts from KlipperMod and incorporates some of its developments. Don't expect ZMOD to behave similarly to KlipperMod.
+
+**ZMOD is binary incompatible with KlipperMod.**
+
+---
+
+#### What's in KlipperMod but not in ZMOD:
+
+*   [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - screen for the printer. In ZMOD, native screen or GuppyScreen is used instead of KlipperScreen
+*   [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - ZMOD uses Telegram bot
+*   Network configuration via iwd/wpa\_supplicant (in case of guppyscreen) - in ZMOD network configuration is done through the native screen, network startup is possible even without the native screen
+
+---
+
+#### What's in ZMOD but not in KlipperMod:
+
+*   [AD5X](AD5X) support
+*   Support for [the following languages](en/macros/Global#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean, Portugal, Russsian
+*   Native screen support
+*   [Print recovery after power loss](en/macros/Zmod#zrestore)
+*   [Shaper calibration with graphs](en/macros/Calibrations#zshaper) considering [SCV](en/macros/Global#fix_scv) ([square\_corner\_velocity](https://www.klipper3d.org/Config_Reference.html#printer))
+*   [File/permission/symlink check and repair for the native filesystem](en/macros/System#check_system)
+*   Automatic updates for `Fluidd`/`Mainsail`/`Moonraker` and ZMOD over the network
+*   [Entware](en/FAQ#entware-in-zmod-how-to-use-it)
+*   Fixed [E0017 error](en/macros/Global#fix_e0017)
+*   Additionally, GuppyScreen supports: PID calibration, damper control, firmware rollback, nozzle cleaning, strain gauge reset, screw adjustment, ColdPull, enhanced bed leveling
+*   Fixed driver cooling fans operation. They automatically turn on when motors are running. On native firmware - only during printing.
+*   Adaptive bed leveling [KAMP](en/macros/Calibrations#kamp)
+*   PID calibration for [extruder](en/macros/Calibrations#pid_tune_extruder) and [bed](en/macros/Calibrations#pid_tune_bed), including via GuppyScreen
+*   Implemented [COLDPULL](en/macros/Filament#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
+
+---
+
+#### What's in ZMOD but not in native firmware:
+
+*   Moonraker/Fluidd/Mainsail support
+*   Klipper 13 support
+*   Telegram bot support
+*   All features listed in the comparison with KlipperMod
+
+---
+
+### What is a MACRO? How to Run, Download, and Use It
+
+A macro is a small program written in Klipper/Gcode.
+
+It can be called:
+
+*   From a GCODE file
+*   From the Fluidd/Mainsail console
+
+_hedgehog_
+
+[List of macros](en/Macros)
+
+---
+
+### I'm using the screen version. I send a file to print, but the screen shows temperature 0 0 and printing doesn't start.
+
+Add these two lines at the very beginning of the start code:
+
+```
+M190 S[bed_temperature_initial_layer_single]
+M104 S[nozzle_temperature_initial_layer]
+```
+
+Without these lines, the printer screen doesn't know the target temperatures for the nozzle and bed.  
+_hippopotamus_
+
+---
+
+### Do I need to change anything in the start code?
+
+If using the native screen, no changes are needed.
+
+For operation without the native screen/Guppy (also recommended with the screen), replace the entire start code with:
+
+```
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
+M190 S[bed_temperature_initial_layer_single]
+M104 S[nozzle_temperature_initial_layer]
+SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
+```
+
+And the end code with:
+
+```
+END_PRINT
+```
+
+For correct layer counting in Fluidd, add to the layer change code:
+
+```
+SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
+```
+
+To enable auto-leveling for every print, enter once in Fluidd/Mainsail console:
+
+```
+SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
+```
+
+Via the printer screen menu: `Settings` -> `WiFi icon` -> `Network Mode` -> enable `Local Networks Only`.
+
+Read the documentation for [START\_PRINT](en/macros/Main#start_print) and [SAVE\_ZMOD\_DATA](en/macros/Global#save_zmod_data) to utilize advanced ZMOD features.
+
+For firmware retraction, read [the documentation](en/FAQ#what-is-firmware-retraction) and add to `Filament Profile` -> `Advanced` -> `Filament Start G-code`:
+
+```
+SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
+```
+
+_raccoon_
+
+---
+
+### How does Z-Offset work?
+
+When using the screen, the mod doesn't interfere with z-offset. The z-offset saved on the screen is used.
+
+Z-offset adjustments via Fluidd/Mainsail/GuppyScreen only affect until reboot. Changing it without understanding nozzle movement is not recommended.
+
+Any `SET_GCODE_OFFSET` call (automatically triggered when adjusting Z-offset from Fluid/Mainsail/GuppyScreen) saves the current z-offset to the mod's global parameters. This saved value is used only if the [LOAD\_ZOFFSET](en/macros/Global#load_zoffset) global parameter is enabled (disabled by default; enable with `SAVE_ZMOD_DATA LOAD_ZOFFSET=1`), native screen isn't used, and the [START\_PRINT](en/macros/Main#start_print) macro is utilized.
+
+Z-offset can also be set via [START\_PRINT](en/macros/Main#start_print) parameters:
+
+*   Z\_OFFSET - Set Z offset (0.0)
+*   SKIP\_ZOFFSET - For native screen printing, don't set Z offset as the screen handles it (True for native screen/False otherwise)
+
+### What options are available for bed leveling?
+
+To enable auto-leveling for every print, enter once in Fluidd/Mainsail console:
+
+```
+SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
+```
+
+The native screen always uses:
+
+*   `MESH_DATA` by default
+*   `DEFAULT` if `leveling` is checked (bed leveling before print). `DEFAULT` is deleted after printing.
+
+Without the native screen, the `auto` mesh is auto-loaded on startup.
+
+To use another mesh, disable auto-leveling (`SAVE_ZMOD_DATA PRINT_LEVELING=0`):
+
+*   Specify via the `MESH` parameter in [START\_PRINT](en/macros/Main#start_print). E.g., `START_PRINT MESH=my_80_degree_mesh`
+*   Load via `BED_MESH_PROFILE LOAD=my_80_degree_mesh` in filament profile. Ensure consistency between profile and `START_PRINT`, or disable nozzle cleaning in `START_PRINT`.
+*   Pre-level using [AUTO\_FULL\_BED\_LEVEL](en/macros/Calibrations#auto_full_bed_level). E.g., `AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=my_80_degree_mesh`
+
+#### Via global parameters
+
+Use `PRINT_LEVELING` and `USE_KAMP` parameters. Enable with:
+
+```
+SAVE_ZMOD_DATA PRINT_LEVELING=1
+SAVE_ZMOD_DATA USE_KAMP=1
+```
+
+---
+
+#### By modifying the start code and START\_PRINT macro
+
+Examples:
+
+> \[!IMPORTANT\]  
+> The parameter FORCE\_LEVELING or FORCE\_KAMP is not a separate macro, but a parameter of the Start Print Macro.
+
+*   Full leveling:
+*   Adaptive leveling:
+
+---
+
+#### Via macros and buttons in Fluidd
+
+Use:
+
+*   [AUTO\_FULL\_BED\_LEVEL](en/macros/Calibrations#auto_full_bed_level) (Fluidd button `BED LEVELING`)
+*   [KAMP](en/macros/Calibrations#kamp)
+*   Standard Klipper macros (**not recommended**)
+
+---
+
+### Why are animal names periodically mentioned in the documentation?
+
+Documentation is often unread, though 90% of questions are answered here. To verify if someone actually read it, animal names are hidden in the text. If directed here, read the docs and mention the animal related to your question:
+
+*   [FAQ](en/FAQ)
+*   [Recommendations](en/Recomendations)
+*   [Setup/Update/Uninstall](en/Setup)
+*   [Macros](en/Macros)
+*   [Known Issues](https://github.com/ghzserg/zmod?tab=readme-ov-file#known-issues)
+
+---
+
+### Where are settings stored? How to make changes to moonraker/klipper/zmod?
+
+[Configuration Storage](https://github.com/ghzserg/zmod?tab=readme-ov-file#configuration-storage)
+
+---
+
+### What's the difference between using the screen and without the native screen?
+
+> \[!IMPORTANT\]  
+> Do not disable the screen unless you fully understand bed leveling, z-offset, and START\_PRINT/END\_PRINT macros
+
+**Disabling the screen saves RAM but changes print management (start/pause/resume/cancel/recovery). Modify start/end G-code accordingly.** _elk_
+
+Without the screen, Z-offset from the screen isn't applied. Use [START\_PRINT](en/macros/Main#start_print) parameters or global settings. [Details](en/FAQ#how-does-z-offset-work)
+
+Read [features of screenless operation](https://github.com/ghzserg/zmod?tab=readme-ov-file#screenless-version-features).
+
+---
+
+### What is an alternative camera?
+
+The native camera, which is turned on from the screen, has a number of disadvantages.
+
+*   High RAM consumption
+*   Low image quality
+*   Only one connection to the camera. Having opened it in the orc, you will no longer see it in the browser
+*   Periodic image dumps
+
+The alternative camera uses a patch from Alexander (which reduces RAM consumption), allows you to change the resolution, fps, allow multiple connections, does not overcompress the image, is easily restarted and is configured with a [macro](en/macros/Zmod#camera_on). _hare_
+
+*   Disable the native camera on the printer screen.
+*   Call the macro [CAMERA\_ON](en/macros/Zmod#camera_on)
+
+Read: [I installed a printer, and ZMOD hid my camera!](en/FAQ#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
+
+---
+
+#### I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!
+
+In Fluidd: `Settings` -> `Cameras`. Create a new camera with:
+
+*   Stream URL: `http://your_IP:8080/?action=stream`
+*   Snapshot URL: `http://your_IP:8080/?action=snapshot`
+
+In versions up than `1.4.3`, you can also specify:
+
+*   Stream type: `MJPEG stream`
+*   Stream URL: `/webcam/?action=stream`
+*   Snapshot URL: `/webcam/?action=snapshot`
+
+For advanced features, use [alternative camera](en/macros/Zmod#camera_on). _mole_
+
+Assign a static IP to the printer on your router.
+
+---
+
+#### I have 2 cameras / how to disable/turn the camera
+
+If you do not have a camera, or you are not satisfied with the settings of the automatic camera, then you need to open a file through Fluidd / Mainsal `mod_data/user.moonraker.conf`  
+`Settings`  
+And write:
+
+To disable the camera:
+
+```
+[webcam video]
+    enabled: false
+```
+
+To turn the camera:
+
+```
+ [webcam video]
+    rotation: 90
+```
+
+---
+
+---
+
+### Cannot Update MCU
+
+After rebooting, the following error appears:
+
+```
+!! Cannot update MCU 'eboard' config as it is shutdown
+```
+
+Rebooting the printer is an abnormal operating mode.
+
+This is why, when installing the original firmware, you are asked to power off the printer and turn it back on.
+
+During a reboot, power is not removed from the MCU, meaning the program stored in the MCU continues running. This program attempts to communicate with Klipper, which is unavailable during the reboot, causing the MCU to freeze or disconnect.
+
+In this case, you have one option:
+
+*   Execute `FIRMWARE_RESTART` — this will freeze the original screen.
+*   Power off the printer and turn it back on.
+
+The difference between `REBOOT` and `FIRMWARE_RESTART` is that `REBOOT` restarts Linux and Klipper on the motherboard, while `FIRMWARE_RESTART` partially restarts Klipper and fully restarts the MCU.
+
+---
+
+### I Switched the Web Interface, and Now Nothing Works
+
+If you switched the interface using the [WEB](en/macros/System#web) macro _выхухоль_:
+
+1.  Press `Ctrl + F5` or `Ctrl + Shift + R` or `Option + Command + E`
+2.  If the issue persists in Orca, press `Ctrl + F5` or `Ctrl + Shift + R` or `Option + Command + E` again. _fox_
+3.  For other browsers, clear the cache and cookies, then navigate to the printer’s IP without additional characters:  
+    `http://PRINTER_IP/`
+4.  If still unresolved, try another browser (Firefox, Chrome, Yandex, Opera, etc.).
+
+---
+
+### I Access the Printer via Orca/Browser and See "Welcome to Moonraker"
+
+ZMOD uses the following ports:
+
+*   `7125` — Moonraker
+*   `8080` — Camera
+*   `80` — Fluidd/Mainsail
+
+To access the printer, enter its IP address **without specifying a port**. _кролик_
+
+[How to configure in Orca](en/Recomendations#%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B-%D0%BD%D0%B0--%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-octoklipper)
+
+---
+
+### What is Firmware Retraction?
+
+In ZMOD, Fluidd/Mainsail has sliders to adjust firmware retraction speed and distance. These do not affect prints unless the G-code file is sliced with firmware retraction enabled.
+
+Firmware retraction allows adjusting retraction during printing without reslicing.
+
+Instead of commands like `G1 E-.5 F2100`, use `G10` for retraction and `G11` for unretraction.
+
+**To enable in Orca:**  
+`Printer Settings` -> `General` -> `Advanced` -> Enable `Use Firmware Retraction`.
+
+**To modify default retraction settings:**  
+Edit `user.cfg` in Fluidd (`Configuration` -> `mod_data` -> `user.cfg`):
+
+```
+[firmware_retraction]
+retract_length: 0.9
+retract_speed: 35
+unretract_extra_length: 0
+unretract_speed: 35
+```
+
+`**SET_RETRACTION**` **parameters (configure per filament):**
+
+*   `RETRACT_LENGTH`: Filament retract/unretract distance.
+*   `RETRACT_SPEED`: Retraction speed.
+*   `UNRETRACT_SPEED`: Unretraction speed (often lower).
+*   `UNRETRACT_EXTRA_LENGTH`: Extra filament length during unretraction.
+
+**Example in Orca:**  
+`Filament Profile` -> `Override Parameters` -> `Retraction` -> `Length`  
+`Filament Profile` -> `Advanced` -> `Start G-code`:
+
+```
+SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
+```
+
+Use `GET_RETRACTION` to view current settings.
+
+---
+
+### After installing ZMOD, my screen is dead and not responding to touches.
+
+*   [Install the latest native firmware and ZMOD updates](en/Recomendations#install-latest-native-firmware-and-zmod-updates)
+*   Read [known issues](https://github.com/ghzserg/zmod?tab=readme-ov-file#known-issues) _bison_
+*   You might have disabled the screen. Enable it with the [DISPLAY\_ON](en/macros/System#display_on) macro
+
+---
+
+### I have installed the latest version, and the developer says you need to update.
+
+Make sure you put the latest version from a flash drive
+
+**Go to the web interface**.
+
+Update all components _tree climber_
+
+Reboot the printer
+
+![image](https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648) ---
+
+### I want to remove ZMOD - I have to recalib?
+
+No - all settings are saved
+
+---
+
+### Entware in ZMOD: How to Use It
+
+**Warning! There is no Entware in** [**AD5X**](en/AD5X)
+
+1.  SSH into the printer (`root`:`root`, port `22`).
+2.  Run:  
+    `export PATH="$PATH:/opt/bin/:/opt/sbin/"`
+3.  Now you can use `mc` or `opkg`:
+    *   Update package database: `opkg update`
+    *   Install a package: `opkg install mc`
+
+**Entware directories:**
+
+*   `/opt/bin`, `/opt/sbin`, `/opt/etc`, `/opt/home`, `/opt/lib`, `/opt/libexec`, `/opt/root`, `/opt/share`, `/opt/tmp`, `/opt/usr`, `/opt/var`
+
+---
+
+### Known features
+
+[Known features](https://github.com/ghzserg/zmod#known-peculiarities)
+
+---
+
+### AD5X Specifics
+
+#### AD5X
+
+[AD5X](en/AD5X)
+
+---
+
+### Help
+
+### How to Contact Support
+
+1.  [Update ZMOD to the latest version](en/Setup#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0).
+2.  Describe the issue clearly (screenshots, photos, text).
+3.  Run [CLEAR\_EMMC](en/macros/System#clear_emmc) to clear logs.
+4.  **Power off the printer.**
+5.  Power it back on.
+6.  Reproduce the issue.
+7.  Run [TAR\_CONFIG](en/macros/Zmod#tar_config) to save logs.
+8.  Submit the issue with `config.tar` and description.
+9.  [Open a GitHub issue](https://github.com/ghzserg/zmod/issues).
+
+```
+Settings-> Software updates-> Press Check for update
+```
+
+```
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
+```
+
+```
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_LEVELING=True
+```
