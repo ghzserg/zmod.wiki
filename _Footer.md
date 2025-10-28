@@ -1,11 +1,8 @@
-🔗 **Quick Links**  
-[🇷🇺 Главная](https://github.com/ghzserg/zmod/blob/main/README_ru.md) | [🇬🇧 Home](https://github.com/ghzserg/zmod/blob/main/README.md)  
-[📜 История версий](ru/Changelog) | [📜 Version History](en/Changelog)  
-[❓ Часто задаваемые вопросы](ru/FAQ) | [❓ Frequently Asked Questions](en/FAQ)  
-[⚙️ Рекомендации по стабильности](ru/Recomendations) | [⚙️ Stability Recommendations](en/Recomendations)  
-[🧩 Макросы](ru/Macros) | [🧩 Macros](en/Macros)  
-[📦 Установка / Обновление](ru/Setup) | [📦 Installation / Update](en/Setup)
+- [Главная страница](https://github.com/ghzserg/zmod) | [Home Page](https://github.com/ghzserg/zmod/blob/main/README.en.md)
+- [История версий](https://github.com/ghzserg/zmod/wiki/Changelog) | [Version History](https://github.com/ghzserg/zmod/wiki/Changelog_en)
+- [Часто задаваемые вопросы](https://github.com/ghzserg/zmod/wiki/FAQ) | [Frequently Asked Questions](https://github.com/ghzserg/zmod/wiki/FAQ_en)
+- [Рекомендации по повышению стабильности работы принтера](https://github.com/ghzserg/zmod/wiki/Recomendations) | [Recommendations for Improving Printer Stability](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
+- [Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros) | [List of Macros](https://github.com/ghzserg/zmod/wiki/Macros_en)
+- [Установка/Обновление/Удаление мода/Восстановление загрузки](https://github.com/ghzserg/zmod/wiki/Setup) | [Installation/Update/Removal/Boot Recovery](https://github.com/ghzserg/zmod/wiki/Setup_en)
 
----
-
-💖 [Поддержать разработку](https://vtb.paymo.ru/collect-money/?transaction=90d13d80-3ffb-4ff0-bcbf-02de31f94eee) | **Support Development:** `BTC 17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
+[На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=90d13d80-3ffb-4ff0-bcbf-02de31f94eee) | Support Mod Development: BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
