@@ -44,7 +44,7 @@
 * [bambufy Plugin](https://github.com/function3d/bambufy) - Compatible with Bambu Studio and Orca Slicer, improves turret control, provides accurate time and material consumption estimates, reduces waste, supports quick color changes, and offers advanced printing features. From @function3d
 * [nopoop Plugin](https://github.com/ghzserg/nopoop) - Maximum Waste Reduction by @ninjamida
 * Fluidd: Color Support
-* Mainsail: Color Support, Fixed 404 Errors After Refreshing
+* Mainsail: Color Support From @function3d, Fixed 404 Errors After Refreshing
 * Guppy: Color Support. Fixed HA Integration.
 * Added automatic connection of flash drives when working with Guppy
 * Added [WiFi](https://github.com/ghzserg/zmod/wiki/Global_en#wifi) enabling directly without using the native screen
