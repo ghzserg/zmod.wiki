@@ -60,7 +60,7 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 #### Что есть в KlipperMod и чего нет в ZMOD:
 - [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера. В ZMOD вместо KlipperScreen родной экран или GuppyScreen
 - [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в ZMOD используется Телеграм бот
-- Настройка сети через iwd/wpa_supplicant( в случае с guppyscreen) - в zMod настройка сети через родной экран, запуск сети возможен и без рожного экрана
+- Настройка сети через iwd/wpa_supplicant( в случае с guppyscreen) - в zMod настройка сети через родной экран, запуск сети возможен и без родного экрана
 
 #### Что есть в ZMOD и чего нет в KlipperMod:
 - Поддержка [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
