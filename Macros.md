@@ -447,3 +447,10 @@
 
 ### ZSSH_RESTART
 [ZSSH_RESTART](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zssh_restart)
+
+### E0011
+[E0011](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_e0017)
+
+### E0017
+[E0017](https://github.com/ghzserg/zmod/wiki/Global_ru#fix_e0017)
+

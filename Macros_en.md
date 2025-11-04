@@ -448,3 +448,9 @@ It can be called from:
 
 ### ZSSH_RESTART
 [ZSSH_RESTART](https://github.com/ghzserg/zmod/wiki/Zmod_en#zssh_restart)
+
+### E0011
+[E0011](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)
+
+### E0017
+[E0017](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)
