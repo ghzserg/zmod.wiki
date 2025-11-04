@@ -147,6 +147,16 @@ To unload the filament after printing is complete, use the [REMOVE_FILAMENT](htt
 SAVE_ZMOD_DATA REMOVE_FILAMENT=1
 ```
 
+To prevent the color selection dialog from appearing at the start of a print, use the global parameter [SILENT](https://github.com/ghzserg/zmod/wiki/Global_en#silent):
+
+- 0 – show dialog (default)
+- 1 – do not show dialog, use previously set colors
+- 2 – do not show dialog, do not use IFS
+
+```gcode
+SAVE_ZMOD_DATA SILENT=1
+```
+
 **How to find these settings:**
 1.  Open the **"Configuration"** tab.
 2.  Navigate to the **`mod_data`** folder.
