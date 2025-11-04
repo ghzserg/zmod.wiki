@@ -138,6 +138,11 @@ SAVE_ZMOD_DATA AUTOINSERT=0
 SAVE_ZMOD_DATA USE_TRASH_ON_PRINT=0
 ```
 
+Чтобы извлечь пруток после окончания печати, используйте параметр [REMOVE_FILAMENT](https://github.com/ghzserg/zmod/wiki/Global_ru#remove_filament).
+
+```gcode
+SAVE_ZMOD_DATA REMOVE_FILAMENT=1
+```
 
 **Как найти эти настройки:**
 1.  Нажмите на вкладку **«Конфигурация»**.

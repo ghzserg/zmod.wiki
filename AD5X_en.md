@@ -141,6 +141,12 @@ To disable dumping of filament into the trash when printing, use the [USE_TRASH_
 SAVE_ZMOD_DATA USE_TRASH_ON_PRINT=0
 ```
 
+To unload the filament after printing is complete, use the [REMOVE_FILAMENT](https://github.com/ghzserg/zmod/wiki/Global_en#remove_filament) parameter.
+
+```gcode
+SAVE_ZMOD_DATA REMOVE_FILAMENT=1
+```
+
 **How to find these settings:**
 1.  Open the **"Configuration"** tab.
 2.  Navigate to the **`mod_data`** folder.

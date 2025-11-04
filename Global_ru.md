@@ -108,6 +108,7 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#silent">SILENT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#autoinsert">AUTOINSERT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#use_trash_on_print">USE_TRASH_ON_PRINT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_ru#remove_filament">REMOVE_FILAMENT</a></td>
  </tr>
 </tbody>
 </table>
@@ -499,6 +500,8 @@ WEIGHT - вес в граммах (1500)
 
 Только AD5X
 
+Только при работе без родного экрана
+
 Использовать сброс в корзину при смене цвета во время печати
 - 0 - не использовать
 - 1 - использовать (по умолчанию)
@@ -512,6 +515,27 @@ WEIGHT - вес в граммах (1500)
 </div>
 
 ---
+
+##### REMOVE_FILAMENT
+
+Только AD5X
+
+Только при работе без родного экрана
+
+Извлечь пруток после окончания печати
+- 0 - не извлекать (по умолчанию)
+- 1 - извлечь
+
+Пример: `SAVE_ZMOD_DATA REMOVE_FILAMENT=1`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
+
 ##### FIX_SCV
 
 Исправить некорректный SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) при отрисовке графиков ускорений и расчете 

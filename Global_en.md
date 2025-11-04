@@ -108,6 +108,7 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#silent">SILENT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#autoinsert">AUTOINSERT</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#use_trash_on_print">USE_TRASH_ON_PRINT</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Global_en#remove_filament">REMOVE_FILAMENT</a></td>
  </tr>
 </tbody>
 </table>
@@ -482,11 +483,33 @@ Example: `SAVE_ZMOD_DATA AUTOINSERT=0`
 
 AD5X only
 
+Only when running without the native display
+
 Use trash on color change during printing
 - 0 - do not use
 - 1 - use (default)
 
 Example: `SAVE_ZMOD_DATA USE_TRASH_ON_PRINT=0`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Global)
+
+</div>
+
+---
+
+##### REMOVE_FILAMENT
+
+AD5X only
+
+Only when running without the native display
+
+Unload filament after print completion:
+- 0 — do not unload (default)
+- 1 — unload
+
+Example: `SAVE_ZMOD_DATA REMOVE_FILAMENT=1`
 
 <div align="center">
 
