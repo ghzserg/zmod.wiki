@@ -114,6 +114,7 @@
       - [Запуск ZSSH на принтере](#запуск-zssh-на-принтере)
 
 ## Основное
+
 ### LANG
 
 Задать язык для работы zMod.
@@ -323,6 +324,7 @@ M104 S[nozzle_temperature_initial_layer]
 Иногда  может приводить к некорректной работе родного экрана
 
 ## Калибровки
+
 ### BED_LEVEL_SCREWS_TUNE
 
 Калибровка винтов стола ([инструкция](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe))
@@ -382,6 +384,7 @@ PID_CALIBRATE HEATER=extruder TARGET={temperature}
 Csv файлы находятся там же. 
 
 [Программа для построения графиков](https://github.com/theycallmek/Klipper-Input-Shaping-Assistant/releases)
+
 ### BELTS_SHAPER_CALIBRATION
 
 Выполнение специального теста полуоси для анализа и сравнения профилей частот отдельных ремней на принтерах CoreXY
@@ -459,6 +462,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 - LAYER - номер слоя (0)
 
 ## Филамент
+
 ### COLDPULL
 
 Колдпул (очистка сопла) без насилия.
@@ -481,6 +485,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 Работает, только в режиме работы с родным экраном
 
 ## Система
+
 ### CAMERA_ON
 
 Использовать альтернативную реализацию камеры
@@ -534,21 +539,25 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 [Прочитать сохраненные параметры](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#get_zmod_data)
 
 #### Параметры используемые при начале печати, построении карты стола [START_PRINT]:
+
 ##### MIDI_START
 
 Играть MIDI при запуске печати (""), 0 - для отключения
 
 Пример: `SAVE_ZMOD_DATA MIDI_START=Pain-Shut-your-mouth.mid`
+
 ##### PRECLEAR
 
 Использовать пред очистку сопла в CLEAR_NOZZLE 0-нет, 1-да (0)
 
 Пример: `SAVE_ZMOD_DATA PRECLEAR=0`
+
 ##### PRINT_LEVELING
 
 При каждой печати строить карту стола (средствами родного экрана, если включен экран) 0-нет, 1-да (0). *Для работы снятия карты стола с родного экрана необходимо, через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> **включить ползунок** "Только локальные сети"*
 
 Пример: `SAVE_ZMOD_DATA PRINT_LEVELING=1`
+
 ##### USE_KAMP
 
 Где возможно использовать адаптивную карту стола(KAMP), вместо полной карты стола 0-нет, 1-да (0).
@@ -589,6 +598,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 Его надо скачать к себе  на компьютер, а потом в Orca прописать. Профиль процесса -> Прочее -> Скрипты пост обработки. ```С:\путь_до_файла\addMD5.bat;```
 
 Пример: `SAVE_ZMOD_DATA FORCE_MD5=1`
+
 ##### DISABLE_SKEW_CORRECT
 
 1 - запретить SKEW коррекцию, 0 - загрузить профиль `skew_profile`(будет вызван макрос `SKEW_PROFILE LOAD=skew_profile`) (1)
@@ -596,6 +606,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 [Подробнее](https://www.klipper3d.org/Skew_Correction.html)
 
 Пример: `SAVE_ZMOD_DATA DISABLE_SKEW_CORRECT=1`
+
 ##### LOAD_ZOFFSET
 
 Загружать Z-offset из глобальных параметров, сохраненных ранее через SET_GCODE_OFFSET. 1 - да, 0 -нет (1)
@@ -603,11 +614,13 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 [Как работает Z-Offset](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-z-offset)
 
 Пример: `SAVE_ZMOD_DATA LOAD_ZOFFSET=0`
+
 ##### DISABLE_PRIMING
 
 Запретить очистку сопла выдавливанием 0-нет, 1-да (0)
 
 Пример: `SAVE_ZMOD_DATA DISABLE_PRIMING=0`
+
 ##### CLEAR
 
 Выбрать алгоритм очистки сопла выдавливанием (LINE_PURGE) 
@@ -622,12 +635,15 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 *бегемот*
 
 Пример: `SAVE_ZMOD_DATA CLEAR=LINE_PURGE`
+
 #### Параметры используемые при окончании и отмене печати [END_PRINT]:
+
 ##### MIDI_END
 
 Играть MIDI в конце печати (""), 0 - для отключения
 
 Пример: `SAVE_ZMOD_DATA MIDI_END=Pain-Shut-your-mouth.mid`
+
 ##### CLOSE_DIALOGS
 
 Автоматически закрывать диалоги по окончанию и отмене печати 0-нет, 1-да медленно, 2-да быстро 
@@ -635,11 +651,13 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 *Для работы быстрого закрытия диалогов необходимо через меню экрана принтера перейти  на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> **включить ползунок** "Только локальные сети"* (0).
 
 Пример: `SAVE_ZMOD_DATA CLOSE_DIALOGS=2`
+
 ##### STOP_MOTOR
 
 Автоматически выключать моторы после печати/отмены печати через 25 секунд 0-нет, 1-да (1)
 
 Пример: `SAVE_ZMOD_DATA STOP_MOTOR=1`
+
 ##### AUTO_REBOOT
 
 Автоматическая перезагрузка принтера после окончания печати (0):
@@ -648,6 +666,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 - 2 - без родного экрана - перезагрузка прошивки через `FIRMWARE_RESTART`, с экраном перезагрузка принтера через команду `REBOOT`
 
 Пример: `SAVE_ZMOD_DATA AUTO_REBOOT=0`
+
 #### Общесистемные параметры:
 
 ##### MOTION_SENSOR
@@ -803,11 +822,13 @@ How to fix E0017 on FlashForge 5M manually:
 Играть MIDI при включении (""), 0 - для отключения
 
 Пример: `SAVE_ZMOD_DATA MIDI_ON=Pain-Shut-your-mouth.mid`
+
 ##### NEW_SAVE_CONFIG
 
 Использовать альтернативный SAVE_CONFIG(вызывает `SAVE_CONFIG` без зависания родного экрана) [NEW_SAVE_CONFIG](#new_save_config) при калибровке PID 0-нет, 1-да (0)
 
 Пример: `SAVE_ZMOD_DATA NEW_SAVE_CONFIG=0`
+
 ##### USE_SWAP
 
 Использовать SWAP (1) 
@@ -816,6 +837,7 @@ How to fix E0017 on FlashForge 5M manually:
 - 2 - да, по возможности на USB FLASH
 
 Пример: `SAVE_ZMOD_DATA USE_SWAP=1`
+
 ##### CHINA_CLOUD
 
 Включить китайские облака 0 - нет, 1 - да (0)
@@ -905,6 +927,7 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 В папке `/opt/config/mod_data` хранятся настройки `zmod`, `fluidd`, `moonraker`, `mainsail`. 
 
 Она не удаляется по умолчанию, т.к. часто люди по ошибке вызывают макрос `REMOVE_ZMOD`
+
 ### SKIP_ZMOD
 
 Перезагрузка в оригинальную систему. Без запуска zMod.
@@ -914,9 +937,11 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 Остается работать: 
 - Альтернативная камера 
 - SSH
+
 ### DISPLAY_ON
 
 Включить стандартный экран и перезагрузить принтер.
+
 ### DISPLAY_OFF
 
 - GUPPY: 0 - не включать GuppyScreen, 1 - включить GuppyScreen (1)
@@ -963,6 +988,7 @@ GuppyScreen - альтернативная реализация экрана:
 chmod +x zfs.sh
 ./zfs.sh 400 1
 ```
+
 ### CLEAR_EMMC
 
 Очищает EMMC.
@@ -973,6 +999,7 @@ chmod +x zfs.sh
 ### DATE_GET
 
 Посмотреть текущее время
+
 ### DATE_SET
 
 Установить дату и время в формате 2024.01.01-00:00:00
@@ -981,10 +1008,12 @@ chmod +x zfs.sh
 ### WEB
 
 Сменить веб интерфейс fluidd/mainsail
+
 ### SET_TIMEZONE
 
 Смена часового пояса
 - ZONE - часовая зона (Asia/Yekaterinburg)
+
 ### TAR_CONFIG
 
 Сохраняет файлы конфигурации в архив. 
@@ -1123,7 +1152,9 @@ SSH запускается через 3 минуты  после  старта  
 Этот макрос вызывается в начале печати в макросе START_PRINT.
 
 ## Telegram Bot
+
 ### Описание
+
 Суть:
 У нас очень медленное  железо и очень мало памяти. Поэтому на железе запускать moonraker-telegram-bot нет смысла. 
 Но мы его можем запустить на внешнем сервере.
@@ -1159,6 +1190,7 @@ SSH запускается через 3 минуты  после  старта  
 5. Получаете  длинный ID - его нужно будет прописать в настройках бота в параметр bot_token
 
 ### Развертывание сервера
+
 #### Установка телеграмм бота одной командой на Debian
 
 Установка телеграмм бота [одной командой](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.sh) на Debian:
@@ -1184,6 +1216,7 @@ apt update && apt install wget -y
 Добавить ssh ключ нужно будет самостоятельно
 
 #### Установка телеграмм бота по шагам
+
 Берете файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml) из `mod/telegram/` c принтера.
 
 Устанавливаете docker, далее инструкция для Debian
@@ -1223,6 +1256,7 @@ usermod -a -G docker tbot
 ```
 
 #### Добавление ssh ключей
+
 Заходим под пользователем `tbot` и прописываем ssh ключи:
 
 ```
@@ -1234,6 +1268,7 @@ cat >.ssh/authorized_keys
 Вводите открытый ключ из файла `mod_data/ssh.pub.txt`. Потом  `Ctrl + d` 
 
 #### Запуск ZSSH на принтере
+
 После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Macros_ru_old#zssh_on) c необходимыми параметрами.
 
 После  каждой перезагрузки ssh, будет запускаться автоматически через 3 минуты.

@@ -55,6 +55,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### M600
 
 Пауза и замена филамента
@@ -82,6 +83,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### SET_PAUSE_NEXT_LAYER
 
 Установить паузу/вызвать макрос на следующем слое
@@ -96,6 +98,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### SET_PAUSE_AT_LAYER
 
 Включить/Выключить паузу на конкретном номере слоя

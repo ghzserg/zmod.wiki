@@ -41,6 +41,7 @@
 </div>
 
 ---
+
 ### BED_LEVEL_SCREWS_TUNE
 
 Калибровка винтов стола ([инструкция](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe))
@@ -56,6 +57,7 @@
 </div>
 
 ---
+
 ### LOAD_CELL_TARE
 
 Cброс веса тензодатчиков. Вызывается при калибровке стола
@@ -67,6 +69,7 @@ Cброс веса тензодатчиков. Вызывается при ка�
 </div>
 
 ---
+
 ### PID_TUNE_BED
 
 Калибровка PID стола
@@ -86,6 +89,7 @@ PID_CALIBRATE HEATER=heater_bed TARGET={temperature}
 </div>
 
 ---
+
 ### PID_TUNE_EXTRUDER
 
 Калибровка PID экструдера
@@ -109,6 +113,7 @@ PID_CALIBRATE HEATER=extruder TARGET={temperature}
 </div>
 
 ---
+
 ### ZSHAPER
 
 Калибровка шейперов. 
@@ -130,6 +135,7 @@ Csv файлы находятся там же.
 </div>
 
 ---
+
 ### BELTS_SHAPER_CALIBRATION
 
 Выполнение специального теста полуоси для анализа и сравнения профилей частот отдельных ремней на принтерах CoreXY
@@ -145,6 +151,7 @@ SPECTROGRAM - 0 - не строить спектрограмму, 1 - строи
 </div>
 
 ---
+
 ### KAMP
 
 Адаптивная калибровка стола с очисткой сопла
@@ -169,6 +176,7 @@ KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_
 </div>
 
 ---
+
 ### AUTO_FULL_BED_LEVEL
 
 Калибровка стола с очисткой сопла

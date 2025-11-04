@@ -49,6 +49,7 @@
 </div>
 
 ---
+
 ### DISPLAY_OFF
 
 - GUPPY: 0 - не включать GuppyScreen, 1 - включить GuppyScreen (1)
@@ -81,6 +82,7 @@ GuppyScreen - альтернативная реализация экрана:
 </div>
 
 ---
+
 ### MEM
 
 Посмотреть расход памяти
@@ -92,6 +94,7 @@ GuppyScreen - альтернативная реализация экрана:
 </div>
 
 ---
+
 ### TEST_EMMC
 
 Записывает SIZE Мб на EMMC и пишет скорость чтения записи.
@@ -117,6 +120,7 @@ chmod +x zfs.sh
 </div>
 
 ---
+
 ### CLEAR_EMMC
 
 Очищает EMMC.
@@ -131,6 +135,7 @@ chmod +x zfs.sh
 </div>
 
 ---
+
 ### DATE_GET
 
 Посмотреть текущее время
@@ -142,6 +147,7 @@ chmod +x zfs.sh
 </div>
 
 ---
+
 ### DATE_SET
 
 Установить дату и время в формате 2024.01.01-00:00:00
@@ -154,6 +160,7 @@ chmod +x zfs.sh
 </div>
 
 ---
+
 ### WEB
 
 Сменить веб интерфейс fluidd/mainsail
@@ -173,6 +180,7 @@ chmod +x zfs.sh
 </div>
 
 ---
+
 ### SET_TIMEZONE
 
 Смена часового пояса
@@ -185,6 +193,7 @@ chmod +x zfs.sh
 </div>
 
 ---
+
 ### CHECK_MD5
 
 Рекомендуется использовать [глобальный параметр FORCE_MD5](https://github.com/ghzserg/zmod/wiki/Global_ru#force_md5) `SAVE_ZMOD_DATA FORCE_MD5=1`
@@ -229,6 +238,7 @@ chmod +x zfs.sh
 </div>
 
 ---
+
 ### UPDATE_MCU
 
 Обновить MCU в принтере.
@@ -258,6 +268,7 @@ Klipper 13 (по умолчанию отключен).
 </div>
 
 ---
+
 ### RESET_PASSWD
 
 Сбросить пароль пользователя root на root
@@ -269,6 +280,7 @@ Klipper 13 (по умолчанию отключен).
 </div>
 
 ---
+
 ### CHECK_SYSTEM
 
 Проверить операционную систему принтера на предмет повреждений файлов.

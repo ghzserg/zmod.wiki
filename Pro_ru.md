@@ -26,6 +26,7 @@
 </table>
 
 ---
+
 ### AIR_CIRCULATION_INTERNAL
 
 Включить внутреннюю циркуляцию
@@ -37,6 +38,7 @@
 </div>
 
 ---
+
 ### AIR_CIRCULATION_EXTERNAL
 
 Включить внешнюю циркуляцию
@@ -48,6 +50,7 @@
 </div>
 
 ---
+
 ### AIR_CIRCULATION_STOP
 
 Выключить циркуляцию

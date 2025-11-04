@@ -36,6 +36,7 @@
   - [Версия 0.0.9](#версия-009)
 
 ## История версий
+
 ### Версия 1.6.x
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Добавлен глобальный параметр [REMOVE_FILAMENT](https://github.com/ghzserg/zmod/wiki/Global_ru#remove_filament) - извлечь филамент после печати
 * Добавлен [плагин рекомендуемых настроек](https://github.com/ghzserg/recommend)

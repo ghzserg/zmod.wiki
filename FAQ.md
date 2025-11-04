@@ -137,6 +137,7 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 ```
 
 *енот*
+
 ### Как работает Z-Offset
 
 При работе с экраном мод никак не вмешивается в работу z-offset. 
@@ -184,6 +185,7 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
   Убедитесь что у вас используется одна и таже карта в профиле прутка и `START_PRINT`, или отключите очистку сопла в `START_PRINT`, запуская ее через профиль прутка.
 
 #### Через глобальные параметры
+
 Я рекомендую использовать глобальные параметры, которые настраиваются один раз и используются при каждой печати. Менять стартовый и конечный G-код в этом случае нет необходимости.
 
 Параметр `PRINT_LEVELING`:
@@ -208,6 +210,7 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
   ```SAVE_ZMOD_DATA USE_KAMP=1``` *(нужно вводить к консоль Fluidd/Mainsail)*. В этом случае, будет использоваться адаптивная карта стола везде, где возможно, в том числе и при снятии карты стола родным экраном по сети. 
 
 #### Через изменение стартового кода и макрос START_PRINT
+
 Если вы не хотите пользоваться глобальными параметрами *(SAVE_ZMOD_DATA PRINT_LEVELING=0)*, то вам доступны следующие параметры макроса [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print), который прописывается в стартовый G-код.
 - FORCE_LEVELING - принудительно строить карту стола, True - строить, False - не строить (False)
 - FORCE_KAMP - запустить построение адаптивной карты стола, True - да, False - нет (False)
@@ -237,6 +240,7 @@ M104 S[nozzle_temperature_initial_layer]
 4. В противном случае, если не загружена карта стола (родная голова всегда грузит карту `MESH_DATA`) или если `FORCE_LEVELING=True`, то запускается построение карты стола, но она сама не сохраняется
 
 #### Через макросы и кнопки во Fluidd
+
 Если вы не хотите использовать макрос `START_PRINT` и глобальные параметры, то доступны следующие макросы:
 - [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#auto_full_bed_level) - снятие карты стола с очисткой сопла при заданной температуре стола и экструдера. *Выключает нагрев после снятия карты.*. 
 
@@ -513,6 +517,7 @@ SET_RETRACTION RETRACT_LENGTH={if not is_nil(filament_retraction_length[current_
 [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
 
 ### help
+
 ### Как обратиться в поддержку к разработчику
 
 0. [Обновить zMod до последней версии](https://github.com/ghzserg/zmod/wiki/Setup#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0)

@@ -117,6 +117,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### END_PRINT
 
 Замена родного конечного g-code
@@ -134,6 +135,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### CANCEL
 
 Отменить печать
@@ -145,6 +147,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### CLEAR_NOZZLE
 
 Очистка сопла о стол как в родной прошивке
@@ -163,6 +166,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### LED_ON
 
 Включить подсветку
@@ -174,6 +178,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### LED_OFF
 
 Выключить подсветку
@@ -185,6 +190,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### LED
 
 Включить подсветку на несколько процентов
@@ -197,6 +203,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### PAUSE
 
 Поставить печать на паузу
@@ -208,6 +215,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### RESUME
 
 Восстановить печать после паузы
@@ -219,6 +227,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### PLAY_MIDI
 
 Проиграть MIDI файл
@@ -231,6 +240,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### REBOOT
 
 Перезагрузить принтер
@@ -242,6 +252,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### CLOSE_DIALOGS
 
 Вызывает медленное закрытие диалогов с родного экрана. Используется для закрытия окна по окончанию печати или при отмене печати.
@@ -259,6 +270,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### FAST_CLOSE_DIALOGS
 
 Вызывает быстрое закрытие диалогов с родного экрана. Используется для закрытия окна по окончанию печати или при отмене печати.
@@ -278,6 +290,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### NEW_SAVE_CONFIG
 
 Вызывает `SAVE_CONFIG` с родного экрана. Можно использовать для перезагрузки клиппера без зависания родного экрана.
@@ -295,6 +308,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### LEVELING_PRINT_FILE
 
 Печать файла с построением карты стола с родного экрана.
@@ -311,6 +325,7 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 </div>
 
 ---
+
 ### SHUTDOWN
 
 Выключить принтер

@@ -47,6 +47,7 @@ D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiser
 
 
 ## Telegram Bot
+
 ### Описание
 Суть:
 У нас очень медленное  железо и очень мало памяти. Поэтому на железе запускать moonraker-telegram-bot нет смысла. 
@@ -80,6 +81,7 @@ D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiser
 </div>
 
 ---
+
 ### Регистрация бота
 
 Как зарегистрировать свой бот
@@ -96,7 +98,9 @@ D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiser
 </div>
 
 ---
+
 ### Развертывание сервера
+
 #### Установка телеграмм бота одной командой на Debian
 
 Установка телеграмм бота [одной командой](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/telegram.sh) на Debian:
@@ -128,6 +132,7 @@ apt update && apt install wget -y
 </div>
 
 ---
+
 #### Установка телеграмм бота по шагам
 Берете файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml) из `mod/telegram/` c принтера.
 
@@ -176,6 +181,7 @@ usermod -a -G docker tbot
 </div>
 
 ---
+
 #### Добавление ssh ключей
 1. Заходим под пользователем `tbot`
    ```bash
@@ -197,6 +203,7 @@ usermod -a -G docker tbot
 </div>
 
 ---
+
 #### Запуск ZSSH на принтере
 После этого запускаете на принтере [ZSSH_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zssh_on) c необходимыми параметрами.
 
@@ -270,6 +277,7 @@ sync_rate: 5
 </div>
 
 ---
+
 #### Установка и настройка для armbian (от noyhay)
 Скачиваем Debian Minimal/IOT images with Armbian с сайта [https://www.armbian.com/download/](https://www.armbian.com/download/)
 
