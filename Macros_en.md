@@ -10,6 +10,9 @@ It can be called from:
 
 > [!NOTE]
 > *Default values are shown in parentheses.*
+
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ---
 <p align="center"><strong>🔷 Here is an overwiev table of the different areas and their macros 🔷</strong></p>
 

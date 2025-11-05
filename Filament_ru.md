@@ -20,6 +20,9 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 > [!NOTE]
 > *Значение указанное в скобках - это значение по умолчанию*
+
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ---
 
 <table style="width: 100%; table-layout: fixed;" align="center">

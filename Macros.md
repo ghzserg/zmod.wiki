@@ -10,6 +10,9 @@
 
 > [!NOTE]
 > *Значение указанное в скобках - это значение по умолчанию*
+
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ---
 <p align="center"><strong>🔷 Обзорная таблица макросов 🔷</strong></p>
 

@@ -10,6 +10,8 @@
 - [Using a Stable Release Branch](#using-a-stable-release-branch)
 - [Boot Recovery](#boot-recovery)
 
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ---
 
 ## Restoring Printer to Factory Settings (Required for Mod Installation)

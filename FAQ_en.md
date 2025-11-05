@@ -35,6 +35,8 @@
 >
 > Decided you're ready to move forward - proceed by reading the documentation.
 
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ---
 
 ### How is ZMOD different from KlipperMod/native firmware?

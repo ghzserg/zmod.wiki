@@ -18,6 +18,8 @@ es, and advanced printing features
 
 ---
 
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ## **1. Key Features**
 
 Differences from AD5M:

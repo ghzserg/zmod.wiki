@@ -20,6 +20,10 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 
 > [!NOTE]
 > *The value in parentheses is the default value*
+
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
+
 ---
 
 <table style="width: 100%; table-layout: fixed;" align="center">

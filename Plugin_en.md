@@ -10,6 +10,8 @@ Plugins included with zMod:
 
 ---
 
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ## Plugin Management
 
 **Enable plugin:**

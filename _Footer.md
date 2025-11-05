@@ -1,3 +1,5 @@
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 - [Главная страница](https://github.com/ghzserg/zmod) | [Home Page](https://github.com/ghzserg/zmod/blob/main/README.en.md)
 - [История версий](https://github.com/ghzserg/zmod/wiki/Changelog) | [Version History](https://github.com/ghzserg/zmod/wiki/Changelog_en)
 - [Часто задаваемые вопросы](https://github.com/ghzserg/zmod/wiki/FAQ) | [Frequently Asked Questions](https://github.com/ghzserg/zmod/wiki/FAQ_en)

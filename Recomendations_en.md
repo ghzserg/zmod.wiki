@@ -12,6 +12,8 @@
   - [Verify Stock OS File Integrity](#verify-stock-os-file-integrity)
   - [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection)
 
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ---
 
 ## Recommendations to Improve Printer Stability

@@ -1,5 +1,7 @@
 # Support Development
 
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 Since people have been asking, I accept donations but please remember that I work on zMod for fun and not for the money. I will not accept donations to work on specific bugs or features.
 
 Поскольку люди просили, я принимаю пожертвования, но, пожалуйста, помните, что я работаю над zMod ради удовольствия, а не ради денег. Я не буду принимать пожертвования для работы над конкретными ошибками или функциями.

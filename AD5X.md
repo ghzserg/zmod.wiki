@@ -18,6 +18,8 @@
 
 ---
 
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 ## **1. Важные особенности AD5X**
 
 Отличия от AD5M:

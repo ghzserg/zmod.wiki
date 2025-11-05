@@ -1,3 +1,5 @@
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
 **English**
  * [Home](https://github.com/ghzserg/zmod/wiki/Home)
  * [Install](https://github.com/ghzserg/zmod/wiki/Setup_en)
