@@ -23,6 +23,7 @@
       - [AD5X Specifics](#ad5x-specifics)
          - [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
       - [How to Contact Support](#how-to-contact-support)
+      - [How to change the boot logo](#how-to-change-the-boot-logo)
 
 ## Frequently Asked Questions
 
@@ -458,3 +459,16 @@ No - all settings are saved
 6. Run [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Zmod_en#tar_config) to save logs.
 7. Submit the issue with `config.tar` and description.
 8. [Open a GitHub issue](https://github.com/ghzserg/zmod/issues).
+
+### How to change the boot logo
+
+The logo is located in the folder ```mod_data/logo```.
+
+Logo requirements:
+- Size: 800×480, 24-bit color depth  
+- AD5M: BMP format. File name: ```bootlogo.bmp```  
+- AD5X: JPG format. File name: ```logo.jpeg```
+
+Upload your logo to the folder ```mod_data/logo```.
+
+Reboot the printer twice.
