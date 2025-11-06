@@ -577,8 +577,6 @@ Then disable Wi-Fi on the native screen.
 
 ##### FIX_E0011
 
-**This is an experimental parameter**
-
 Common causes of E0011 error:
 - Host did not respond within the allotted time (0.025 sec)
 - MCU did not respond within the allotted time (0.025 sec)
@@ -595,7 +593,7 @@ Specific causes:
 
 Fix E0011 and `Communication timeout during homing` errors. Changing this parameter will reboot the printer. 0-no, 1-yes (0):
 - 0 - keep the stock parameter (0.025)
-- 1 - set the parameter to 0.05
+- 1 - set the parameter to 0.1
 
 Example: `SAVE_ZMOD_DATA FIX_E0011=1`
 
@@ -603,13 +601,15 @@ The `Communication timeout during homing` error may occur due to high communicat
 
 `TRSYNC_TIMEOUT` is a Klipper parameter (default: 0.025 sec) that compensates for system delays.
 
-Stock file `/opt/klipper/klippy/mcu.py` sets `TRSYNC_TIMEOUT = 0.025`. The patch changes it to `TRSYNC_TIMEOUT = 0.05`.
+Stock file `/opt/klipper/klippy/mcu.py` sets `TRSYNC_TIMEOUT = 0.025`. The patch changes it to `TRSYNC_TIMEOUT = 0.1`.
 
 **How to fix on stock firmware:**
 - Format a USB drive as FAT32.
 - Save the `flashforge_init.sh` file to the USB:
-  - [Fix parameter](https://github.com/ghzserg/zmod/blob/main/Native_firmware/e0011/fix/flashforge_init.sh)
-  - [Restore stock parameter](https://github.com/ghzserg/zmod/blob/main/Native_firmware/e0011/orig/flashforge_init.sh)
+  - [Fix parameter Adventurer5M](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-e0011-on.tgz)
+  - [Restore stock parameter Adventurer5M](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-e0011-on.tgz)
+  - [Fix parameter Adventurer5MPro](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-e0011-on.tgz)
+  - [Restore stock parameter Adventurer5MPro](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-e0011-on.tgz)
 - Power off the printer.
 - Insert the USB into the printer.
 - Power on the printer (it will beep loudly).
@@ -621,7 +621,7 @@ Stock file `/opt/klipper/klippy/mcu.py` sets `TRSYNC_TIMEOUT = 0.025`. The patch
 - Install [root](https://github.com/ghzserg/zmod/tree/main/Native_firmware/root).
 - Use [WinSCP](https://winscp.net/eng/download.php) to SSH into the printer.
 - Edit `/opt/klipper/klippy/mcu.py`.
-- Locate `TRSYNC_TIMEOUT = 0.025` and change it to `TRSYNC_TIMEOUT = 0.05`.
+- Locate `TRSYNC_TIMEOUT = 0.025` and change it to `TRSYNC_TIMEOUT = 0.1`.
 - Save the file and reboot the printer.
 
 <div align="center">
@@ -645,8 +645,8 @@ Example: `SAVE_ZMOD_DATA FIX_E0017=1`
 **How to fix on stock firmware:**
 - Format a USB drive as FAT32.
 - Save the appropriate file to the USB:
-  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M
-  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
+  - [Adventurer5M-e0017-4.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-e0017-4.tgz) for FlashForge 5M
+  - [Adventurer5MPro-e0017-4.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
 - Power off the printer.
 - Insert the USB into the printer.
 - Power on the printer (it will beep loudly).

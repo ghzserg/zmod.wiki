@@ -444,7 +444,7 @@ Occurs due to high latency between host and MCUs. Round-trip time should consist
 
 **TRSYNC_TIMEOUT** (Klipper parameter):
 - Stock value: `0.025` sec (file: `/opt/klipper/klippy/mcu.py`)
-- Patched value: `0.05` sec
+- Patched value: `0.1` sec
 
 **Stock firmware fix:**
 1. Format USB as FAT32.
@@ -463,7 +463,7 @@ Occurs due to high latency between host and MCUs. Round-trip time should consist
 2. Connect via [WinSCP](https://winscp.net/eng/download.php) over SSH.
 3. Edit `/opt/klipper/klippy/mcu.py`.
 4. Find line: `TRSYNC_TIMEOUT = 0.025`.
-5. Replace with: `TRSYNC_TIMEOUT = 0.05`.
+5. Replace with: `TRSYNC_TIMEOUT = 0.1`.
 6. Save file.
 7. Reboot printer.
 
@@ -483,8 +483,8 @@ Example: `SAVE_ZMOD_DATA FIX_E0017=1`
 **Stock firmware fix:**
 - Format USB as FAT32
 - Save to USB flash:
-  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M
-  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
+  - [Adventurer5M-e0017-4.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-e0017-4.tgz) for FlashForge 5M
+  - [Adventurer5MPro-e0017-4.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
 - Power off printer
 - Insert USB into printer
 - Power on printer

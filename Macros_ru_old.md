@@ -726,7 +726,7 @@ square_corner_velocity: 9
 Исправить ошибку E0011, а также `Communication timeout during homing`, при изменении параметра принтер перезагрузится. 0-нет, 1-да (0)
 
 - 0 оставляет параметр как в стоке 0.025
-- 1 ставит параметр в 0.05
+- 1 ставит параметр в 0.1
 
 Пример: `SAVE_ZMOD_DATA FIX_E0011=1`
 
@@ -734,7 +734,7 @@ square_corner_velocity: 9
 
 `TRSYNC_TIMEOUT` — это параметр в Klipper, который по умолчанию имеет значение 0.025 секунды. Он позволяет компенсировать задержки в работе системы.
 
-В файле `/opt/klipper/klippy/mcu.py` в стоке параметр `TRSYNC_TIMEOUT = 0.025`, патч меняет значение `TRSYNC_TIMEOUT = 0.05`
+В файле `/opt/klipper/klippy/mcu.py` в стоке параметр `TRSYNC_TIMEOUT = 0.025`, патч меняет значение `TRSYNC_TIMEOUT = 0.1`
 
 Как исправить на стоке:
 - Отформатируйте USB в FAT32
@@ -753,7 +753,7 @@ square_corner_velocity: 9
 - Поставить [root](https://github.com/ghzserg/zmod/tree/main/Native_firmware/root)
 - Зайти через [winscp](https://winscp.net/eng/download.php) по ssh и отредактировать файл `/opt/klipper/klippy/mcu.py` 
 - Найти в файле строчку `TRSYNC_TIMEOUT = 0.025`
-- Заменить ее на `TRSYNC_TIMEOUT = 0.05`
+- Заменить ее на `TRSYNC_TIMEOUT = 0.1`
 - Сохранить файл на принтере
 - Перезагрузить принтер
 
@@ -771,8 +771,8 @@ square_corner_velocity: 9
 Как исправить на стоке:
 - Отформатируйте USB в FAT32
 - Сохраните на usb flash файл:
-  - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5M-e0017-4.tgz) для FlashForge 5M
-  - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5MPro-e0017-4.tgz) для FlashForge 5M Pro
+  - [Adventurer5M-e0017-4.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-e0017-4.tgz) для FlashForge 5M
+  - [Adventurer5MPro-e0017-4.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-e0017-4.tgz) для FlashForge 5M Pro
 - Выключите принтер
 - Вставьте usb flash в принтер
 - Включите принтер
@@ -792,8 +792,8 @@ square_corner_velocity: 9
 How to fix E0017 on FlashForge 5M:
 - Format USB to FAT32
 - Save the file to usb flash:
- - [Adventurer5M-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5M-e0017-4.tgz) for FlashForge 5M
- - [Adventurer5MPro-e0017-4.tgz](https://raw.githubusercontent.com/ghzserg/zmod/refs/heads/main/Native_firmware/e0017/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
+ - [Adventurer5M-e0017-4.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-e0017-4.tgz) for FlashForge 5M
+ - [Adventurer5MPro-e0017-4.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-e0017-4.tgz) for FlashForge 5M Pro
 - Turn off the printer - Insert the USB flash drive into the printer
 - Turn on the printer
 - The printer will beep loudly.
