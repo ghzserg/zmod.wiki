@@ -214,13 +214,15 @@ chmod +x zfs.sh
 
 =========================================
 1. На машине с Windows, где установлен слайсер.
-  а) Копируем из папки "mod" с принтера файл "addMD5.bat" в удобной место или качаем https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat
+  а) Копируем из папки "mod" с принтера файл "addMD5.bat" в удобной место или качаем
+        https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat
+        https://github.com/ghzserg/zmod/releases/download/R/addMD5.sh
   б) Добавляем в слайсер скрипт из пункта 1.а, 
-     заменяя "disk:\patch\to\file\" на свой путь к данному скрипту: 
-    - для OrcaSlicer 
+     заменяя "disk:\patch\to\file\" на свой путь к данному скрипту:
+    - для OrcaSlicer
       "Процесс"->"Прочее"->"Скрипты постобработки" 
     - для SuperSlicer и PrusaSlicer
-      "Настройки печати"->"Выходные параметры"->"Скрипты постобработки" 
+      "Настройки печати"->"Выходные параметры"->"Скрипты постобработки"
     disk:\patch\to\file\addMD5.bat;
   в) Добавляем в слайсер макрос
     - для OrcaSlicer 
