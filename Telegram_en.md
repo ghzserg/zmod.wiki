@@ -102,7 +102,7 @@ Install the Telegram bot with [one command](https://github.com/ghzserg/zmod_ff5m
 
 Execute as the `root` user:
 ```bash
-bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.5/telegram/telegram.sh)
+bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.6/telegram/telegram.sh)
 ```
 
 If `wget` is not installed:
@@ -297,7 +297,7 @@ sudo apt install -y apparmor apparmor-utils
 
 Install Telegram bot:
 ```
-bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.5/telegram/telegram.sh)
+bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.6/telegram/telegram.sh)
 ```
 
 Add SSH keys:

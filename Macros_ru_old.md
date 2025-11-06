@@ -1197,7 +1197,7 @@ SSH запускается через 3 минуты  после  старта  
 
 Выполнять под пользователем `root`
 ```
-bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.5/telegram/telegram.sh)
+bash <(wget --cache=off -q -O - https://github.com/ghzserg/zmod_ff5m/raw/refs/heads/1.6/telegram/telegram.sh)
 ```
 
 Если у вас нет wget
