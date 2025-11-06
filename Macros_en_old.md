@@ -334,7 +334,7 @@ Probes the bed to verify the loaded mesh matches the physical setup. Triggers a 
 Validate file integrity using MD5 checksums. Corrupted files are deleted.
 - `0` = Disabled
 - `1` = Enabled (default)
-*Add [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.bat) (Windows) or [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.sh) (Linux) to post-processing scripts in your slicer.*
+*Add [addMD5.bat](https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat) (Windows) or [addMD5.sh](https://github.com/ghzserg/zmod/releases/download/R/addMD5.sh) (Linux) to post-processing scripts in your slicer.*
 **Example:** `SAVE_ZMOD_DATA FORCE_MD5=1`
 
 #### DISABLE_SKEW_CORRECT

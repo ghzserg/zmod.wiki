@@ -302,7 +302,7 @@ Example: `SAVE_ZMOD_DATA MESH_TEST=0`
 
 Verify file MD5 hash and delete on mismatch: 0 (disable), 1 (enable) (1).
 
-*Use [addMD5.bat](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.bat) or [addMD5.sh](https://github.com/ghzserg/zmod_ff5m/blob/1.6/addMD5.sh) (Linux/Mac) in post-processing scripts. Add to Orca: Process Profile -> Other -> Post-Processing Scripts.*
+*Use [addMD5.bat](https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat) or [addMD5.sh](https://github.com/ghzserg/zmod/releases/download/R/addMD5.sh) (Linux/Mac) in post-processing scripts. Add to Orca: Process Profile -> Other -> Post-Processing Scripts.*
 
 Example: `SAVE_ZMOD_DATA FORCE_MD5=1`
 
