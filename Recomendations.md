@@ -87,6 +87,8 @@
 
 *хомячёк*
 
+<img width="472" height="549" alt="image" src="https://github.com/user-attachments/assets/b330fa6f-fffd-4b0d-95b0-4e879eabd0d3" />
+
 ### Отправляйте файлы на  печать через "Octo/Klipper".
 
 Родной протокол FF периодически передает битые файлы, а также не генерирует картинки и метаданные для Телеграм бота.
