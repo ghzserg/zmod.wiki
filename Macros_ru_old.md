@@ -3,7 +3,7 @@
 
 Он может вызываться:
 - Из файла GCODE
-- Из консоли Fluidd/Mainsaill (нажать английскую букву `C` в fluidd)
+- Из консоли Fluidd/Mainsail (нажать английскую букву `C` в fluidd)
 
 *Значение указанное  в скобках - это значение по умолчанию*
 
@@ -1038,11 +1038,11 @@ chmod +x zfs.sh
 
 ### STOP_ZMOD
 
-Выгрузить из памяти moonraker и fluidd/mainsaill. Телеграм бот тоже  перестанет работать
+Выгрузить из памяти moonraker и fluidd/Mainsail. Телеграм бот тоже  перестанет работать
 
 ### START_ZMOD
 
-Включить обратно moonraker и fluidd/mainsaill после STOP_ZMOD.
+Включить обратно moonraker и fluidd/Mainsail после STOP_ZMOD.
 
 ### CHECK_MD5
 

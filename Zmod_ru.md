@@ -6,7 +6,7 @@
 
 Он может вызываться:
 - Из файла GCODE
-- Из консоли Fluidd/Mainsaill (нажать английскую букву `C` в fluidd)
+- Из консоли Fluidd/Mainsail (нажать английскую букву `C` в fluidd)
 
 > [!NOTE]
 > *Значение указанное в скобках - это значение по умолчанию*
@@ -188,7 +188,7 @@
 
 ### STOP_ZMOD
 
-Выгрузить из памяти moonraker и fluidd/mainsaill. Телеграм бот тоже  перестанет работать
+Выгрузить из памяти moonraker и fluidd/Mainsail. Телеграм бот тоже  перестанет работать
 
 <div align="center">
 
@@ -200,7 +200,7 @@
 
 ### START_ZMOD
 
-Включить обратно moonraker и fluidd/mainsaill после STOP_ZMOD.
+Включить обратно moonraker и fluidd/Mainsail после STOP_ZMOD.
 
 <div align="center">
 

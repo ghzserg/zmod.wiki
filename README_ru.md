@@ -52,7 +52,7 @@ MD5:
 ## Плагины
 zMod поддерживает [Плагины](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_ru.md)
 
-## Поддержка Moonraker и Fluidd/Mainsaill/GuppyScreen на родном Клиппере
+## Поддержка Moonraker и Fluidd/Mainsail/GuppyScreen на родном Клиппере
 Поддерживаемые функции:
 1. Klipper 13 начиная с версии 1.6.0. [UPDATE_MCU](https://github.com/ghzserg/zmod/wiki/System_en#update_mcu)
 2. Поддержка [следующих языков](https://github.com/ghzserg/zmod/wiki/Global_ru#lang): Английский, Немецкий, Французский, Итальянский, Испанский, Китайский, Японский, Корейский, Португальский, Русский, Чешский
