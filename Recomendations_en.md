@@ -91,6 +91,8 @@ C:\path\to\addMD5.bat;
 
 [Details](https://github.com/ghzserg/zmod/wiki/System_en#check_md5)
 
+<img width="472" height="549" alt="image" src="https://github.com/user-attachments/assets/b330fa6f-fffd-4b0d-95b0-4e879eabd0d3" />
+
 *hamster*
 
 ---
