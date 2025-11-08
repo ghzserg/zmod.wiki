@@ -157,6 +157,10 @@ Set system date and time.
 
 Switch between Fluidd and Mainsail web interfaces.
 
+After running the macro:
+- Press Ctrl + F5 or Ctrl + Shift + R or Option + Command + E
+- If you have a problem in Orca, press Ctrl + F5 or Ctrl + Shift + R or Option + Command + E
+
 If using Mainsail, specify only these thumbnail sizes: ```140x110/PNG, 64x64/PNG```
 
 In Orca, `Printer Profile` -> `General Information` -> `Advanced` -> `G-Code Thumbnails`
