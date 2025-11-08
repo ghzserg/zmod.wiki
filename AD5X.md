@@ -46,13 +46,19 @@
 
 ## **3. Как пользоваться меню выбора цвета (макрос `COLOR`) AD5X**
 
-![Первое меню](https://github.com/user-attachments/assets/cd03b450-d653-4481-a507-60778a513175)
+<img width="563" height="550" alt="image" src="https://github.com/user-attachments/assets/cc0c951f-48c1-469d-8940-90832ad1d3f5" />
+
+<img width="800" height="480" alt="color" src="https://github.com/user-attachments/assets/4145baef-a695-49e6-a914-c12dd3f6b8a4" />
 
 *   `Extruder: 4 (PLA/Orange)` – Это значит, что сейчас в принтер заправлен оранжевый пластик PLA из катушки номер 4.
 *   `IFS: True` – Система автоматической подачи филамента работает.
 
 **Теперь выберите катушку, с которой хотите работать (например, катушка 2):**
-![Меню катушки](https://github.com/user-attachments/assets/98434ab2-872a-435d-9c1b-05e40ba980c5)
+
+<img width="568" height="455" alt="image" src="https://github.com/user-attachments/assets/f7ea3ed0-28a5-48d5-99db-eade0a199e99" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/c42cbefa-a29c-4df0-a62a-d99842c13961" />
+
 
 Можно сделать четыре действия:
 1.  **Изменить цвет** катушки.
@@ -63,16 +69,24 @@
 **Как поменять цвет:**
 1.  Нажмите «Изменить цвет».
 2.  **Выберите цвет из списка.** Так принтер и родной экран поймут вас лучше всего.
-![Выбор цвета](https://github.com/user-attachments/assets/6d37aeab-4702-4ba8-ac38-915ac4655e6b)
+<img width="561" height="823" alt="image" src="https://github.com/user-attachments/assets/8dbff228-dfc0-4705-92f9-d94df80b7a4e" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/f51f91a2-4131-4ba3-a8a0-3b9519f61f6d" />
+
 3.  После выбора вы вернетесь назад, и цвет катушки в списке **должен поменяться**.
-![Результат](https://github.com/user-attachments/assets/10d1180d-166d-44c6-9ade-65f14fcbcdb0)
+<img width="556" height="545" alt="image" src="https://github.com/user-attachments/assets/f32a9239-44c6-449d-bbf7-5f453f149ef7" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/4fa7bb58-ee03-4613-ba06-a5af9b2ddfa6" />
 
 **Если цвет не поменялся:** закройте окно крестиком и запустите макрос `COLOR` снова. Иногда экран не успевает обновиться.
 
 **Как поменять тип:**
 1.  Нажмите «Изменить тип».
 2.  **Выберите тип из списка.**
-<img width="558" height="654" alt="{D1687220-1D28-4A57-93E6-399576B6FA93}" src="https://github.com/user-attachments/assets/3343e50c-893c-4b0c-8975-d1bc2c1fb5c2" />
+
+<img width="562" height="710" alt="image" src="https://github.com/user-attachments/assets/baf7b807-c4f5-4ab4-8bfd-2fc43bb448cd" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/2d7b4f12-a8f1-4c99-a555-7c422bd5ffe4" />
 
 **Если тип не поменялся:** закройте окно крестиком и запустите макрос `COLOR` снова. Иногда экран не успевает обновиться.
 
@@ -94,9 +108,14 @@
 
 **Если нужно поменять катушку для цвета прямо во время печати:**
 *   Просто **нажмите на нужный T** (например, T1) и выберите другую катушку из списка.
-![Смена катушки](https://github.com/user-attachments/assets/e87ac8ae-3c04-459d-a586-6c22aea44349)
+<img width="561" height="552" alt="image" src="https://github.com/user-attachments/assets/66215570-9ec7-44df-a79a-42c60452470e" />
 
-Конечно, вот простой и понятный вариант:
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/e8682450-3ee8-43be-ada5-438bcab64b65" />
+
+<img width="553" height="550" alt="image" src="https://github.com/user-attachments/assets/4d831fdb-6ff5-4a0d-ac9e-10154d1c7956" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/a87d6115-87e4-4cb1-af3e-b194edefb42b" />
+
 
 ## **5. Как вручную указать принтеру, какая катушка сейчас заправлена AD5X**
 
