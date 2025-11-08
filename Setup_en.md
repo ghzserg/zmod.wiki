@@ -129,6 +129,8 @@ After installation:
 
 **Recommended method:** Use the `REMOVE_ZMOD` macro. Use USB removal only if macros are unavailable.
 
+Important! If you're using Klipper 13, you need to calibrate ```UPDATE_MCU```. This will prevent the MCU and Klipper from being different versions.
+
 **USB Removal:**
 1. Format a USB drive to FAT/FAT16/FAT32.
 2. Copy [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/Native_firmware/rem_zmod/flashforge_init.sh) to the USB root.
