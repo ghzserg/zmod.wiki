@@ -96,16 +96,16 @@ You can perform four actions:
 ## **4. Print Menu (Macro `PRINT`)**
 
 This window opens **automatically** when you start printing.
-<img width="561" height="552" alt="image" src="https://github.com/user-attachments/assets/0501d743-f463-4749-88ce-61d532b378e3" />
+<img width="567" height="564" alt="image" src="https://github.com/user-attachments/assets/a046c089-22d3-474e-89b6-89815412d068" />
 
-<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/e8682450-3ee8-43be-ada5-438bcab64b65" />
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/f1ad0f49-e2bd-43c8-9301-7c58b9c05c22" />
 
 **How to interpret the display:**
 *   `Cube.gcode` – The name of the file being printed.
 *   `T0` – The first color in the file. Printed using **spool №4** (orange PLA).
 *   `T1` – The second color. Printed using **spool №3** (black PLA).
 *   `T2` – The third color. Printed using **spool №2** (green PLA).
-*   `T3` – The fourth color. Also printed using **spool №2** (black PLA).
+*   `T3` – The fourth color. Also printed using **spool №2** (green PLA).
 
 **To change the spool for a color during printing:**
 *   Simply **click the target T** (e.g., T1) and select another spool from the list.
