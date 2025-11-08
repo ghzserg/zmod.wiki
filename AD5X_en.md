@@ -236,6 +236,8 @@ Where NEWTYPE is replaced with the desired filament type (e.g., HIPS), and the n
 
 ## 8. Fixing Trash Bin and Filament Cutting Knife Operation
 
+[Alternative version of the instructions](https://github.com/ghzserg/zmod/wiki/Setup_en#ad5x-warning)
+
 Different AD5X printers may have different coordinates for the trash bin and knife. Sometimes the difference can reach up to 4 mm.
 
 Because of this:
@@ -272,6 +274,8 @@ Replace **only** these values:
 
 ### Trash Bin Calibration
 
+[Alternative version of the instructions](https://github.com/ghzserg/zmod/wiki/Setup_en#ad5x-warning)
+
 1. Enter the command `_GOTO_TRASH` — the printer head will move to the trash bin.
 2. If the bin doesn't close, use the screen (or programs like Fluidd, Mainsail, GuppyScreen, etc.) to carefully move the head until the bin closes. You can use GCODE: ```G1 Y230.2```
 3. Check what **Y** coordinate you now have.
@@ -287,6 +291,8 @@ Write this number to the file `/rw/Adventurer5M.json`. The bin is calibrated.
 ---
 
 ### Knife Calibration
+
+[Alternative version of the instructions](https://github.com/ghzserg/zmod/wiki/Setup_en#ad5x-warning)
 
 1. Enter the command `_REZGEM_PRUTOK` — the head will move to the knife.
 2. Using the screen, move the head until the knife activates. You can use GCODE: ```G1 Y-7.7``` ```G1 X-1.7```
