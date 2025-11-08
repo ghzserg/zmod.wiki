@@ -47,13 +47,18 @@ The printer has 4 spools (№1, №2, №3, №4). Only spools №1 and №3 are
 
 ## **3. How to Use the Color Selection Menu (Macro `COLOR`)**
 
-![First Menu](https://github.com/user-attachments/assets/cd03b450-d653-4481-a507-60778a513175)
+<img width="563" height="550" alt="image" src="https://github.com/user-attachments/assets/cc0c951f-48c1-469d-8940-90832ad1d3f5" />
+
+<img width="800" height="480" alt="color" src="https://github.com/user-attachments/assets/4145baef-a695-49e6-a914-c12dd3f6b8a4" />
 
 *   `Extruder: 4 (PLA/Orange)` – This means the printer is currently loaded with orange PLA filament from spool №4.
 *   `IFS: True` – The automatic filament feeding system is active.
 
 **Now select the spool you want to work with (e.g., spool 2):**
-![Spool Menu](https://github.com/user-attachments/assets/98434ab2-872a-435d-9c1b-05e40ba980c5)
+
+<img width="568" height="455" alt="image" src="https://github.com/user-attachments/assets/f7ea3ed0-28a5-48d5-99db-eade0a199e99" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/c42cbefa-a29c-4df0-a62a-d99842c13961" />
 
 You can perform four actions:
 1.  **Change the color** of the spool.
@@ -64,16 +69,23 @@ You can perform four actions:
 **How to change color:**
 1.  Click "Change Color".
 2.  **Select a color from the list.** This ensures the printer and native screen understand your selection.
-![Color Selection](https://github.com/user-attachments/assets/6d37aeab-4702-4ba8-ac38-915ac4655e6b)
+<img width="561" height="823" alt="image" src="https://github.com/user-attachments/assets/8dbff228-dfc0-4705-92f9-d94df80b7a4e" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/f51f91a2-4131-4ba3-a8a0-3b9519f61f6d" />
+
 3.  After selection, you’ll return to the menu, and the spool’s color **should update**.
-![Result](https://github.com/user-attachments/assets/10d1180d-166d-44c6-9ade-65f14fcbcdb0)
+<img width="556" height="545" alt="image" src="https://github.com/user-attachments/assets/f32a9239-44c6-449d-bbf7-5f453f149ef7" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/4fa7bb58-ee03-4613-ba06-a5af9b2ddfa6" />
 
 **If the color doesn’t change:** Close the window with the "X" button and restart the `COLOR` macro. Sometimes the screen doesn’t refresh immediately.
 
 **How to change material type:**
 1.  Click "Change Type".
 2.  **Select a material type from the list.**
-<img width="558" height="654" alt="Material Type Selection" src="https://github.com/user-attachments/assets/3343e50c-893c-4b0c-8975-d1bc2c1fb5c2" />
+<img width="562" height="710" alt="image" src="https://github.com/user-attachments/assets/baf7b807-c4f5-4ab4-8bfd-2fc43bb448cd" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/2d7b4f12-a8f1-4c99-a555-7c422bd5ffe4" />
 
 **If the type doesn’t change:** Close the window with the "X" button and restart the `COLOR` macro. Sometimes the screen doesn’t refresh immediately.
 
@@ -95,7 +107,13 @@ This window opens **automatically** when you start printing.
 
 **To change the spool for a color during printing:**
 *   Simply **click the target T** (e.g., T1) and select another spool from the list.
-![Spool Change](https://github.com/user-attachments/assets/e87ac8ae-3c04-459d-a586-6c22aea44349)
+<img width="561" height="552" alt="image" src="https://github.com/user-attachments/assets/0501d743-f463-4749-88ce-61d532b378e3" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/e8682450-3ee8-43be-ada5-438bcab64b65" />
+
+<img width="553" height="550" alt="image" src="https://github.com/user-attachments/assets/4d831fdb-6ff5-4a0d-ac9e-10154d1c7956" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/a87d6115-87e4-4cb1-af3e-b194edefb42b" />
 
 ---
 
