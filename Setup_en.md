@@ -44,16 +44,29 @@
 5. Insert the USB drive.
 6. Power on the printer.
 7. Wait for the mod installation to complete.
+
+   <img width="800" height="480" alt="install" src="https://github.com/user-attachments/assets/9d6b9ad7-e9ec-4bc2-bd8f-54c945b5add5" />
+   
+   <img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/19d66329-72f9-4e92-aba6-35b7820ce9a0" />
 8. Remove the USB drive.
-9. Power cycle the printer.
+9. Power the printer.
 10. **Open the printer's IP address in the browser**
+    <img width="800" height="480" alt="main" src="https://github.com/user-attachments/assets/a0466fa8-03e8-458d-8cc5-c1efb8f565ac" />
+    <img width="800" height="480" alt="ip" src="https://github.com/user-attachments/assets/1d7dd5fa-86f4-4b1a-bd42-364619b20229" />
 11. Go to Fluidd/Mainsail → Settings → Software Update. Click Check Updates and install the latest ZMOD updates.
+    <img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
+12. Translate the mod into your language. In the console, type ```LANG LANG=es``` 
+    <img width="881" height="502" alt="image" src="https://github.com/user-attachments/assets/cf3f797d-80e0-4864-85b4-cd28886590f4" />
+13. Activate [plugin with recommendations](https://github.com/ghzserg/recommend/blob/main/Readme_ru.md) ```ENABLE_PLUGIN name=recommend``` 
+    <img width="864" height="87" alt="image" src="https://github.com/user-attachments/assets/ca96c67f-cc58-4655-8fdf-9554d1a489a3" />
 12. [Send Files via "Octo/Klipper" for Printing](https://github.com/ghzserg/zmod/wiki/Recomendations_en#send-files-via-octoklipper-for-printing)
+    <img width="673" height="467" alt="image" src="https://github.com/user-attachments/assets/70d5da64-0604-44e5-9102-887b758b5cf0" />
+    <img width="473" height="395" alt="image" src="https://github.com/user-attachments/assets/ca4c5330-dc88-4372-a3c8-51527ae76146" />
 13. [Enable MD5 verification](https://github.com/ghzserg/zmod/wiki/Recomendations_en#enable-md5-checksum-control)
-14. Activate the [recommend plugin](https://github.com/ghzserg/recommend/) ```ENABLE_PLUGIN name=recommend```
-15. [Read the recommendations](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
-16. [Read the FAQ](https://github.com/ghzserg/zmod/wiki/FAQ_en)
-<img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
+
+    <img width="307" height="131" alt="image" src="https://github.com/user-attachments/assets/c90c096e-ff42-4479-b094-9d57261e7f36" />
+14. [Read the recommendations](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
+15. [Read the FAQ](https://github.com/ghzserg/zmod/wiki/FAQ_en)
 
 ### AD5X Warning
 
