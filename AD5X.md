@@ -97,7 +97,9 @@
 ## **4. Меню печати (макрос `PRINT`) AD5X**
 
 Это окно открывается **само**, когда вы начинаете печать.
-![Меню печати](https://github.com/user-attachments/assets/21d4d85d-f2d2-4886-a8e3-8c148dbe40de)
+<img width="561" height="552" alt="image" src="https://github.com/user-attachments/assets/66215570-9ec7-44df-a79a-42c60452470e" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/e8682450-3ee8-43be-ada5-438bcab64b65" />
 
 **Как понять, что тут написано:**
 *   `Cube.gcode` – это имя файла, который печатается.
@@ -108,10 +110,6 @@
 
 **Если нужно поменять катушку для цвета прямо во время печати:**
 *   Просто **нажмите на нужный T** (например, T1) и выберите другую катушку из списка.
-<img width="561" height="552" alt="image" src="https://github.com/user-attachments/assets/66215570-9ec7-44df-a79a-42c60452470e" />
-
-<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/e8682450-3ee8-43be-ada5-438bcab64b65" />
-
 <img width="553" height="550" alt="image" src="https://github.com/user-attachments/assets/4d831fdb-6ff5-4a0d-ac9e-10154d1c7956" />
 
 <img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/a87d6115-87e4-4cb1-af3e-b194edefb42b" />
