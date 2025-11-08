@@ -38,6 +38,7 @@
 ## История версий
 
 ### Версия 1.6.x
+* Макрос [SCREEN](https://github.com/ghzserg/zmod/wiki/System_ru#screen) получить снимок экрана принтера
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Добавлен глобальный параметр [REMOVE_FILAMENT](https://github.com/ghzserg/zmod/wiki/Global_ru#remove_filament) - извлечь филамент после печати
 * Добавлен [плагин рекомендуемых настроек](https://github.com/ghzserg/recommend)
 * Добавлен чешский язык

@@ -38,6 +38,9 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#update_mcu">UPDATE_MCU</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#reset_passwd">RESET_PASSWD</a></td>
  </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_ru#screen">SCREEN</a></td>
+ </tr>
 </tbody>
 </table>
 
@@ -302,6 +305,23 @@ Klipper 13 (по умолчанию отключен).
 Время проверки около 10 минут.
 
 Если найдены ошибки - перейдите по [ссылке](https://github.com/ghzserg/zmod/tree/main/stock), там можно скачать не поврежденную копию файла.
+
+---
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Global_ru)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_ru)
+
+</div>
+
+---
+
+### SCREEN
+
+Получить снимок экрана принтера
+
+Снимок будет сохраненн в ```mod_data/screen.jpg```
 
 ---
 <div align="center">

@@ -38,6 +38,9 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#update_mcu">UPDATE_MCU</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#reset_passwd">RESET_PASSWD</a></td>
  </tr>
+ <tr>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/System_en#screen">SCREEN</a></td>
+ </tr>
 </tbody>
 </table>
 
@@ -270,3 +273,20 @@ Checks:
 
 </div>
 
+
+---
+
+### SCREEN
+
+Get a screenshot of the printer
+
+The photo will be saved in ```mod_data/screen.jpg```
+
+---
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Global_ru)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#system)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Zmod_ru)
+
+</div>
