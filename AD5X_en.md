@@ -96,7 +96,9 @@ You can perform four actions:
 ## **4. Print Menu (Macro `PRINT`)**
 
 This window opens **automatically** when you start printing.
-![Print Menu](https://github.com/user-attachments/assets/21d4d85d-f2d2-4886-a8e3-8c148dbe40de)
+<img width="561" height="552" alt="image" src="https://github.com/user-attachments/assets/0501d743-f463-4749-88ce-61d532b378e3" />
+
+<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/e8682450-3ee8-43be-ada5-438bcab64b65" />
 
 **How to interpret the display:**
 *   `Cube.gcode` – The name of the file being printed.
@@ -107,10 +109,6 @@ This window opens **automatically** when you start printing.
 
 **To change the spool for a color during printing:**
 *   Simply **click the target T** (e.g., T1) and select another spool from the list.
-<img width="561" height="552" alt="image" src="https://github.com/user-attachments/assets/0501d743-f463-4749-88ce-61d532b378e3" />
-
-<img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/e8682450-3ee8-43be-ada5-438bcab64b65" />
-
 <img width="553" height="550" alt="image" src="https://github.com/user-attachments/assets/4d831fdb-6ff5-4a0d-ac9e-10154d1c7956" />
 
 <img width="800" height="480" alt="screenshot" src="https://github.com/user-attachments/assets/a87d6115-87e4-4cb1-af3e-b194edefb42b" />
