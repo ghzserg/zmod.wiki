@@ -95,7 +95,7 @@ PID_CALIBRATE HEATER=heater_bed TARGET={temperature}
 Extruder PID calibration.
 Parameters:
 - `TEMPERATURE` — extruder temperature (default: `245`)
-- `COOLER` — fan speed (0-255, default: `255`)
+- `COOLER` — fan speed (0-100, default: `100`)
 
 Calibrate PID at your printing temperature and cooling settings.
 Automatically calls `SAVE_CONFIG` after calibration.
