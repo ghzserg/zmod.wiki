@@ -40,6 +40,40 @@
 
 ---
 
+## Configuration Storage
+Access the **mod_data** folder via Fluidd web interface:
+`Configuration` → `Configuration Files` → `mod_data`
+
+- Custom Klipper settings go into `mod_data/user.cfg`, which can override/supplement `printer_base.cfg` and zMod files.
+- Custom Moonraker settings go into `mod_data/user.moonraker.cfg`.
+- Custom MIDI files are stored in `mod_data/midi/`.
+- Global mod settings are saved via the [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) macro.
+- Shutdown scripts are stored in `mod_data/power_off.sh`.
+- Power on scripts are stored in `mod_data/power_on.sh`.
+
+---
+
+## Known Peculiarities:
+- During actions like `M109` (extruder heating), `M190` (bed heating), PID calibration, or any gcode-pausing task, the stock screen freezes.
+- Restarting Klipper freezes the stock screen (use [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Main_en#new_save_config) for restarts).
+- After canceling a print, press "OK" on the stock screen (use [CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Main_en#close_dialogs) or [FAST_CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Main_en#f
+ast_close_dialogs)).
+- The stock screen always loads the `DEFAULT_MESH` profile when starting a print and deletes the `Default` profile post-print.
+
+---
+
+## Screenless Version Notes:
+- Remove all start gcode and use [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) and [END_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#end_print) macros.
+- Stock camera disabled; use the alternative via [CAMERA_ON](https://github.com/https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on).
+- Manually set [Z_OFFSET] in [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) or use [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Global_en#load_zoffset) to load saved offsets.
+- Bed mesh `auto` loads automatically on startup.
+- FlashForge protocol is unsupported (handled by the screen). Use "Octo/Klipper":
+  - Protocol: `Octo/Klipper`
+  - Hostname: `printer_IP:7125`
+  - URL: `printer_IP`
+
+---
+
 ### How is ZMOD different from KlipperMod/native firmware?
 
 Differences between KlipperMod and ZMOD:
@@ -227,13 +261,7 @@ Documentation is often unread, though 90% of questions are answered here. To ver
 - [Recommendations](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
 - [Setup/Update/Uninstall](https://github.com/ghzserg/zmod/wiki/Setup_en)
 - [Macros](https://github.com/ghzserg/zmod/wiki/Macros_en)
-- [Known Issues](https://github.com/ghzserg/zmod?tab=readme-ov-file#known-issues)
-
----
-
-### Where are settings stored? How to make changes to moonraker/klipper/zmod?
-
-[Configuration Storage](https://github.com/ghzserg/zmod?tab=readme-ov-file#configuration-storage)
+- [Known Issues](#known-issues)
 
 ---
 
@@ -246,7 +274,7 @@ Documentation is often unread, though 90% of questions are answered here. To ver
 
 Without the screen, Z-offset from the screen isn't applied. Use [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) parameters or global settings. [Details](https://github.com/ghzserg/zmod/wiki/FAQ_en#how-does-z-offset-work)
 
-Read [features of screenless operation](https://github.com/ghzserg/zmod?tab=readme-ov-file#screenless-version-features).
+Read [features of screenless operation](#screenless-version-features).
 
 ---
 
@@ -392,7 +420,7 @@ Use `GET_RETRACTION` to view current settings.
 ### After installing ZMOD, my screen is dead and not responding to touches.
 
 - [Install the latest native firmware and ZMOD updates](https://github.com/ghzserg/zmod/wiki/Recomendations_en#install-latest-native-firmware-and-zmod-updates)
-- Read [known issues](https://github.com/ghzserg/zmod?tab=readme-ov-file#known-issues) *bison*
+- Read [known issues](#known-issues) *bison*
 - You might have disabled the screen. Enable it with the [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/System_en#display_on) macro
 
 ---

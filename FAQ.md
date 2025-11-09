@@ -87,6 +87,36 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 - Поддержки Klipper 13
 - Всех функций что перечислены в сравнении с KlipperMod
 
+## Хранение настроек
+Доступ к папке **mod_data** через веб интерфейс fluidd.
+
+`Конфигурация` -> `Файлы конфигурации` -> `mod_data`
+
+- Пользовательские настройки klipper необходимо вносить в файл `mod_data/user.cfg`, настройки записанные в это файл могут заменять/дополнять настройки из `printer_base.cfg` и файлов zMod.
+- Пользовательские настройки moonraker необходимо вносить в файл `mod_data/user.moonraker.cfg`
+- Пользовательские мелодии хранятся в `mod_data/midi/`
+- Глобальные настройки мода хранятся через макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data) *нюхлер*
+- Код исполняемый при выключении принтера хранится тут `mod_data/power_off.sh`
+- Код исполняемый при включении принтера хранится тут `mod_data/power_on.sh`
+
+## Известные особенности:
+- Если принтер выполняет какието действия `M109` (прогрев экструдера), `M190`(прогрев стола), калибровку PID - в общем любое действие, которое заставляет приостановится gcod, то родной экран замирает
+- Если перезапускается klipper, то родной экран замерзает (используйте перезапуск через [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Main_ru#new_save_config))
+- После отмены печати, на родном экране надо нажать кнопку Ок (используйте макрос [CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Main_ru#close_dialogs) или [FAST_CLOSE_DIALOGS](https://github.com/ghzserg
+/zmod/wiki/Main_ru#fast_close_dialogs))
+- Родной экран при загрузке печати всегда грузит профиль `DEFAULT_MESH`, а после окончания печати всегда удаляет профиль `Default`
+
+## Особености версии без родного экрана
+- Необходимо удалить весь стартовый gcode и прописать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print), а в конечный [END_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#end_print)
+- Не работает камера, необходимо запустить альтернативную камеру через макрос [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on)
+- При необходимости, надо вручную прописать параметр `Z_OFFSET` в макросе [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print) или использовать глобальный параметр [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Global_ru#load_zoffset) который загружает Z-offset из глобальных параметров, сохраненных ранее через SET_GCODE_OFFSET. *крот*
+- При включении принтера автоматически загружается карта стола `auto`
+- Не работает отправка через протокол FlashForge, т.к. его обрабатывает экран.
+  Необходимо переключиться на протокол "Octo/Klipper":
+  - Протокол: `Octo/Klipper`
+  - Имя хоста: `IP_принтера:7125`
+  - Url-адрес хоста: `IP_принтера`
+
 ### Я использую вариант с экраном. Отправляю файл на печать, а на экране температура 0 0 и печать не идет.
 
 Добавьте в стартовый код в самое начало 2 строчки
@@ -101,7 +131,7 @@ M104 S[nozzle_temperature_initial_layer]
 ### После установки ZMOD мой экран умер, не реагирует на нажатия.
 
 - [Установите последнее обновление родной прошивки и ZMOD](https://github.com/ghzserg/zmod/wiki/Recomendations#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B8-%D0%B8-zmod)
-- Прочитайте [особенности работы](https://github.com/ghzserg/zmod/blob/main/README_ru.md#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8) *бизон*
+- Прочитайте [особенности работы](#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8) *бизон*
 - Вы могли отключить экран. Включите его макросом [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/System_ru#display_on)
 
 ### Надо ли менять что-то в стартовом коде
@@ -286,8 +316,8 @@ M104 S[nozzle_temperature_initial_layer]
 - [Рекомендации по повышению стабильности работы принтера](https://github.com/ghzserg/zmod/wiki/Recomendations)
 - [Установка/Обновление/Удаление мода](https://github.com/ghzserg/zmod/wiki/Setup)
 - [Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros)
-- [Хранение настроек](https://github.com/ghzserg/zmod/blob/main/README_ru.md#%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA)
-- [Известные особенности](https://github.com/ghzserg/zmod/blob/main/README_ru.md#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+- [Хранение настроек](#%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA)
+- [Известные особенности](#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
 
 ### Чем отличается работа с экраном и без родного экрана
  
@@ -303,21 +333,13 @@ M104 S[nozzle_temperature_initial_layer]
 
 Также, при работе без родного экрана, принтер не выставляет Z-offset записанный на экране, и его необходимо передавать как параметр в [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print) или через глобальные параметры. [Подробнее](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-z-offset)
 
-Прочитайте [особенности работы без родного экрана](https://github.com/ghzserg/zmod/blob/main/README_ru.md#%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B1%D0%B5%D0%B7-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0).
+Прочитайте [особенности работы без родного экрана](#%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-%D0%B1%D0%B5%D0%B7-%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0).
 
 И перейти на протокол Octo/Klipper
 
 ### Я хочу удалить ZMOD - мне придется все перекалибровать?
 
 Нет - все настройки сохраняются
-
-### Где хранятся настройки, как вносить изменения в moonraker/klipper/zmod?
-
-[Хранение настроек](https://github.com/ghzserg/zmod/blob/main/README_ru.md#%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA)
-
-### Известные особенности
-
-[Известные особенности](https://github.com/ghzserg/zmod/blob/main/README_ru.md#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
 
 ### Что такое альтернативная камера?
  
