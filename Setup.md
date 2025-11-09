@@ -137,6 +137,7 @@
 1.  Используйте макрос [PID_TUNE_BED](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_bed)
 
 2.  Его также можно ввести в консоль или вызвать кнопкой в интерфейсе (часто она находится рядом с кнопкой для калибровки экструдера):
+
     <img width="227" height="192" alt="image" src="https://github.com/user-attachments/assets/77dd8332-1912-41df-a94e-469ebfa2f895" />
 
 3.  Команда для стола выглядит еще проще:
