@@ -105,7 +105,7 @@
 
 **Как сделать калибровку?**
 
-1.  Используйте специальную команду (макрос) `PID_TUNE_EXTRUDER`.
+1.  Используйте специальную команду (макрос) [PID_TUNE_EXTRUDER](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_extruder)
 
 2.  Её можно ввести вручную в консоль или нажать на кнопку в интерфейсе, если она у вас есть:
     <img width="283" height="265" alt="image" src="https://github.com/user-attachments/assets/20b8a3c8-4726-44b0-b986-34881d95cb18" />
