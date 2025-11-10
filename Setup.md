@@ -556,6 +556,7 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 **Подробная инструкция по чтению графиков:** [https://github.com/Tombraider2006/klipperFB6/blob/main/accel_graph/readme.md](https://github.com/Tombraider2006/klipperFB6/blob/main/accel_graph/readme.md)
 
 **Вариант 1: Принять автоматическую настройку**
+
 Если вас всё устраивает, просто нажмите кнопку **`SAVE CONFIG & RESTART`** в веб-интерфейсе, и принтер сам запишет рекомендованные параметры.
 
 <img width="324" height="68" alt="image" src="https://github.com/user-attachments/assets/9c76d5f7-0021-4e03-b495-6736f49dc1c9" />
@@ -563,6 +564,7 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 <img width="745" height="389" alt="image" src="https://github.com/user-attachments/assets/b5b55e95-52af-4ee0-b34e-5bc6077d8d10" />
 
 **Вариант 2: Ручная настройка**
+
 В примере выше мне показался лучше шейпер `mzv`, так как он полностью убирает вибрации. Чтобы  его использовать нужно вручную добавить настройки в файл `printer.cfg` (в секцию `[input_shaper]`):
 
 ```ini
