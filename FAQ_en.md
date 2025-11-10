@@ -1,6 +1,18 @@
 # FAQ
 ## Frequently Asked Questions
 
+> [!Note]
+> Installed the mod.
+>
+> Don't want to figure anything out - print as you did before.
+>
+> No need to configure or change anything anywhere.
+>
+> Decided you're ready to move forward - proceed by reading the documentation.
+
+[@zmod_help_bot](http://t.me/zmod_help_bot)
+
+
 | | |
 |--------|--------|
 | [How is ZMOD different from KlipperMod/native firmware?](#how-is-zmod-different-from-klippermodnative-firmware) | [Known Peculiarities](#known-peculiarities) |
@@ -16,17 +28,6 @@
 | [Entware in ZMOD: How to Use It](#entware-in-zmod-how-to-use-it) | [What is Firmware Retraction?](#what-is-firmware-retraction) |
 | [AD5X Specifics](#ad5x-specifics) | [How to Contact Support](#how-to-contact-support) |
 | [How to change the boot logo](#how-to-change-the-boot-logo) | — |
-
-> [!Note]
-> Installed the mod.
->
-> Don't want to figure anything out - print as you did before.
->
-> No need to configure or change anything anywhere.
->
-> Decided you're ready to move forward - proceed by reading the documentation.
-
-[@zmod_help_bot](http://t.me/zmod_help_bot)
 
 ---
 
