@@ -2,7 +2,7 @@
 
 **English**
  * [Home](https://github.com/ghzserg/zmod/wiki/Home)
- * [Install](https://github.com/ghzserg/zmod/wiki/Setup_en)
+ * [Install/Initial calibration](https://github.com/ghzserg/zmod/wiki/Setup_en)
  * [FAQ](https://github.com/ghzserg/zmod/wiki/FAQ_en)
  * [Recommendations](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
  * [Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
@@ -19,7 +19,7 @@
 
 **Русский**
 * [Главная](https://github.com/ghzserg/zmod/wiki/Home_ru)
- * [Установка](https://github.com/ghzserg/zmod/wiki/Setup)
+ * [Установка/Первоначальная калибровка](https://github.com/ghzserg/zmod/wiki/Setup)
  * [FAQ](https://github.com/ghzserg/zmod/wiki/FAQ)
  * [Рекомендации](https://github.com/ghzserg/zmod/wiki/Recomendations)
  * [Плагины](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_ru.md)
