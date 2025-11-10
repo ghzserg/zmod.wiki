@@ -1,5 +1,10 @@
 # Here is the native firmware for AD5M, AD5MPro, AD5X printers
 # Здесь находится родная прошивка для принтеров AD5M, AD5MPro, AD5X
+
+Here is the native firmware for AD5M, AD5MPro, AD5X printers
+
+Здесь находится родная прошивка для принтеров AD5M, AD5MPro, AD5X
+
 https://github.com/ghzserg/zmod/releases/R
 
 ## How to install
