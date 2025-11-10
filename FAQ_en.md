@@ -1,31 +1,21 @@
 # FAQ
-- [FAQ](#faq)
-   - [Frequently Asked Questions](#frequently-asked-questions)
-      - [How is ZMOD different from KlipperMod/native firmware?](#how-is-zmod-different-from-klippermodnative-firmware)
-         - [What's in KlipperMod but not in ZMOD:](#whats-in-klippermod-but-not-in-zmod)
-         - [What's in ZMOD but not in KlipperMod:](#whats-in-zmod-but-not-in-klippermod)
-         - [What's in ZMOD but not in native firmware:](#whats-in-zmod-but-not-in-native-firmware)
-      - [What is a MACRO? How to Run, Download, and Use It](#what-is-a-macro-how-to-run-download-and-use-it)
-      - [I'm using the screen version. I send a file to print, but the screen shows temperature 0 0 and printing doesn't start.](#im-using-the-screen-version-i-send-a-file-to-print-but-the-screen-shows-temperature-0-0-and-printing-doesnt-start)
-      - [Do I need to change anything in the start code?](#do-i-need-to-change-anything-in-the-start-code)
-      - [How does Z-Offset work?](#how-does-z-offset-work)
-      - [What options are available for bed leveling?](#what-options-are-available-for-bed-leveling)
-         - [Via global parameters](#via-global-parameters)
-         - [By modifying the start code and START_PRINT macro](#by-modifying-the-start-code-and-start_print-macro)
-         - [Via macros and buttons in Fluidd](#via-macros-and-buttons-in-fluidd)
-      - [Why are animal names periodically mentioned in the documentation?](#why-are-animal-names-periodically-mentioned-in-the-documentation)
-      - [Where are settings stored? How to make changes to moonraker/klipper/zmod?](#where-are-settings-stored-how-to-make-changes-to-moonrakerklipperzmod)
-      - [What's the difference between using the screen and without the native screen?](#whats-the-difference-between-using-the-screen-and-without-the-native-screen)
-      - [What is an alternative camera?](#what-is-an-alternative-camera)
-         - [I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!](#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
-         - [I have 2 cameras / how to disable/turn the camera](#i-have-2-cameras-how-to-disableturn-the-camera)
-      - [Known features](#known-features)
-      - [AD5X Specifics](#ad5x-specifics)
-         - [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
-      - [How to Contact Support](#how-to-contact-support)
-      - [How to change the boot logo](#how-to-change-the-boot-logo)
-
 ## Frequently Asked Questions
+
+| | |
+|--------|--------|
+| [How is ZMOD different from KlipperMod/native firmware?](#how-is-zmod-different-from-klippermodnative-firmware) | [Known Peculiarities](#known-peculiarities) |
+| [Configuration Storage](#configuration-storage) | [Screenless Version Notes](#screenless-version-notes) |
+| [Do I need to change anything in the start code?](#do-i-need-to-change-anything-in-the-start-code) | [How does Z-Offset work?](#how-does-z-offset-work) |
+| [What options are available for bed leveling?](#what-options-are-available-for-bed-leveling) | [Why are animal names periodically mentioned in the documentation?](#why-are-animal-names-periodically-mentioned-in-the-documentation) |
+| [What is an alternative camera?](#what-is-an-alternative-camera) | [I installed the printer, but ZMOD hid my camera!](#i-installed-the-printer-but-zmod-hid-my-camera) |
+| [I have 2 cameras / how to disable/turn the camera](#i-have-2-cameras--how-to-disableturn-the-camera) | [I have installed the latest version, and the developer says you need to update](#i-have-installed-the-latest-version-and-the-developer-says-you-need-to-update) |
+| [I'm using the screen version. I send a file to print, but the screen shows temperature 0 0 and printing doesn't start](#im-using-the-screen-version-i-send-a-file-to-print-but-the-screen-shows-temperature-0-0-and-printing-doesnt-start) | [After installing ZMOD, my screen is dead and not responding to touches](#after-installing-zmod-my-screen-is-dead-and-not-responding-to-touches) |
+| [What's the difference between using the screen and without the native screen?](#whats-the-difference-between-using-the-screen-and-without-the-native-screen) | [I want to remove ZMOD - I have to recalib?](#i-want-to-remove-zmod---i-have-to-recalib) |
+| [Cannot Update MCU](#cannot-update-mcu) | [What is a MACRO? How to Run, Download, and Use It](#what-is-a-macro-how-to-run-download-and-use-it) |
+| [I Access the Printer via Orca/Browser and See "Welcome to Moonraker"](#i-access-the-printer-via-orcabrowser-and-see-welcome-to-moonraker) | [I Switched the Web Interface, and Now Nothing Works](#i-switched-the-web-interface-and-now-nothing-works) |
+| [Entware in ZMOD: How to Use It](#entware-in-zmod-how-to-use-it) | [What is Firmware Retraction?](#what-is-firmware-retraction) |
+| [AD5X Specifics](#ad5x-specifics) | [How to Contact Support](#how-to-contact-support) |
+| [How to change the boot logo](#how-to-change-the-boot-logo) | — |
 
 > [!Note]
 > Installed the mod.
@@ -51,6 +41,12 @@ Access the **mod_data** folder via Fluidd web interface:
 - Shutdown scripts are stored in `mod_data/power_off.sh`.
 - Power on scripts are stored in `mod_data/power_on.sh`.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 ## Known Peculiarities:
@@ -59,6 +55,12 @@ Access the **mod_data** folder via Fluidd web interface:
 - After canceling a print, press "OK" on the stock screen (use [CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Main_en#close_dialogs) or [FAST_CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Main_en#f
 ast_close_dialogs)).
 - The stock screen always loads the `DEFAULT_MESH` profile when starting a print and deletes the `Default` profile post-print.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -71,6 +73,12 @@ ast_close_dialogs)).
   - Protocol: `Octo/Klipper`
   - Hostname: `printer_IP:7125`
   - URL: `printer_IP`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -94,14 +102,10 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 **ZMOD is binary incompatible with KlipperMod.**
 
----
-
 #### What's in KlipperMod but not in ZMOD:
 *   [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - screen for the printer. In ZMOD, native screen or GuppyScreen is used instead of KlipperScreen
 *   [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - ZMOD uses Telegram bot
 *   Network configuration via iwd/wpa_supplicant (in case of guppyscreen) - in ZMOD network configuration is done through the native screen, network startup is possible even without the native screen
-
----
 
 #### What's in ZMOD but not in KlipperMod:
 *   [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) support
@@ -118,13 +122,18 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 *   Adaptive bed leveling [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp)
 *   PID calibration for [extruder](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_extruder) and [bed](https://github.com/ghzserg/zmod/wiki/Calibrations_en#pid_tune_bed), including via GuppyScreen
 *   Implemented [COLDPULL](https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
----
 
 #### What's in ZMOD but not in native firmware:
 - Moonraker/Fluidd/Mainsail support
 - Klipper 13 support
 - Telegram bot support
 - All features listed in the comparison with KlipperMod
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -139,6 +148,12 @@ It can be called:
 
 [List of macros](https://github.com/ghzserg/zmod/wiki/Macros_en)
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 ### I'm using the screen version. I send a file to print, but the screen shows temperature 0 0 and printing doesn't start.
@@ -151,6 +166,12 @@ M104 S[nozzle_temperature_initial_layer]
 
 Without these lines, the printer screen doesn't know the target temperatures for the nozzle and bed.
 *hippopotamus*
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -190,6 +211,12 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 *raccoon*
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 ### How does Z-Offset work?
@@ -228,6 +255,13 @@ Use `PRINT_LEVELING` and `USE_KAMP` parameters. Enable with:
 SAVE_ZMOD_DATA PRINT_LEVELING=1
 SAVE_ZMOD_DATA USE_KAMP=1
 ```
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 #### By modifying the start code and START_PRINT macro
@@ -244,6 +278,13 @@ Examples:
   ```
   START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FORCE_KAMP=True
   ```
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 #### Via macros and buttons in Fluidd
@@ -251,6 +292,12 @@ Use:
 - [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/Calibrations_en#auto_full_bed_level) (Fluidd button `BED LEVELING`)
 - [KAMP](https://github.com/ghzserg/zmod/wiki/Calibrations_en#kamp)
 - Standard Klipper macros (**not recommended**)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -262,6 +309,12 @@ Documentation is often unread, though 90% of questions are answered here. To ver
 - [Setup/Update/Uninstall](https://github.com/ghzserg/zmod/wiki/Setup_en)
 - [Macros](https://github.com/ghzserg/zmod/wiki/Macros_en)
 - [Known Issues](#known-issues)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -275,6 +328,12 @@ Documentation is often unread, though 90% of questions are answered here. To ver
 Without the screen, Z-offset from the screen isn't applied. Use [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) parameters or global settings. [Details](https://github.com/ghzserg/zmod/wiki/FAQ_en#how-does-z-offset-work)
 
 Read [features of screenless operation](#screenless-version-features).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -293,6 +352,12 @@ The alternative camera uses a patch from Alexander (which reduces RAM consumptio
 
 Read: [I installed a printer, and ZMOD hid my camera!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 #### I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!
@@ -309,6 +374,12 @@ In versions up than `1.4.3`, you can also specify:
 For advanced features, use [alternative camera](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on). *mole*
 
 Assign a static IP to the printer on your router.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -329,7 +400,12 @@ To turn the camera:
  [webcam video]
     rotation: 90
 ```
----
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -352,6 +428,12 @@ In this case, you have one option:
 
 The difference between `REBOOT` and `FIRMWARE_RESTART` is that `REBOOT` restarts Linux and Klipper on the motherboard, while `FIRMWARE_RESTART` partially restarts Klipper and fully restarts the MCU.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 ### I Switched the Web Interface, and Now Nothing Works
@@ -363,6 +445,12 @@ If you switched the interface using the [WEB](https://github.com/ghzserg/zmod/wi
 3. For other browsers, clear the cache and cookies, then navigate to the printer’s IP without additional characters:
    `http://PRINTER_IP/`
 4. If still unresolved, try another browser (Firefox, Chrome, Yandex, Opera, etc.).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -376,6 +464,12 @@ ZMOD uses the following ports:
 To access the printer, enter its IP address **without specifying a port**. *кролик*
 
 [How to configure in Orca](https://github.com/ghzserg/zmod/wiki/Recomendations_en#%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B-%D0%BD%D0%B0--%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-octoklipper)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -415,6 +509,12 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 Use `GET_RETRACTION` to view current settings.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 ### After installing ZMOD, my screen is dead and not responding to touches.
@@ -422,6 +522,12 @@ Use `GET_RETRACTION` to view current settings.
 - [Install the latest native firmware and ZMOD updates](https://github.com/ghzserg/zmod/wiki/Recomendations_en#install-latest-native-firmware-and-zmod-updates)
 - Read [known issues](#known-issues) *bison*
 - You might have disabled the screen. Enable it with the [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/System_en#display_on) macro
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -437,11 +543,24 @@ Settings-> Software updates-> Press Check for update
 - Reboot the printer
 
 <img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 ### I want to remove ZMOD - I have to recalib?
 
 No - all settings are saved
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -459,11 +578,23 @@ No - all settings are saved
 **Entware directories:**
 - `/opt/bin`, `/opt/sbin`, `/opt/etc`, `/opt/home`, `/opt/lib`, `/opt/libexec`, `/opt/root`, `/opt/share`, `/opt/tmp`, `/opt/usr`, `/opt/var`
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
 ---
 
 ### Known features
 
 [Known features](https://github.com/ghzserg/zmod#known-peculiarities)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -472,6 +603,12 @@ No - all settings are saved
 #### AD5X
 
 [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
 
 ---
 
@@ -487,6 +624,14 @@ No - all settings are saved
 6. Run [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Zmod_en#tar_config) to save logs.
 7. Submit the issue with `config.tar` and description.
 8. [Open a GitHub issue](https://github.com/ghzserg/zmod/issues).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### How to change the boot logo
 
@@ -505,3 +650,11 @@ Removing the mod will restore the original logo. If this doesn't happen on the A
 - Install the mod
 - Upload the [boot.bmp](https://github.com/ghzserg/zmod/releases/download/R/boot.bmp) file to the `mod_data/logo` folder
 - Restart the printer
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
