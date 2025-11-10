@@ -20,7 +20,9 @@
 
 ### Включите исключение моделей
 
-Включите исключение моделей в Orca
+Включите исключение моделей в Orca:
+- `Профиль процесса` -> `Прочее` -> `Выходной G-cod` -> `Исключение моделей` включить галочку
+- `Профиль процесса` -> `Прочее` -> `Выходной G-cod` -> `Помечать модели` включить галочку
 
 <img width="285" height="171" alt="image" src="https://github.com/user-attachments/assets/faceef98-2791-4975-bf72-425f4a2b1dfa" />
 
@@ -88,13 +90,14 @@
 `Профиль процесса` -> `Прочее` -> `Скрипты пост обработки`. 
 
 ```С:\путь_до_файла\addMD5.bat;```
+
 <img width="472" height="549" alt="image" src="https://github.com/user-attachments/assets/b330fa6f-fffd-4b0d-95b0-4e879eabd0d3" />
 
 Если в пути есть пробелы то надо заключить полный путь в кавычки, но лучше не использовать пробелы в папках
 
 ```"С:\путь до файла\addMD5.bat";```
-<img width="307" height="131" alt="image" src="https://github.com/user-attachments/assets/c90c096e-ff42-4479-b094-9d57261e7f36" />
 
+<img width="307" height="131" alt="image" src="https://github.com/user-attachments/assets/c90c096e-ff42-4479-b094-9d57261e7f36" />
 
 [Подробнее](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5)
 
