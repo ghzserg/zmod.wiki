@@ -1,16 +1,12 @@
 ### Установка
 
-| | |
-|---|---|
 | [Возврат принтера к заводским установкам](#возврат-принтера-к-заводским-установкам-необходимо-для-установки-мода) | [Установка мода](#установка-мода) |
-| [Обновление мода](#обновление-мода) | [Удаление - временное отключение мода](#удаление---временное-отключение-мода) |
-| [Как обновлять сток?](#как-обновлять-сток) | [Работа на относительно стабильном релизе](#работа-на-относительно-стабильном-релизе) |
-| [Восстановление загрузки](#восстановление-загрузки) | |
+| [Обновление мода](#обновление-мода) | [Как обновлять сток?](#как-обновлять-сток) |
+| [Удаление - временное отключение мода](#удаление---временное-отключение-мода) | [Работа на относительно стабильном релизе](#работа-на-относительно-стабильном-релизе) |
+| [Восстановление загрузки](#восстановление-загрузки) | [Помочь разработке](#помочь-разработке) |
 
 ### Калибровка
 
-| | |
-|---|---|
 | [Настройка PID экструдера](#настройка-pid-экструдера) | [Настройка PID стола](#настройка-pid-стола) |
 | [Калибровка винтов стола](#калибровка-винтов-стола-bed_level_screws_tune) | [Построение точной карты стола](#построение-точной-карты-стола-auto_full_bed_level) |
 | [Адаптивная калибровка стола](#адаптивная-калибровка-стола-kamp) | [Как работает Z-Offset](#как-работает-z-offset-на-вашем-принтере) |
@@ -36,7 +32,7 @@
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Установка)
 
 </div>
 
@@ -98,7 +94,7 @@
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Установка)
 
 </div>
 
@@ -120,7 +116,7 @@
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
 
 </div>
 
@@ -202,7 +198,7 @@ max_power: 0.6
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
 
 </div>
 
@@ -254,7 +250,7 @@ max_power: 0.6
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
 
 </div>
 
@@ -320,7 +316,7 @@ M104 S[nozzle_temperature_initial_layer] ; Установить температ
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
 
 </div>
 
@@ -403,7 +399,7 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
 
 </div>
 
@@ -469,7 +465,7 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
 
 </div>
 
@@ -571,7 +567,7 @@ max_accel: 8700 ; Максимальное ускорение для осей X 
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
 
 </div>
 
@@ -631,7 +627,7 @@ max_accel: 8700 ; Максимальное ускорение для осей X 
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Установка)
 
 </div>
 
@@ -643,6 +639,14 @@ max_accel: 8700 ; Максимальное ускорение для осей X 
 
 BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Установка)
+
+</div>
+
+---
+
 ## Удаление - временное отключение мода
 
 - [SKIP_ZMOD](https://github.com/ghzserg/zmod/wiki/Zmod_ru#skip_zmod) - макрос перезагрузки без запуска moonraker и fluidd
@@ -650,7 +654,7 @@ BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
 
 Рекомендуется **удалять мод через макрос `REMOVE_ZMOD`**, удаление через флешку использовать, только если нет возможности запустить макрос.
 
-Внимаение! Если у вас используется Klipper 13, то надо выполнить ```UPDATE_MCU```. Это позволит избежать ситуации, когда MCU и Klipper разных версий.
+Внимание! Если у вас используется Klipper 13, то надо выполнить ```UPDATE_MCU```. Это позволит избежать ситуации, когда MCU и Klipper разных версий.
 
 Полностью удалить мод ```REMOVE_ZMOD FULL=1```
 
@@ -665,7 +669,7 @@ BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Установка)
 
 </div>
 
@@ -679,13 +683,13 @@ BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
 
 Если вы сначала  обновили сток, и что то пошло не так, то установите zMod с флешки и обновите  его через fluidd.
 
-Внимаение! Если у вас используется Klipper 13, то перед обновлением родной прошивки надо выполнить ```UPDATE_MCU```. Это позволит избежать ситуации, когда MCU и Klipper разных версий.
+Внимание! Если у вас используется Klipper 13, то перед обновлением родной прошивки надо выполнить ```UPDATE_MCU```. Это позволит избежать ситуации, когда MCU и Klipper разных версий.
 
 Для [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X) требуется [активация zMod](https://github.com/ghzserg/zmod/releases/tag/R) через `AD5X-ENABLE-zmod.tgz` с флешки, после обновления стока.
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Установка)
 
 </div>
 
@@ -707,7 +711,7 @@ channel: stable
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Установка)
 
 </div>
 
@@ -782,3 +786,8 @@ mount -o remount,rw /
 
 14. И перезагрузиться: ```reboot```
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Установка)
+
+</div>
