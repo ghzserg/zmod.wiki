@@ -472,8 +472,6 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 *   **При работе без родного экрана**, сначала выполните команду ```SAVE_ZMOD_DATA LOAD_ZOFFSET=1```.
 *   Система сама всё сохранит. Вам не о чем беспокоиться.
 
-Отлично! Давайте структурируем информацию о калибровки шейперов так, чтобы она была понятна и полезна даже новичку.
-
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
