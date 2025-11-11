@@ -1,20 +1,20 @@
 ### AD5X
 
+## Menu
 1. [Key Features](#1-key-features)
-2. [How to Prepare a File in Orca](#2-how-to-prepare-a-file-in-orca)
-3. [Color Selection Menu (`COLOR`)](#3-how-to-use-the-color-selection-menu-macro-color)
+2. [File Preparation in Orca](#2-how-to-prepare-a-file-in-orca)
+3. [Color Selection (`COLOR`)](#3-how-to-use-the-color-selection-menu-macro-color)
 4. [Print Menu (`PRINT`)](#4-print-menu-macro-print)
-5. [How to Manually Specify the Current Filament Spool](#5-how-to-manually-tell-the-printer-which-spool-is-loaded)
-6. [Configuring Waste Filament During Filament Change](#6-how-to-configure-waste-filament-during-filament-change)
+5. [Manual Spool Selection](#5-how-to-manually-tell-the-printer-which-spool-is-loaded)
+6. [Waste Filament Configuration](#6-how-to-configure-waste-filament-during-filament-change)
    - 🔧 [Basic Parameters](#basic-parameters-most-frequently-adjusted)
    - ⚙️ [Advanced Parameters](#advanced-parameters-do-not-adjust-if-unsure-of-the-result)
-7. [Add custom filament types](#7-add-custom-filament-types)
-8. [Fixing Trash Bin and Filament Cutting Knife Operation](#8-fixing-trash-bin-and-filament-cutting-knife-operation)
+7. [Custom Filament Types](#7-add-custom-filament-types)
+8. [Trash Bin & Cutter Fix](#8-fixing-trash-bin-and-filament-cutting-knife-operation)
 
-[Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md):
-- [bambufy](https://github.com/function3d/bambufy) - Compatible with Bambu Studio, improves prime tower management, provides accurate time/material estimates, reduces waste, supports Mainsail, fast color chang
-es, and advanced printing features
-- [nopoop](https://github.com/ghzserg/nopoop) - Maximum waste reduction by ninjamida
+### [Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
+- [**bambufy**](https://github.com/function3d/bambufy) - Bambu Studio compatibility, better prime towers, accurate estimates, waste reduction
+- [**nopoop**](https://github.com/ghzserg/nopoop) - Maximum waste reduction by ninjamida
 
 ---
 
