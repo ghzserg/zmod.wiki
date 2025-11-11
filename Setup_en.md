@@ -100,7 +100,7 @@ If you encounter this issue, you need to calibrate the print head position using
 
 ---
 
-## Calibration
+## Calibrations
 ## Printer Calibration for Beginners
 
 | | |
