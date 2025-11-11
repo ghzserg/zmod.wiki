@@ -1,4 +1,4 @@
-# Setup
+# [Setup](#installing-the-mod)
 
 [@zmod_help_bot](http://t.me/zmod_help_bot)
 
