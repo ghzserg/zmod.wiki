@@ -10,9 +10,25 @@ These recommendations apply to both stock firmware and ZMOD.
 | [Disable Chinese Cloud Services](#disable-chinese-cloud-services) | [Enable MD5 Checksum Control](#enable-md5-checksum-control) |
 | [Send Files via Octo/Klipper](#send-files-via-octoklipper-for-printing) | [Enable E0017 Error Fix](#enable-fix-for-e0017-error) |
 | [Enable E0011 Error Fix](#enable-fix-for-e0011-error) | [Verify OS File Integrity](#verify-stock-os-file-integrity) |
-| [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection) | |
+| [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection) | Enable Object Exclusion(#enable-object-exclusion) |
 
 [@zmod_help_bot](http://t.me/zmod_help_bot)
+
+---
+
+### Enable Object Exclusion
+
+Enable object exclusion in Orca:
+- `Process Profile` -> `Other` -> `Custom G-code` -> Check `Exclude objects`
+- `Process Profile` -> `Other` -> `Custom G-code` -> Check `Label objects`
+
+<img width="285" height="171" alt="image" src="https://github.com/user-attachments/assets/faceef98-2791-4975-bf72-425f4a2b1dfa" />
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recommendations)
+
+</div>
 
 ---
 
