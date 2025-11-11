@@ -7,10 +7,10 @@ These recommendations apply to both stock firmware and ZMOD.
 |---|---|
 | [Install Latest Firmware & ZMOD Updates](#install-the-latest-stock-firmware-and-zmod-updates) | [Replace Spiral/Auto Z-Hop](#replace-spiralauto-z-hop) |
 | [Disable Arc Move Approximation](#disable-arc-move-approximation) | [Disable Built-in Camera](#disable-the-built-in-camera-on-the-printer-screen) |
-| [Disable Chinese Cloud Services](#disable-chinese-cloud-services) | [Enable MD5 Checksum Control](#enable-md5-checksum-control) |
-| [Send Files via Octo/Klipper](#send-files-via-octoklipper-for-printing) | [Enable E0017 Error Fix](#enable-fix-for-e0017-error) |
-| [Enable E0011 Error Fix](#enable-fix-for-e0011-error) | [Verify OS File Integrity](#verify-stock-os-file-integrity) |
-| [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection) | Enable Object Exclusion(#enable-object-exclusion) |
+| [Disable Chinese Cloud Services](#disable-chinese-cloud-services) | [Enable Object Exclusion](#enable-object-exclusion) |
+| [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection) | [Enable MD5 Checksum Control](#enable-md5-checksum-control) |
+| [Send Files via Octo/Klipper](#send-files-via-octoklipper-for-printing) | [Verify OS File Integrity](#verify-stock-os-file-integrity) |
+| [Enable E0017 Error Fix](#enable-fix-for-e0017-error) | [Enable E0011 Error Fix](#enable-fix-for-e0011-error) |
 
 [@zmod_help_bot](http://t.me/zmod_help_bot)
 
