@@ -1,16 +1,23 @@
 # Setup
 
-[На русском](https://github.com/ghzserg/zmod/wiki/Setup)
-
-- [Restoring Printer to Factory Settings (Required for Mod Installation)](#restoring-printer-to-factory-settings-required-for-mod-installation)
-- [Installing the Mod](#installing-the-mod)
-- [Updating the Mod](#updating-the-mod)
-- [Removing or Temporarily Disabling the Mod](#removing-or-temporarily-disabling-the-mod)
-- [Updating Stock Firmware](#updating-stock-firmware)
-- [Using a Stable Release Branch](#using-a-stable-release-branch)
-- [Boot Recovery](#boot-recovery)
-
 [@zmod_help_bot](http://t.me/zmod_help_bot)
+
+| | |
+|---|---|
+| [Restoring Printer to Factory Settings](#restoring-printer-to-factory-settings-required-for-mod-installation) | [Installing the Mod](#installing-the-mod) |
+| [Updating the Mod](#updating-the-mod) | [How to Update Stock Firmware](#how-to-update-stock-firmware) |
+| [Removing - Temporarily Disabling the Mod](#removing---temporarily-disabling-the-mod) | [Using a Stable Release Branch](#using-a-stable-release-branch) |
+| [Boot Recovery](#boot-recovery) | [Support Mod Development](#support-mod-development) |
+
+## Calibration
+
+| | |
+|---|---|
+| [Extruder PID Tuning](#extruder-pid-tuning) | [Bed PID Tuning](#bed-pid-tuning) |
+| [Bed Screws Leveling](#bed-screws-leveling-bed_level_screws_tune) | [Precise Bed Mesh Leveling](#precise-bed-mesh-leveling-auto_full_bed_level) |
+| [Adaptive Bed Leveling](#adaptive-bed-leveling-kamp) | [How Z-Offset Works](#how-z-offset-works-on-your-printer) |
+| [Input Shaper Calibration](#input-shaper-calibration-input-shaper) | |
+
 
 ---
 
@@ -29,6 +36,12 @@
 7. Wait for the stock firmware installation to complete.
 8. Configure Wi-Fi or Lan *new beaver*
 9. Install the latest printer updates.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#setup)
+
+</div>
 
 ---
 
@@ -98,9 +111,14 @@ If you encounter this issue, you need to calibrate the print head position using
 5. Press the Set button to confirm the calibration result.
 6. Remove the flash drive and reboot the printer.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#setup)
+
+</div>
+
 ---
 
-## Calibration
 ## Printer Calibration for Beginners
 
 | | |
@@ -581,7 +599,6 @@ max_accel: 8700 ; Maximum acceleration for X and Y axes
 
 ---
 
-
 ## Updating the Mod
 
 If the mod displays `Обновите ZMOD с флешки` ("Update ZMOD via USB"), you must update via USB, even if recently updated.
@@ -619,6 +636,12 @@ After installation:
 7. Remove the USB drive.
 8. Power cycle the printer.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#setup)
+
+</div>
+
 ---
 
 ## Removing or Temporarily Disabling the Mod
@@ -639,6 +662,12 @@ Important! If you're using Klipper 13, you need to calibrate ```UPDATE_MCU```. T
 6. Wait for three reboots.
 7. Remove the USB drive.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#setup)
+
+</div>
+
 ---
 
 ## Updating Stock Firmware
@@ -656,6 +685,12 @@ Attention! If you're using Klipper 13, you must run ```UPDATE_MCU``` before upda
 
 [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X_en) requires [zMod activation](https://github.com/ghzserg/zmod/releases/tag/R) via `AD5X-ENABLE-zmod.tgz` from flash drive, after stock update.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#setup)
+
+</div>
+
 ---
 
 ## Using a Stable Release Branch
@@ -669,11 +704,23 @@ To switch to a stable branch:
 2. Stable updates are released weekly.
 3. For bug reports or new features, switch back to the latest release by removing the above lines.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#setup)
+
+</div>
+
 ---
 
 ## Support Mod Development
 
 BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#setup)
+
+</div>
 
 ---
 
@@ -741,3 +788,10 @@ BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`
     reboot
     ```
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#setup)
+
+</div>
+
+---
