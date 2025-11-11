@@ -10,6 +10,7 @@
    - ⚙️ [Advanced Parameters](#advanced-parameters-do-not-adjust-if-unsure-of-the-result)
 7. [Add custom filament types](#7-add-custom-filament-types)
 8. [Fixing Trash Bin and Filament Cutting Knife Operation](#8-fixing-trash-bin-and-filament-cutting-knife-operation)
+9. [IFS commands](#9-ifs-commands)
 
 [Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md):
 - [bambufy](https://github.com/function3d/bambufy) - Compatible with Bambu Studio, improves prime tower management, provides accurate time/material estimates, reduces waste, supports Mainsail, fast color chang
@@ -314,3 +315,27 @@ Write these numbers to the file `/rw/Adventurer5M.json`. The knife is calibrated
 ---
 
 Restart the printer — everything is ready.
+
+
+## **9. IFS commands**
+- IFS_F10 - Insert filament
+- IFS_F11 - Remove filament
+- IFS_F13 - IFS state
+- IFS_F15 - Reset driver
+- F18 - Filament purge everywhere
+- F23 - Mark filament as inserted
+- F24 - Filament clamp
+- F39 - Filament purge
+- F112 - Stop filament feed
+- PURGE_PRUTOK_IFS - Purge filament from IFS to the extruder
+- REMOVE_PRUTOK_IFS - Removes filament by filament number
+- INSERT_PRUTOK_IFS - Insert filament into IFS by filament number
+- SET_CURRENT_PRUTOK - Tell klipper which filament is currently active
+- ANALOG_PRUTOK - Load an analog rod
+- IFS_MOTION - Check if the filament has stopped or run out
+
+IFS module parameters:
+- debug - debugging (True, *False*)
+- silk_count - number of attempts to read a rod into IFS (*1*)
+- stall_count - number of attempts to count a rod as stopped (*1*)
+- retry_count - number of times to retry the command on error (*3*)
