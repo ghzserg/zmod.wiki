@@ -100,7 +100,7 @@ If you encounter this issue, you need to calibrate the print head position using
 
 ---
 
-## Calibrations
+## Calibration
 ## Printer Calibration for Beginners
 
 | | |
@@ -161,7 +161,7 @@ Calibrate specifically for the conditions you print in:
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#calibrations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#calibration)
 
 </div>
 
