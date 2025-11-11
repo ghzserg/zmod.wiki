@@ -62,11 +62,27 @@
 12. [Send Files via "Octo/Klipper" for Printing](https://github.com/ghzserg/zmod/wiki/Recomendations_en#send-files-via-octoklipper-for-printing)
     <img width="673" height="467" alt="image" src="https://github.com/user-attachments/assets/70d5da64-0604-44e5-9102-887b758b5cf0" />
     <img width="473" height="395" alt="image" src="https://github.com/user-attachments/assets/ca4c5330-dc88-4372-a3c8-51527ae76146" />
-13. [Enable MD5 verification](https://github.com/ghzserg/zmod/wiki/Recomendations_en#enable-md5-checksum-control)
+13. The entire start code should be replaced with this:
+    ```START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
+    M190 S[bed_temperature_initial_layer_single]
+    M104 S[nozzle_temperature_initial_layer]
+    SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
+    ```
+    
+    The end code should be this:
+    ```END_PRINT```
+    
+    <img width="612" height="443" alt="image" src="https://github.com/user-attachments/assets/0dfd8840-c183-4d33-92aa-46f882b8c32c" /> 
+    
+    Code for changing the layer to this one: 
+    ```SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}``` 
+    
+    <img width="449" height="153" alt="image" src="https://github.com/user-attachments/assets/705fb49e-2c6b-451b-9b99-9d8d1f0e80f8" />
+14. [Enable MD5 verification](https://github.com/ghzserg/zmod/wiki/Recomendations_en#enable-md5-checksum-control)
 
     <img width="307" height="131" alt="image" src="https://github.com/user-attachments/assets/c90c096e-ff42-4479-b094-9d57261e7f36" />
-14. [Read the recommendations](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
-15. [Read the FAQ](https://github.com/ghzserg/zmod/wiki/FAQ_en)
+15. [Read the recommendations](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
+16. [Read the FAQ](https://github.com/ghzserg/zmod/wiki/FAQ_en)
 
 ### AD5X Warning
 
