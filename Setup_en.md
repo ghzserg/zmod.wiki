@@ -9,7 +9,7 @@
 | [Removing - Temporarily Disabling the Mod](#removing---temporarily-disabling-the-mod) | [Using a Stable Release Branch](#using-a-stable-release-branch) |
 | [Boot Recovery](#boot-recovery) | [Support Mod Development](#support-mod-development) |
 
-## Calibration
+## [Calibration](#printer-calibration-for-beginners)
 
 | | |
 |---|---|
