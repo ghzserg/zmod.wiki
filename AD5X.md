@@ -340,3 +340,13 @@ filament_NEWTYPE: 300
 - silk_count - с какой попытки зачитывать что пруток в IFS (*1*)
 - stall_count - с какой попытки засчитывать что пруток остановилося (*1*)
 - retry_count - сколько раз повторять команду при ошибке (*3*)
+- filament_NEWFILEMENT - добавить новый тип филамента параметр - температруа замены этого типа пластика.
+
+Задаются через `mod_data/user.cfg`:
+```
+[zmod_ifs]
+debug: True
+silk_count: 1
+stall_count: 1
+filament_NEWTYPE: 300
+```
