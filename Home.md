@@ -23,6 +23,7 @@ All functionality works through macros.
 
 ## Installation/Update/Removal of the Mod/Restoring Bootloader
 [Installation/Update/Removal of the Mod](https://github.com/ghzserg/zmod/wiki/Setup_en)
+[Initial calibration](https://github.com/ghzserg/zmod/wiki/Setup_en)
 
 ## Plugins
 

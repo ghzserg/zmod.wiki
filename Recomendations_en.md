@@ -1,24 +1,34 @@
 # Recommendations
-- [Recommendations to Improve Printer Stability](#recommendations-to-improve-printer-stability)
-  - [Install the Latest Stock Firmware and ZMOD Updates](#install-the-latest-stock-firmware-and-zmod-updates)
-  - [Replace Spiral/Auto Z-Hop](#replace-spiralauto-z-hop)
-  - [Disable "Arc Move" Approximation](#disable-arc-move-approximation)
-  - [Disable the Built-in Camera on the Printer Screen](#disable-the-built-in-camera-on-the-printer-screen)
-  - [Disable Chinese Cloud Services](#disable-chinese-cloud-services)
-  - [Enable [MD5] Checksum Control](#enable-md5-checksum-control)
-  - [Send Files via "Octo/Klipper" for Printing](#send-files-via-octoklipper-for-printing)
-  - [Enable Fix for E0017 Error](#enable-fix-for-e0017-error)
-  - [Enable Fix for E0011 Error](#enable-fix-for-e0011-error)
-  - [Verify Stock OS File Integrity](#verify-stock-os-file-integrity)
-  - [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection)
+## Recommendations to Improve Printer Stability
+
+These recommendations apply to both stock firmware and ZMOD.
+
+| | |
+|---|---|
+| [Install Latest Firmware & ZMOD Updates](#install-the-latest-stock-firmware-and-zmod-updates) | [Replace Spiral/Auto Z-Hop](#replace-spiralauto-z-hop) |
+| [Disable Arc Move Approximation](#disable-arc-move-approximation) | [Disable Built-in Camera](#disable-the-built-in-camera-on-the-printer-screen) |
+| [Disable Chinese Cloud Services](#disable-chinese-cloud-services) | [Enable Object Exclusion](#enable-object-exclusion) |
+| [Enable Nozzle Collision Detection](#enable-nozzle-collision-detection) | [Enable MD5 Checksum Control](#enable-md5-checksum-control) |
+| [Send Files via Octo/Klipper](#send-files-via-octoklipper-for-printing) | [Verify OS File Integrity](#verify-stock-os-file-integrity) |
+| [Enable E0017 Error Fix](#enable-fix-for-e0017-error) | [Enable E0011 Error Fix](#enable-fix-for-e0011-error) |
 
 [@zmod_help_bot](http://t.me/zmod_help_bot)
 
 ---
 
-## Recommendations to Improve Printer Stability
+### Enable Object Exclusion
 
-These recommendations apply to both stock firmware and ZMOD.
+Enable object exclusion in Orca:
+- `Process Profile` -> `Other` -> `Custom G-code` -> Check `Exclude objects`
+- `Process Profile` -> `Other` -> `Custom G-code` -> Check `Label objects`
+
+<img width="285" height="171" alt="image" src="https://github.com/user-attachments/assets/faceef98-2791-4975-bf72-425f4a2b1dfa" />
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recommendations)
+
+</div>
 
 ---
 
@@ -27,6 +37,12 @@ These recommendations apply to both stock firmware and ZMOD.
 Only the latest version of ZMOD is actively supported.
 
 The developer lacks resources to maintain older versions, so [install the latest stock firmware and ZMOD updates](https://github.com/ghzserg/zmod/wiki/Setup_en).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
 
 ---
 
@@ -37,6 +53,12 @@ The printer does not support this feature.
 **In Orca:**
 `Printer Profile` -> `Extruder 1` -> `Z Hop Type` -> Set to `Normal` or `Slanted`.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
+
 ---
 
 ### Disable "Arc Move" Approximation
@@ -45,6 +67,12 @@ While the printer supports arc moves, they reduce print quality and may cause er
 
 **In Orca:**
 `Process Profile` -> `Quality` -> `Precision` -> Uncheck `Arc Move Approximation`.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
 
 ---
 
@@ -59,6 +87,12 @@ Then, run the [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_o
 
 - [What is an alternative camera?](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-is-an-alternative-camera)
 - [I installed ZMOD, and my camera disappeared! It worked in Orca-FF!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
 
 ---
 
@@ -75,6 +109,12 @@ Disabling them also enables faster dialog closure after printing and native bed 
 Instead, use the [Telegram Bot](https://github.com/ghzserg/zmod/wiki/Macros_en).
 
 [More about Chinese cloud services](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud).
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
 
 ---
 
@@ -95,6 +135,12 @@ C:\path\to\addMD5.bat;
 
 *hamster*
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
+
 ---
 
 ### Send Files via "Octo/Klipper" for Printing
@@ -114,6 +160,12 @@ In Orca, `Printer Profile` -> `General Information` -> `Advanced` -> `G-Code Thu
 
 Note that the native screen will no longer display thumbnails.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
+
 ---
 
 ### Enable Fix for E0017 Error
@@ -121,6 +173,12 @@ Note that the native screen will no longer display thumbnails.
 [E0017 Fix](https://github.com/ghzserg/zmod/wiki/Global_en#fix_e0017)
 
 Enabled by default.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
 
 ---
 
@@ -132,6 +190,12 @@ Resolves `E0011` and `Communication timeout during homing` errors.
 
 **Experimental feature** — disabled by default.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
+
 ---
 
 ### Verify Stock OS File Integrity
@@ -139,6 +203,12 @@ Resolves `E0011` and `Communication timeout during homing` errors.
 Improper printer shutdowns can corrupt the filesystem, leading to minor or major bugs.
 
 The [CHECK_SYSTEM](https://github.com/ghzserg/zmod/wiki/System_en#check_system) macro checks file MD5 hashes and repairs symbolic links if needed.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
 
 ---
 
@@ -152,3 +222,10 @@ NOZZLE_CONTROL WEIGHT=0
 
 This halts Klipper if the nozzle scratches the bed or a part detaches. **Highly recommended for users employing nozzle pre-cleaning routines.**
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+
+</div>
+
+---

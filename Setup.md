@@ -1,4 +1,4 @@
-### Установка
+### [Установка](#установка-мода)
 
 | | |
 |---|---|
@@ -75,6 +75,24 @@
 16. Активируйте [плагин с рекомендациями](https://github.com/ghzserg/recommend/blob/main/Readme_ru.md) ```ENABLE_PLUGIN name=recommend```
     <img width="864" height="87" alt="image" src="https://github.com/user-attachments/assets/ca96c67f-cc58-4655-8fdf-9554d1a489a3" />
 17. [Настройте  Orca](https://github.com/ghzserg/zmod/wiki/Recomendations#%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B9%D1%82%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B-%D0%BD%D0%B0--%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-octoklipper)  
+    Весь стартовый код нужно заменить на этот:
+    ```START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
+    M190 S[bed_temperature_initial_layer_single]
+    M104 S[nozzle_temperature_initial_layer]
+    SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
+    ```
+
+    Конечный код на этот:
+    ```END_PRINT```
+
+    <img width="612" height="443" alt="image" src="https://github.com/user-attachments/assets/0dfd8840-c183-4d33-92aa-46f882b8c32c" />
+
+    Код смены слоя на этот :
+    ```SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}```
+
+    <img width="449" height="153" alt="image" src="https://github.com/user-attachments/assets/705fb49e-2c6b-451b-9b99-9d8d1f0e80f8" />
+
+
     <img width="673" height="467" alt="image" src="https://github.com/user-attachments/assets/70d5da64-0604-44e5-9102-887b758b5cf0" />
     <img width="473" height="395" alt="image" src="https://github.com/user-attachments/assets/ca4c5330-dc88-4372-a3c8-51527ae76146" />
 18. [Включите контроль MD5](https://github.com/ghzserg/zmod/wiki/Recomendations#%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D0%B5--%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C-md5)
@@ -509,17 +527,17 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 
 [ZSHAPER](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#zshaper) - этот макрос заставляет принтер вибрировать с разными частотами, измеряет отклик и строит графики, чтобы найти идеальные параметры шейпера для осей X и Y.
 
-**Особенность для принтеров с малым объемом памяти (например, AD5M):**
-Чтобы не перегружать систему, можно калибровать оси по отдельности.
+**Особенность для принтеров с малым объемом памяти (AD5M, AD5MPro):**
+Чтобы не перегружать систему, **нужно калибровать оси по отдельности**.
 
 *   `ZSHAPER` — калибрует обе оси (X и Y).
-*   `ZSHAPER Y=1` — калибрует только ось Y (быстрее и меньше нагрузка).
-*   `ZSHAPER X=1` — калибрует только ось X.
+*   `ZSHAPER X=1 Y=0` — калибрует только ось X (быстрее и меньше нагрузка).
+*   `ZSHAPER Y=1 X=0` — калибрует только ось Y.
 
 **Пример использования и вывод:**
 1.  Введите в консоль команду для калибровки оси Y:
     ```gcode
-    ZSHAPER Y=1
+    ZSHAPER Y=1 X=0
     ```
 
 2.  После завершения измерений вы получите примерно такой отчет:
@@ -543,6 +561,7 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 **Подробная инструкция по чтению графиков:** [https://github.com/Tombraider2006/klipperFB6/blob/main/accel_graph/readme.md](https://github.com/Tombraider2006/klipperFB6/blob/main/accel_graph/readme.md)
 
 **Вариант 1: Принять автоматическую настройку**
+
 Если вас всё устраивает, просто нажмите кнопку **`SAVE CONFIG & RESTART`** в веб-интерфейсе, и принтер сам запишет рекомендованные параметры.
 
 <img width="324" height="68" alt="image" src="https://github.com/user-attachments/assets/9c76d5f7-0021-4e03-b495-6736f49dc1c9" />
@@ -550,6 +569,7 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 <img width="745" height="389" alt="image" src="https://github.com/user-attachments/assets/b5b55e95-52af-4ee0-b34e-5bc6077d8d10" />
 
 **Вариант 2: Ручная настройка**
+
 В примере выше мне показался лучше шейпер `mzv`, так как он полностью убирает вибрации. Чтобы  его использовать нужно вручную добавить настройки в файл `printer.cfg` (в секцию `[input_shaper]`):
 
 ```ini
@@ -559,7 +579,7 @@ shaper_freq_y = 54.2  ; Резонансная частота для оси Y
 ```
 
 **И не забудьте про ускорение!**
-Так как выбранный шейperm `mzv` позволяет использовать ускорение не более 8700 мм/с², это значение нужно прописать в файл `mod_data/user.cfg`:
+Так как выбранный шейпер `mzv` позволяет использовать ускорение не более 8700 мм/с², это значение нужно прописать в файл `mod_data/user.cfg`:
 
 ```ini
 [printer]

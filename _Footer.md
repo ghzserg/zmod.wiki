@@ -5,6 +5,6 @@
 - [Часто задаваемые вопросы](https://github.com/ghzserg/zmod/wiki/FAQ) | [Frequently Asked Questions](https://github.com/ghzserg/zmod/wiki/FAQ_en)
 - [Рекомендации по повышению стабильности работы принтера](https://github.com/ghzserg/zmod/wiki/Recomendations) | [Recommendations for Improving Printer Stability](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
 - [Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros) | [List of Macros](https://github.com/ghzserg/zmod/wiki/Macros_en)
-- [Установка/Обновление/Удаление мода/Восстановление загрузки](https://github.com/ghzserg/zmod/wiki/Setup) | [Installation/Update/Removal/Boot Recovery](https://github.com/ghzserg/zmod/wiki/Setup_en)
+- [Установка/Калибровка](https://github.com/ghzserg/zmod/wiki/Setup) | [Installation/Calibrations](https://github.com/ghzserg/zmod/wiki/Setup_en)
 
 [На развитие мода](https://vtb.paymo.ru/collect-money/?transaction=90d13d80-3ffb-4ff0-bcbf-02de31f94eee) | Support Mod Development: BTC `17wXTd9BqYp1K3zCLTxVyGLEXUDjf7XNLL`

@@ -2,6 +2,8 @@
 
 *[Прочитать на русском языке](https://github.com/ghzserg/zmod/wiki/Calibrations_ru)*
 
+[Printer Calibration for Beginners](https://github.com/ghzserg/zmod/wiki/Setup_en#printer-calibration-for-beginners)
+
 A macro is a small program written in Klipper/Gcode language.
 
 It can be called from:

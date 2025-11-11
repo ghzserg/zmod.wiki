@@ -1,32 +1,4 @@
 # FAQ
-- [FAQ](#faq)
-  - [Частые вопросы](#частые-вопросы)
-    - [Чем ZMOD отличается от KlipperMod/родной прошивки](#чем-zmod-отличается-от-klippermodродной-прошивки)
-    - [Я использую вариант с экраном. Отправляю файл на печать, а на экране температура 0 0 и печать не идет.](#я-использую-вариант-с-экраном-отправляю-файл-на-печать-а-на-экране-температура-0-0-и-печать-не-идет)
-    - [Надо ли менять что-то в стартовом коде](#надо-ли-менять-что-то-в-стартовом-коде)
-    - [Как работает Z-Offset](#как-работает-z-offset)
-    - [Какие есть варианты снятия карты стола?](#какие-есть-варианты-снятия-карты-стола)
-      - [Через глобальные параметры](#через-глобальные-параметры)
-      - [Через изменение стартового кода и макрос START_PRINT](#через-изменение-стартового-кода-и-макрос-start_print)
-      - [Через макросы и кнопки во Fluidd](#через-макросы-и-кнопки-во-fluidd)
-    - [Почему в документации периодически встречаются названия животных?](#почему-в-документации-периодически-встречаются-названия-животных)
-    - [Где хранятся настройки, как вносить изменения в moonraker/klipper/zmod?](#где-хранятся-настройки-как-вносить-изменения-в-moonrakerklipperzmod)
-    - [Чем отличается работа с экраном и без родного экрана](#чем-отличается-работа-с-экраном-и-без-родного-экрана)
-    - [Я установил принтер, а ZMOD спрятал мою камеру! В Orca-FF я ее видел, а теперь она пропала!](#я-установил-принтер-а-zmod-спрятал-мою-камеру-в-orca-ff-я-ее-видел-а-теперь-она-пропала)
-    - [Can not update MCU](#can-not-update-mcu)
-    - [Я переключил веб интерфейс и теперь ничего не работает.](#я-переключил-веб-интерфейс-и-теперь-ничего-не-работает)
-    - [Я захожу на принтер через Orca/браузер, а вижу Welcome to Moonraker](#я-захожу-на-принтер-через-orcaбраузер-а-вижу-welcome-to-moonraker)
-    - [Что такое откат из прошивки?](#что-такое-откат-из-прошивки)
-    - [После установки ZMOD мой экран умер, не реагирует на нажатия.](#после-установки-zmod-мой-экран-умер-не-реагирует-на-нажатия)
-    - [Я хочу удалить ZMOD - мне придется все перекалибровать?](#я-хочу-удалить-zmod---мне-придется-все-перекалибровать)
-    - [Известные особенности](#известные-особенности)
-    - [Что такое альтернативная камера?](#что-такое-альтернативная-камера)
-    - [Я установил последнюю версию, а разработчик говорит что надо обновиться.](#я-установил-последнюю-версию-а-разработчик-говорит-что-надо-обновиться)
-    - [В ZMOD входит Entware - как им воспользоваться?](#в-zmod-входит-entware---как-им-воспользоваться)
-    - [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
-    - [Что такое МАКРОС? Как его запускать, качать использовать.](#что-такое-макрос-как-его-запускать-качать-использовать)
-    - [Как изменить логотип загрузки](#как-изменить-логотип-загрузки)
-
 ## Частые вопросы
 
 > Поставили мод.
@@ -38,6 +10,22 @@
 > Решили, что готовы двигаться дальше - двигаетесь - читая документацию.
 
 [@zmod_help_bot](http://t.me/zmod_help_bot)
+
+| | |
+|--------|--------|
+| [Чем ZMOD отличается от KlipperMod/родной прошивки](#чем-zmod-отличается-от-klippermodродной-прошивки) | [Известные особенности](#известные-особенности) |
+| [Хранение настроек](#хранение-настроек) | [Особенности версии без родного экрана](#особенности-версии-без-родного-экрана) |
+| [Надо ли менять что-то в стартовом коде](#надо-ли-менять-что-то-в-стартовом-коде) | [Как работает Z-Offset](#как-работает-z-offset) |
+| [Какие есть варианты снятия карты стола?](#какие-есть-варианты-снятия-карты-стола) | [Почему в документации периодически встречаются названия животных?](#почему-в-документации-периодически-встречаются-названия-животных) |
+| [Что такое альтернативная камера?](#что-такое-альтернативная-камера) | [Я установил принтер, а ZMOD спрятал мою камеру!](#я-установил-принтер-а-zmod-спрятал-мою-камеру-в-orca-ff-я-ее-видел-а-теперь-она-пропала) |
+| [У меня появилось 2 камеры / как отключить/повернуть камеру](#у-меня-появилось-2-камеры--как-отключитьповернуть-камеру) | [Я установил последнюю версию, а разработчик говорит, что надо обновиться](#я-установил-последнюю-версию-а-разработчик-говорит-что-надо-обновиться) |
+| [Я использую вариант с экраном. Отправляю файл на печать, а на экране температура 0 0 и печать не идёт](#я-использую-вариант-с-экраном-отправляю-файл-на-печать-а-на-экране-температура-0-0-и-печать-не-идет) | [После установки ZMOD мой экран умер, не реагирует на нажатия](#после-установки-zmod-мой-экран-умер-не-реагирует-на-нажатия) |
+| [Чем отличается работа с экраном и без родного экрана](#чем-отличается-работа-с-экраном-и-без-родного-экрана) | [Я хочу удалить ZMOD — мне придётся всё перекалибровать?](#я-хочу-удалить-zmod---мне-придется-все-перекалибровать) |
+| [Can not update MCU](#can-not-update-mcu) | [Что такое макрос? Как его запускать, качать, использовать](#что-такое-макрос-как-его-запускать-качать-использовать) |
+| [Я захожу на принтер через Orca/браузер, а вижу *Welcome to Moonraker*](#я-захожу-на-принтер-через-orcaбраузер-а-вижу-welcome-to-moonraker) | [Я переключил веб-интерфейс и теперь ничего не работает](#я-переключил-веб-интерфейс-и-теперь-ничего-не-работает) |
+| [В ZMOD входит Entware — как им воспользоваться?](#в-zmod-входит-entware---как-им-воспользоваться) | [Что такое откат из прошивки?](#что-такое-откат-из-прошивки) |
+| [AD5X](#ad5x) | [Как обратиться в поддержку к разработчику](#как-обратиться-в-поддержку-к-разработчику) |
+| [Как изменить логотип загрузки](#как-изменить-логотип-загрузки) | [Что такое откат из прошивки?](#что-такое-откат-из-прошивки) |
 
 ### Чем ZMOD отличается от KlipperMod/родной прошивки
 
@@ -81,11 +69,27 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 - Калибровка PID [экструдера](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_extruder) и [стола](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#pid_tune_bed) в том числе через GuppyScreen.
 - Реализован [COLDPULL/Колдпул](https://github.com/ghzserg/zmod/wiki/Filament_ru#coldpull) (очистка сопла) без насилия. Реализация [этого алгоритма](https://t.me/FF_5M_5M_Pro/2836/447172)
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 #### Что есть в ZMOD и чего нет в родной прошивке:
 - Поддержки Moonraker/Fluidd/Mainsail
 - Поддержки Телеграм бота
 - Поддержки Klipper 13
 - Всех функций что перечислены в сравнении с KlipperMod
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ## Хранение настроек
 Доступ к папке **mod_data** через веб интерфейс fluidd.
@@ -99,14 +103,30 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 - Код исполняемый при выключении принтера хранится тут `mod_data/power_off.sh`
 - Код исполняемый при включении принтера хранится тут `mod_data/power_on.sh`
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 ## Известные особенности:
-- Если принтер выполняет какието действия `M109` (прогрев экструдера), `M190`(прогрев стола), калибровку PID - в общем любое действие, которое заставляет приостановится gcod, то родной экран замирает
+- Если принтер выполняет какие-то действия `M109` (прогрев экструдера), `M190`(прогрев стола), калибровку PID - в общем любое действие, которое заставляет приостановится gcod, то родной экран замирает
 - Если перезапускается klipper, то родной экран замерзает (используйте перезапуск через [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Main_ru#new_save_config))
 - После отмены печати, на родном экране надо нажать кнопку Ок (используйте макрос [CLOSE_DIALOGS](https://github.com/ghzserg/zmod/wiki/Main_ru#close_dialogs) или [FAST_CLOSE_DIALOGS](https://github.com/ghzserg
 /zmod/wiki/Main_ru#fast_close_dialogs))
 - Родной экран при загрузке печати всегда грузит профиль `DEFAULT_MESH`, а после окончания печати всегда удаляет профиль `Default`
 
-## Особености версии без родного экрана
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
+## Особенности версии без родного экрана
 - Необходимо удалить весь стартовый gcode и прописать [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print), а в конечный [END_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#end_print)
 - Не работает камера, необходимо запустить альтернативную камеру через макрос [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on)
 - При необходимости, надо вручную прописать параметр `Z_OFFSET` в макросе [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_ru#start_print) или использовать глобальный параметр [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Global_ru#load_zoffset) который загружает Z-offset из глобальных параметров, сохраненных ранее через SET_GCODE_OFFSET. *крот*
@@ -116,6 +136,14 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
   - Протокол: `Octo/Klipper`
   - Имя хоста: `IP_принтера:7125`
   - Url-адрес хоста: `IP_принтера`
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Я использую вариант с экраном. Отправляю файл на печать, а на экране температура 0 0 и печать не идет.
 
@@ -128,11 +156,27 @@ M104 S[nozzle_temperature_initial_layer]
 Без этих строчек экран принтера не знает до какой температуры надо греть сопло и стол.
 *бегемот*
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 ### После установки ZMOD мой экран умер, не реагирует на нажатия.
 
 - [Установите последнее обновление родной прошивки и ZMOD](https://github.com/ghzserg/zmod/wiki/Recomendations#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B5-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%B5-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B8-%D0%B8-zmod)
 - Прочитайте [особенности работы](#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8) *бизон*
 - Вы могли отключить экран. Включите его макросом [DISPLAY_ON](https://github.com/ghzserg/zmod/wiki/System_ru#display_on)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Надо ли менять что-то в стартовом коде
 
@@ -145,6 +189,9 @@ M190 S[bed_temperature_initial_layer_single]
 M104 S[nozzle_temperature_initial_layer]
 SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
 ```
+
+```START_PRINT EXTRUDER_TEMP= BED_TEMP=``` должно писаться в одну строку
+
 А конечный код на:
 ```
 END_PRINT
@@ -171,6 +218,14 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 *енот*
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 ### Как работает Z-Offset
 
 При работе с экраном мод никак не вмешивается в работу z-offset. 
@@ -187,7 +242,7 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 ### Какие есть варианты снятия карты стола?
 
-Если вы хотите включить автокалибровку при каждой печати, введите 1 раз в консоль fluidd/mainsail:
+Если вы хотите включить авто калибровку при каждой печати, введите 1 раз в консоль fluidd/mainsail:
 ```
 SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 ```
@@ -200,7 +255,7 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
 - `auto` - она автоматически подгружается при включении принтера. 
 
 Если вы хотите использовать другую карту при печати(например `moya_karta_na_80_gradusov`), то:
-- Надо выключить автокалибровку в глобальных параметрах
+- Надо выключить авто калибровку в глобальных параметрах
 
   ```SAVE_ZMOD_DATA PRINT_LEVELING=0```
 - Снять заранее карту стола через макрос [AUTO_FULL_BED_LEVEL](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B-%D0%B8-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-%D0%B2%D0%BE-fluidd). 
@@ -216,6 +271,14 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
   ```BED_MESH_PROFILE LOAD=moya_karta_na_80_gradusov```
 
   Убедитесь что у вас используется одна и таже карта в профиле прутка и `START_PRINT`, или отключите очистку сопла в `START_PRINT`, запуская ее через профиль прутка.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 #### Через глобальные параметры
 
@@ -241,6 +304,14 @@ SAVE_ZMOD_DATA CLOSE_DIALOGS=2 PRINT_LEVELING=1 USE_KAMP=1
   Для включения этой возможности нужно настроить один раз макрос [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_ru#save_zmod_data), параметр [USE_KAMP](https://github.com/ghzserg/zmod/wiki/Global_ru#zshaper)
 
   ```SAVE_ZMOD_DATA USE_KAMP=1``` *(нужно вводить к консоль Fluidd/Mainsail)*. В этом случае, будет использоваться адаптивная карта стола везде, где возможно, в том числе и при снятии карты стола родным экраном по сети. 
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 #### Через изменение стартового кода и макрос START_PRINT
 
@@ -272,6 +343,14 @@ M104 S[nozzle_temperature_initial_layer]
 3. В противном случае, если стоит `FORCE_CAMP=True`, то снимается KAMP
 4. В противном случае, если не загружена карта стола (родная голова всегда грузит карту `MESH_DATA`) или если `FORCE_LEVELING=True`, то запускается построение карты стола, но она сама не сохраняется
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 #### Через макросы и кнопки во Fluidd
 
 Если вы не хотите использовать макрос `START_PRINT` и глобальные параметры, то доступны следующие макросы:
@@ -289,6 +368,14 @@ M104 S[nozzle_temperature_initial_layer]
   ```KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]```
 - BED_MESH_CALIBRATE - снятие карты стола стандартным макросом klipper. **Не рекомендуется использовать**, т.к. не производится очистка сопла, а значит результаты будут некорректными. **Адаптивная карта  стола  из Orca, совсем не рекомендуется**, т.к. в ней нет рандомизации снятия точек, а это значит что при печати одинаковых моделей сопло каждый раз будет брать замеры в одних и тех же точках, что приведет к появлению микролунок, и как следствие к некорректной карте стола.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 #### Используя стандартные команды KLIPPER
 
 Для работы с MESH, есть стандартные макросы Klipper:
@@ -302,6 +389,14 @@ M104 S[nozzle_temperature_initial_layer]
 - [CLEAR_NOZZLE](https://github.com/ghzserg/zmod/wiki/Global_ru#clear_nozzle) - Очистка сопла как в родной прошивке
 - Параметр [PRECLEAR](https://github.com/ghzserg/zmod/wiki/Global_ru#preclear) - Дополнительная очистка сопла при снятии карты стола.
 - Параметр [CLEAR](https://github.com/ghzserg/zmod/wiki/Global_ru#clear) - четыре алгоритма (можно добавить свой) очистки сопла линией, перед печатью.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Почему в документации периодически встречаются названия животных?
 
@@ -318,6 +413,14 @@ M104 S[nozzle_temperature_initial_layer]
 - [Список Макросов](https://github.com/ghzserg/zmod/wiki/Macros)
 - [Хранение настроек](#%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BA)
 - [Известные особенности](#%D0%B8%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Чем отличается работа с экраном и без родного экрана
  
@@ -337,6 +440,14 @@ M104 S[nozzle_temperature_initial_layer]
 
 И перейти на протокол Octo/Klipper
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 ### Я хочу удалить ZMOD - мне придется все перекалибровать?
 
 Нет - все настройки сохраняются
@@ -355,6 +466,14 @@ M104 S[nozzle_temperature_initial_layer]
 - Вызовите макрос [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_ru#camera_on)
 
 Прочитайте: [Я установил принтер, а ZMOD спрятал мою камеру!](https://github.com/ghzserg/zmod/wiki/FAQ#%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D0%BB-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80-%D0%B0-zmod-%D1%81%D0%BF%D1%80%D1%8F%D1%82%D0%B0%D0%BB-%D0%BC%D0%BE%D1%8E-%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D1%83-%D0%B2-orca-ff-%D1%8F-%D0%B5%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BB-%D0%B0-%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D1%8C-%D0%BE%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%BF%D0%B0%D0%BB%D0%B0)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Я установил принтер, а ZMOD спрятал мою камеру! В Orca-FF я ее видел, а теперь она пропала!
  
@@ -377,6 +496,14 @@ M104 S[nozzle_temperature_initial_layer]
 
 На роутере поставьте *статический ip адрес для принтера* иначе он будет меняться, а камера  отваливаться.
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 ### У меня появилось 2 камеры / как отключить/повернуть камеру
 
 Если у вас нет камеры, или настройки автоматической камеры вас не устраивают, то через Fluidd/Mainsail нужно открыть файл `mod_data/user.moonraker.conf`
@@ -395,6 +522,13 @@ enabled: false
 rotation: 90
 ```
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Я установил последнюю версию, а разработчик говорит что надо обновиться.
 
@@ -404,6 +538,14 @@ rotation: 90
 - Перезагрузите принтер
 
 <img width="1239" height="535" alt="image" src="https://github.com/user-attachments/assets/b42c4ce9-1c0a-45c0-a20c-36919a27d648" />
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Can not update MCU
 
@@ -424,6 +566,14 @@ rotation: 90
 
 Отличие `REBOOT` от `FIRMWARE_RESTART` в том, что `REBOOT` перезагружает linux, а с ним и Klipper на материнской плате, `FIRMWARE_RESTART` частично перезапускает klipper и полностью перезапускает MCU
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 ### Что такое МАКРОС? Как его запускать, качать использовать.
 
 Макрос - это небольшая программа на языке Klipper/Gcode. 
@@ -434,6 +584,14 @@ rotation: 90
 *ежик*
 
 [Список макросов](https://github.com/ghzserg/zmod/wiki/Macros)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Я захожу на принтер через Orca/браузер, а вижу Welcome to Moonraker
 
@@ -459,6 +617,14 @@ rotation: 90
 `http://ИП_ПРИНТЕРА/`
 
 Если не помогает, то использовать другой браузер: Firefox, Chrome, Yandex, Opera и т.д.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### В ZMOD входит Entware - как им воспользоваться?
 
@@ -488,6 +654,14 @@ export PATH="$PATH:/opt/bin/:/opt/sbin/"
 - /opt/tmp
 - /opt/usr
 - /opt/var
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Что такое откат из прошивки?
 
@@ -537,9 +711,25 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 SET_RETRACTION RETRACT_LENGTH={if not is_nil(filament_retraction_length[current_extruder])}[filament_retraction_length[current_extruder]]{else}[retraction_length]{endif} RETRACT_SPEED={if not is_nil(filament_retraction_speed[current_extruder])}[filament_retraction_speed[current_extruder]]{else}[retraction_speed]{endif}
 ```
 
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
 ### AD5X
 
 [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### help
 
@@ -555,6 +745,14 @@ SET_RETRACTION RETRACT_LENGTH={if not is_nil(filament_retraction_length[current_
 7. Выполнить [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Zmod_ru#tar_config) - сохранить лог файлы
 8. Выложить одно сообщение с описанием и файлом `config.tar`
 9. [Добавить сообщение об ошибке](https://github.com/ghzserg/zmod/issues)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
 
 ### Как изменить логотип загрузки
 
@@ -573,3 +771,11 @@ SET_RETRACTION RETRACT_LENGTH={if not is_nil(filament_retraction_length[current_
 - Нужно установить мод
 - Загрузить в папку `mod_data/logo` файл [boot.bmp](https://github.com/ghzserg/zmod/releases/download/R/boot.bmp)
 - Перезагрузить принтер
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
