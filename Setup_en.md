@@ -475,6 +475,7 @@ The stock screen is the primary tool for Z-Offset adjustment. It automatically m
     <img width="418" height="73" alt="image" src="https://github.com/user-attachments/assets/96d644b3-9c52-44d1-9a7c-18ccbac61796" />
 
     <img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/0f282f39-dec1-4488-9317-4e1395747277" />
+3.  If you want to transfer z-offset from native screen to non-native screen mode, call the macro ```LOAD_ZOFFSET_NATIVE``` it will read the z-offset value from the native screen and apply it to non-native screen mode.
 
 **Key Advantages:**
 *   **Automatically saved.** Regardless of the adjustment method (screen or web interface), the Z-Offset value is automatically saved and automatically applied on the next print.
