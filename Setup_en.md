@@ -47,6 +47,8 @@
 
 ## Installing the Mod
 
+[Video](https://www.youtube.com/watch?v=2sfb2OtY7wM)
+
 1. **[Restore the printer to factory settings](https://github.com/ghzserg/zmod/wiki/Setup_en#restoring-printer-to-factory-settings-required-for-mod-installation).**  [AD5X Warning](https://github.com/ghzserg/zmod/wiki/Setup_en#ad5x-warning)
 2. Format a USB drive to FAT/FAT16/FAT32.
 3. Copy the [mod file](https://github.com/ghzserg/zmod/releases/) to the USB root directory:
