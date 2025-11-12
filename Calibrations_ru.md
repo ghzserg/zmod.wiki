@@ -38,6 +38,7 @@
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_ru#belts_shaper_calibration">BELTS_SHAPER_CALIBRATION</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_ru#bed_level_screws_tune">BED_LEVEL_SCREWS_TUNE</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Calibrations_ru#load_zoffset_native">LOAD_ZOFFSET_NATIVE</a></td>
  </tr>
 </tbody>
 </table>
@@ -203,7 +204,21 @@ M104 S[nozzle_temperature_initial_layer]
 
 [Какие есть варианты снятия карты стола?](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B5%D1%81%D1%82%D1%8C-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B-%D1%81%D0%BD%D1%8F%D1%82%D0%B8%D1%8F-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0)
 
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/Main_ru)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Calibrations)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Global_ru)
+
+</div>
+
 ---
+
+### LOAD_ZOFFSET_NATIVE
+
+Перенести настройки z-offset с родного экрана в режим без экрана
+
+[Как работает Z-Offset на вашем принтере](https://github.com/ghzserg/zmod/wiki/Setup#%D0%BA%D0%B0%D0%BA-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82-z-offset-%D0%BD%D0%B0-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5)
 
 <div align="center">
 
@@ -212,3 +227,5 @@ M104 S[nozzle_temperature_initial_layer]
 [![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Global_ru)
 
 </div>
+
+---
