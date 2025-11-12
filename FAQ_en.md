@@ -195,7 +195,7 @@ And the end code with:
 END_PRINT
 ```
 
-For correct layer counting in Fluidd, add to the layer change code:
+For correct layer counting in Fluidd, add to the before layer change code:
 ```
 SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 ```
