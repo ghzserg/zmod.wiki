@@ -86,11 +86,13 @@
     ```
     
     The end code should be this:
+
     ```END_PRINT```
     
     <img width="612" height="443" alt="image" src="https://github.com/user-attachments/assets/0dfd8840-c183-4d33-92aa-46f882b8c32c" /> 
     
-    Code for changing the layer to this one: 
+    Code for before changing the layer to this one:
+
     ```SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}``` 
     
     <img width="449" height="153" alt="image" src="https://github.com/user-attachments/assets/705fb49e-2c6b-451b-9b99-9d8d1f0e80f8" />
