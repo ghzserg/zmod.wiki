@@ -488,6 +488,13 @@ The stock screen is the primary tool for Z-Offset adjustment. It automatically m
 *   **When working without the stock screen**, first execute the command ```SAVE_ZMOD_DATA LOAD_ZOFFSET=1```.
 *   The system will save everything itself. You have nothing to worry about.
 
+> [!CAUTION]
+> You cannot use `Z_OFFSET_APPLY_ENDSTOP` on this printer.
+>
+> You cannot change ```[probe] z_offset: ``` in ```printer.cfg``` or ```printer.base.cfg```.
+>
+> Because the native screen and the ```START_PRINT``` macro load the offset at the start of printing.
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#calibration)
