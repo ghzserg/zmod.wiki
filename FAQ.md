@@ -197,7 +197,7 @@ SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
 END_PRINT
 ```
 
-Чтобы корректно считались слои во Fluidd, в код смены слоя прописать:
+Чтобы корректно считались слои во Fluidd, в код перед сменой слоя прописать:
 ```
 SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 ```
