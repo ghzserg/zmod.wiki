@@ -491,6 +491,11 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 *   **При работе без родного экрана**, сначала выполните команду ```SAVE_ZMOD_DATA LOAD_ZOFFSET=1```.
 *   Система сама всё сохранит. Вам не о чем беспокоиться.
 
+> [!CAUTION]
+> На этом принтере нельзя использовать `Z_OFFSET_APPLY_ENDSTOP`
+> И нельзя менять ```[probe] z_offset: ``` в ```printer.cfg``` или ```printer.base.cfg```
+> Т.к. родной экран и макрос ```START_PRINT``` подгружают офсет в начале печати.
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Калибровка)
