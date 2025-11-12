@@ -478,6 +478,7 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
     <img width="418" height="73" alt="image" src="https://github.com/user-attachments/assets/96d644b3-9c52-44d1-9a7c-18ccbac61796" />
 
     <img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/0f282f39-dec1-4488-9317-4e1395747277" />
+3.  Если вы хотите перенести z-offset с родного экрана в режим без родного экрана вызовите макрос ```LOAD_ZOFFSET_NATIVE``` он считает значение z-offset с родного экрана и применит его для режима без родного экрана.
 
 **Ключевые преимущества:**
 *   **Сохраняется автоматически.** Вне зависимости от способа регулировки (экран или веб-интерфейс), значение Z-Offset автоматически сохраняется и автоматически применяется при следующей печати.
