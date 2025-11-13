@@ -130,3 +130,11 @@ Fix E0011 Off
 Перевод 5MPro в 5M
 
 [Adventurer5MPro-3.1.3-2.2.3-20250107-Factory-PRO25M.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-3.1.3-2.2.3-20250107-Factory-PRO25M.tgz)
+
+# 5X gcode
+
+- [3DBenchy_PLA.3mf](https://github.com/ghzserg/zmod/releases/download/R/3DBenchy_PLA.3mf)
+- [FlashForge-TestModel-01.3mf](https://github.com/ghzserg/zmod/releases/download/R/FlashForge-TestModel-01.3mf)
+- [OrcaPlug_PLA.3mf](https://github.com/ghzserg/zmod/releases/download/R/OrcaPlug_PLA.3mf)
+- [Earphone.support_PLA.3mf](https://github.com/ghzserg/zmod/releases/download/R/Earphone.support_PLA.3mf)
+- [FISH_PLA.3mf](https://github.com/ghzserg/zmod/releases/download/R/FISH_PLA.3mf)
