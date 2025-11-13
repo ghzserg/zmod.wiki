@@ -27,7 +27,7 @@
 | [I Access the Printer via Orca/Browser and See "Welcome to Moonraker"](#i-access-the-printer-via-orcabrowser-and-see-welcome-to-moonraker) | [I Switched the Web Interface, and Now Nothing Works](#i-switched-the-web-interface-and-now-nothing-works) |
 | [Entware in ZMOD: How to Use It](#entware-in-zmod-how-to-use-it) | [What is Firmware Retraction?](#what-is-firmware-retraction) |
 | [AD5X Specifics](#ad5x-specifics) | [How to Contact Support](#how-to-contact-support) |
-| [How to change the boot logo](#how-to-change-the-boot-logo) | — |
+| [How to change the boot logo](#how-to-change-the-boot-logo) | [No trigger on probe after full movement](#no-trigger-on-probe-after-full-movement) |
 
 ---
 
