@@ -793,7 +793,7 @@ SET_RETRACTION RETRACT_LENGTH={if not is_nil(filament_retraction_length[current_
 horizontal_move_z: 5
 ```
 
-Аппаратно - все винты долдны быть отрегулированы и у стола не должно быть перекосов.
+Аппаратно - все винты должны быть отрегулированы и у стола не должно быть перекосов.
 
 <div align="center">
 
