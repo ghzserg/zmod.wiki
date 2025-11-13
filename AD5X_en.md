@@ -10,8 +10,9 @@
    - 🔧 [Basic Parameters](#basic-parameters-most-frequently-adjusted)
    - ⚙️ [Advanced Parameters](#advanced-parameters-do-not-adjust-if-unsure-of-the-result)
 7. [Add custom filament types](#7-add-custom-filament-types)
-8. [Fixing Trash Bin and Filament Cutting Knife Operation](#8-fixing-trash-bin-and-filament-cutting-knife-operation)
-9. [IFS commands](#9-ifs-commands)
+8. [Add custom filament types](#8-add-custom-colors)
+9. [Fixing Trash Bin and Filament Cutting Knife Operation](#9-fixing-trash-bin-and-filament-cutting-knife-operation)
+10. [IFS commands](#10-ifs-commands)
 
 ### [Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
 - [**bambufy**](https://github.com/function3d/bambufy) - Bambu Studio compatibility, better prime towers, accurate estimates, waste reduction
