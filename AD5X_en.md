@@ -238,7 +238,7 @@ Where NEWTYPE is replaced with the desired filament type (e.g., HIPS), and the n
 
 ---
 
-## **8. Add your own AD5X colors**
+## **8. Add custom colors**
 
 To add or rename a color, open ```mod_data/colors/en.cfg``` (use your language instead of en):
 
