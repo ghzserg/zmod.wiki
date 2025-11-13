@@ -662,3 +662,25 @@ Removing the mod will restore the original logo. If this doesn't happen on the A
 </div>
 
 ---
+
+### No trigger on probe after full movement
+
+This error usually occurs if the z-axis isn't raised enough during measurement.
+
+This can be fixed programmatically as follows:
+
+Add to ```mod_data/user.cfg```
+```
+[bed_mesh]
+horizontal_move_z: 5
+```
+
+Hardware - all screws must be adjusted and the bed must not be warped.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---

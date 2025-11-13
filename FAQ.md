@@ -779,3 +779,25 @@ SET_RETRACTION RETRACT_LENGTH={if not is_nil(filament_retraction_length[current_
 </div>
 
 ---
+
+### No trigger on probe after full movement
+
+Ошибка в основном возникает, если подъема оси z при замере недостаточно.
+
+Програмно это правится вот так:
+
+Внести в ```mod_data/user.cfg```
+```
+[bed_mesh]
+horizontal_move_z: 5
+```
+
+Аппаратно - все винты долдны быть отрегулированы и у стола не должно быть перекосов.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
