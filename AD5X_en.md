@@ -235,7 +235,52 @@ Where NEWTYPE is replaced with the desired filament type (e.g., HIPS), and the n
 
 ```IFS_PRINT_DEFAULTS``` - displays available filament types and their melting points
 
-## 8. Fixing Trash Bin and Filament Cutting Knife Operation
+---
+
+## **8. Add your own AD5X colors**
+
+To add or rename a color, open ```mod_data/colors/en.cfg``` (use your language instead of en):
+
+Add a new color or rename an existing one.
+
+To display the color name, the color name must begin with an underscore ```_```
+
+Example:
+```
+{
+"ffffff": "white",
+"fffff1": "_transparent",
+"fef043": "bright yellow",
+"dcf478": "light green",
+"0acc38": "green",
+"067749": "dark green",
+"0c6283": "blue-green",
+"0de2a0": "turquoise",
+"75d9f3": "cyan",
+"45a8f9": "blue",
+"2750e0": "dark blue",
+"46328e": "violet",
+"a03cf7": "bright violet",
+"f330f9": "purple",
+"d4b0dc": "lilac",
+"f95d73": "pink",
+"f72224": "red",
+"7c4b00": "brown",
+"f98d33": "orange",
+"fdebd5": "beige",
+"d3c4a3": "light brown",
+"af7836": "terracotta",
+"898989": "gray",
+"bcbcbc": "light gray",
+"161616": "black"
+}
+```
+
+The text ```_transparent``` will be displayed on buttons.
+
+---
+
+## 9. Fixing Trash Bin and Filament Cutting Knife Operation
 
 [Alternative version of the instructions](https://github.com/ghzserg/zmod/wiki/Setup_en#ad5x-warning)
 
@@ -312,12 +357,11 @@ Write this number to the file `/rw/Adventurer5M.json`. The bin is calibrated.
 
 Write these numbers to the file `/rw/Adventurer5M.json`. The knife is calibrated.
 
----
-
 Restart the printer — everything is ready.
 
+---
 
-## **9. IFS commands**
+## **10. IFS commands**
 - IFS_F10 - Insert filament
 - IFS_F11 - Remove filament
 - IFS_F13 - IFS state
