@@ -43,10 +43,13 @@
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Добавлен глобальный параметр [REMOVE_FILAMENT](https://github.com/ghzserg/zmod/wiki/Global_ru#remove_filament) - извлечь филамент после печати
 * Добавлен [плагин рекомендуемых настроек](https://github.com/ghzserg/recommend)
 * Добавлен чешский язык
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Добавлена кнопка левелинга
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Исправления для Klipper 13
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Исправление чистки сопла
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Убран хруст IFS
 * Исправление PURGE_LINE, не печтает по поддержкам
 * Исправлен удар о край при повторной печати
+* Исправлены весы, когда  они показывают несколько тонн
 * Исправлено отключение chamber_fan после окончания печати
 * Исправлено отображение оставшегося времени в гуппи для не русского языка
 
