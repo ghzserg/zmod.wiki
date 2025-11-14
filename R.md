@@ -28,6 +28,7 @@
 - [1.0.8](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.0.8-1.0.5-20250418-Factory.tgz)
 - [1.1.6](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.1.6-1.1.0-3.0.6-20250722.tgz)
 - [1.1.7](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.1.7-1.1.0-3.0.6-20250912-Factory.tgz)
+- [1.1.9](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.1.9-1.1.0-3.0.6-20251107-Factory.tgz)
 
 ## AD5M native firmware (AD5M родная прошивка)
 - [3.1.3](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-3.1.3-2.2.3-20250107-Factory.tgz)
