@@ -101,6 +101,10 @@
 
     <img width="449" height="153" alt="image" src="https://github.com/user-attachments/assets/705fb49e-2c6b-451b-9b99-9d8d1f0e80f8" />
 
+    Необходимо переключиться на протокол "Octo/Klipper":
+      - Протокол: `Octo/Klipper`
+      - Имя хоста: `IP_принтера:7125`
+      - Url-адрес хоста: `IP_принтера` или `IP_принтера:80`
 
     <img width="673" height="467" alt="image" src="https://github.com/user-attachments/assets/70d5da64-0604-44e5-9102-887b758b5cf0" />
     <img width="473" height="395" alt="image" src="https://github.com/user-attachments/assets/ca4c5330-dc88-4372-a3c8-51527ae76146" />
