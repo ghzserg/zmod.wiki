@@ -40,18 +40,27 @@
 - [3.2.3](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-3.2.3-2.2.3-20251017-Factory.tgz)
 
 # Installing full firmware on AD5X
+
+Installation takes a long time, up to an hour.
+
 Download to flash drive
 - [AD5X-factory-1.0.9.tgz](https://github.com/ghzserg/zmod/releases/download/R/AD5X-factory-1.0.9.tgz)
 - [AD5X-factory.tar.xz](https://github.com/ghzserg/zmod/releases/download/R/AD5X-factory.tar.xz)
 - After the update, if you need to reflash the MCU, install [AD5X](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.1.7-1.1.0-3.0.6-20250912-Factory.tgz)
 
 # Установка полной прошивки на AD5X
+
+Установка занимает много времени до часа.
+
 Загрузите на флешку 
 - [AD5X-factory-1.0.9.tgz](https://github.com/ghzserg/zmod/releases/download/R/AD5X-factory-1.0.9.tgz)
 - [AD5X-factory.tar.xz](https://github.com/ghzserg/zmod/releases/download/R/AD5X-factory.tar.xz)
 - После обновления, если вам надо перешить MCU установите [AD5X](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.1.7-1.1.0-3.0.6-20250912-Factory.tgz)
 
 # Installing full firmware on FF5M
+
+Installation takes a long time, up to an hour.
+
 Download to flash drive
 - [Adventurer5M-factory-3.1.3.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-factory-3.1.3.tgz)
 - [Adventurer5M-factory.tar.xz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-factory.tar.xz)
@@ -59,6 +68,9 @@ Download to flash drive
 - After the update, if you need to reflash the MCU, install [Adventurer5M-3.1.9-2.2.3-20250807-Factory.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-3.1.9-2.2.3-20250807-Factory.tgz)
 
 # Установка полной прошивки на FF5M
+
+Установка занимает много времени до часа.
+
 Загрузите на флешку 
 - [Adventurer5M-factory-3.1.3.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-factory-3.1.3.tgz)
 - [Adventurer5M-factory.tar.xz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-factory.tar.xz)
