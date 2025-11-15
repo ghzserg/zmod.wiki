@@ -313,7 +313,7 @@ Documentation is often unread, though 90% of questions are answered here. To ver
 - [Recommendations](https://github.com/ghzserg/zmod/wiki/Recomendations_en)
 - [Setup/Update/Uninstall](https://github.com/ghzserg/zmod/wiki/Setup_en)
 - [Macros](https://github.com/ghzserg/zmod/wiki/Macros_en)
-- [Known Issues](#known-issues)
+- [Known Issues](#known-peculiarities)
 
 <div align="center">
 
