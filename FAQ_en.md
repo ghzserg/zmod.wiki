@@ -74,7 +74,7 @@ ast_close_dialogs)).
 - FlashForge protocol is unsupported (handled by the screen). Use "Octo/Klipper":
   - Protocol: `Octo/Klipper`
   - Hostname: `printer_IP:7125`
-  - URL: `printer_IP`
+  - URL: `printer_IP` or `printer_IP:80`
 
 <div align="center">
 

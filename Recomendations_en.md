@@ -152,7 +152,7 @@ The native FF protocol occasionally transfers corrupted files and lacks metadata
 2. Set:
    - **Protocol**: `Octo/Klipper`
    - **Hostname**: `Printer_IP:7125`
-   - **Host URL**: `Printer_IP`
+   - **Host URL**: `Printer_IP` or `Printer_IP:80`
 
 If using Mainsail, specify only these thumbnail sizes: ```140x110/PNG, 64x64/PNG```
 
