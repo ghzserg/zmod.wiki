@@ -68,6 +68,9 @@
 11. **Открыть в браузере ip принтера**
     <img width="800" height="480" alt="main" src="https://github.com/user-attachments/assets/a0466fa8-03e8-458d-8cc5-c1efb8f565ac" />
     <img width="800" height="480" alt="ip" src="https://github.com/user-attachments/assets/1d7dd5fa-86f4-4b1a-bd42-364619b20229" />
+    
+    Если веб интерфейс не открывается, значит родная прошивка деактивировала мод. Чтобы его включить нужно записать на USB флэш файл [AD5X-ENABLE-zmod.tgz](https://github.com/ghzserg/zmod/releases/download/R/AD5X-ENABLE-zmod.tgz) и [активировать мод](https://github.com/ghzserg/zmod/wiki/R/#ad5x-enable-zmodtgz).
+     
 12. Перейти в `Настройки` -> `Обновления ПО` 
 13. Нажать `Проверить обновления`, подождать пока обновления проверятся
 14. Нажать **Обновление** и обновить все компоненты.
