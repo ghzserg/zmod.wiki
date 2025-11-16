@@ -47,6 +47,7 @@
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Исправления для Klipper 13
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Исправление чистки сопла
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Убран хруст IFS
+* Проверка обновлений после окончания печати
 * При снятии стола через Fluidd/Mainsail сбрасываются тензы. Но пользователь сам должен очищать сопло и прогревать заранее стол.
 * Исправление PURGE_LINE, не печтает по поддержкам
 * Исправлен удар о край при повторной печати
