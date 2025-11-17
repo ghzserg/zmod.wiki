@@ -28,6 +28,7 @@
 | [Entware in ZMOD: How to Use It](#entware-in-zmod-how-to-use-it) | [What is Firmware Retraction?](#what-is-firmware-retraction) |
 | [AD5X Specifics](#ad5x-specifics) | [How to Contact Support](#how-to-contact-support) |
 | [How to change the boot logo](#how-to-change-the-boot-logo) | [No trigger on probe after full movement](#no-trigger-on-probe-after-full-movement) |
+| [WeightValue](#weightvalue) | - |
 
 ---
 
@@ -677,6 +678,24 @@ horizontal_move_z: 5
 ```
 
 Hardware - all screws must be adjusted and the bed must not be warped.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
+### WeightValue
+
+WeightValue is the value on the load cells in grams. It is displayed in degrees, as it is implemented through the temperature sensor interface. Therefore, Fluidd and Mainsail display degrees.
+
+What is this sensor for?
+
+ It can be used to measure zoffset via the [g28_tenz](https://github.com/ghzserg/g28_tenz) plugin
+- You can stop printing if the nozzle hits the part or the part is torn off. [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control)
+- Without resetting it, the table map will be measured incorrectly.
 
 <div align="center">
 

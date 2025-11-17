@@ -26,7 +26,7 @@
 | [В ZMOD входит Entware — как им воспользоваться?](#в-zmod-входит-entware---как-им-воспользоваться) | [Что такое откат из прошивки?](#что-такое-откат-из-прошивки) |
 | [AD5X](#ad5x) | [Как обратиться в поддержку к разработчику](#как-обратиться-в-поддержку-к-разработчику) |
 | [Как изменить логотип загрузки](#как-изменить-логотип-загрузки) | [Что такое откат из прошивки?](#что-такое-откат-из-прошивки) |
-| [No trigger on probe after full movement](#no-trigger-on-probe-after-full-movement) | - |
+| [No trigger on probe after full movement](#no-trigger-on-probe-after-full-movement) | [WeightValue](#weightvalue) |
 
 ### Чем ZMOD отличается от KlipperMod/родной прошивки
 
@@ -795,6 +795,24 @@ horizontal_move_z: 5
 ```
 
 Аппаратно - все винты должны быть отрегулированы и у стола не должно быть перекосов.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
+### WeightValue
+
+WeightValue - это значение на тензодатчиках в граммах. Оно тображается в градусах, т.к реализовано через интерфейс термодатчика. Поэтому Fluidd и Mainsail отображают градусы.
+
+Зачем нужен этот датчик?
+
+- С его помощью можно замерять zoffset через плагин [g28_tenz](https://github.com/ghzserg/g28_tenz)
+- Можно прекращать печать, если сопло ударилось о деталь или детать была оторвана. [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control)
+- Без его сброса замер карты стола  будет некорректным
 
 <div align="center">
 
