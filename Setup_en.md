@@ -77,7 +77,8 @@
 13. Activate [plugin with recommendations](https://github.com/ghzserg/recommend/blob/main/Readme.md) ```ENABLE_PLUGIN name=recommend``` 
     <img width="864" height="87" alt="image" src="https://github.com/user-attachments/assets/ca96c67f-cc58-4655-8fdf-9554d1a489a3" />
 12. [Send Files via "Octo/Klipper" for Printing](https://github.com/ghzserg/zmod/wiki/Recomendations_en#send-files-via-octoklipper-for-printing)
-    You need to switch to the Octo/Klipper protocol:
+
+    You **need to switch to the Octo/Klipper protocol**:
     - Protocol: `Octo/Klipper`
     - Hostname: `Printer_IP:7125`
     - Host URL: `Printer_IP` or `Printer_IP:80`
