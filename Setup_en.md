@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | [Restoring Printer to Factory Settings](#restoring-printer-to-factory-settings-required-for-mod-installation) | [Installing the Mod](#installing-the-mod) |
-| [Updating the Mod](#updating-the-mod) | [How to Update Stock Firmware](#how-to-update-stock-firmware) |
+| [Updating the Mod](#updating-the-mod) | [How to Update Stock Firmware](#updating-stock-firmware) |
 | [Removing - Temporarily Disabling the Mod](#removing-or-temporarily-disabling-the-mod) | [Using a Stable Release Branch](#using-a-stable-release-branch) |
 | [Boot Recovery](#boot-recovery) | [Support Mod Development](#support-mod-development) |
 
