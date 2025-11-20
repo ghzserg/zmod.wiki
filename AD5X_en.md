@@ -394,3 +394,9 @@ silk_count: 1
 stall_count: 1
 filament_NEWTYPE: 300
 ```
+
+## IFS: sensor error: Serial communication error: read failed: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+
+This error occurs when the native display and the mod access the IFS simultaneously.
+
+It's best to reduce the native display lifetime to 10 seconds: ```SAVE_ZMOD_DATA DISPLAY_OFF_TIMEOUT=10```
