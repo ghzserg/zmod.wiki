@@ -77,15 +77,6 @@ Download to flash drive
 - `config.tar`, если вы его ранее делали через `TAR_CONFIG`
 - После обновления, если вам надо перешить MCU установите [Adventurer5M-3.1.9-2.2.3-20250807-Factory.tgz](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5M-3.1.9-2.2.3-20250807-Factory.tgz)
 
-
-# AD5X-1.0.7-1.0.7-FIXED.tgz
-
-Это прошивка версии 1.1.1 с версией экрана 1.0.7, и в ней корректно работает очистка сопла
-
-This is firmware version 1.1.1 with screen version 1.0.7, and nozzle cleaning works correctly in it
-
-[AD5X-1.0.7-1.0.7-FIXED.tgz](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.0.7-1.0.7-FIXED.tgz)
-
 # AD5X-ENABLE-zmod.tgz
 
 Включение zmod на AD5X после  обновления родной прошивки, позволяет активировать мод без полной его переустановки
@@ -161,4 +152,12 @@ Fix E0011 Off
 - [addmd5-darwin-arm64](https://github.com/asd2003ru/addmd5/releases) (MacOS Silicon)
 - [addmd5-linux-amd64](https://github.com/asd2003ru/addmd5/releases) (Linux)
 - [addmd5-windows-amd64.exe](https://github.com/asd2003ru/addmd5/releases) (Windows)
+
+# AD5X-1.0.7-1.0.7-FIXED.tgz
+
+Это прошивка версии 1.1.1 с версией экрана 1.0.7, и в ней корректно работает очистка сопла
+
+This is firmware version 1.1.1 with screen version 1.0.7, and nozzle cleaning works correctly in it
+
+[AD5X-1.0.7-1.0.7-FIXED.tgz](https://github.com/ghzserg/zmod/releases/download/R/AD5X-1.0.7-1.0.7-FIXED.tgz)
 
