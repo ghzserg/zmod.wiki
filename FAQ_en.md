@@ -28,7 +28,7 @@
 | [Entware in ZMOD: How to Use It](#entware-in-zmod-how-to-use-it) | [What is Firmware Retraction?](#what-is-firmware-retraction) |
 | [AD5X Specifics](#ad5x-specifics) | [How to Contact Support](#how-to-contact-support) |
 | [How to change the boot logo](#how-to-change-the-boot-logo) | [No trigger on probe after full movement](#no-trigger-on-probe-after-full-movement) |
-| [WeightValue](#weightvalue) | - |
+| [WeightValue](#weightvalue) | [MCU Protocol error](#mcu-protocol-error) |
 
 ---
 
@@ -697,6 +697,53 @@ What is this sensor for?
  It can be used to measure zoffset via the [g28_tenz](https://github.com/ghzserg/g28_tenz) plugin
 - You can stop printing if the nozzle hits the part or the part is torn off. [NOZZLE_CONTROL](https://github.com/ghzserg/zmod/wiki/Global_ru#nozzle_control)
 - Without resetting it, the table map will be measured incorrectly.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
+
+### MCU Protocol error
+
+Here are some errors that depend on the MCU:
+- MCU Protocol error
+- Unknown temperature sensor flashforge_loadcell
+- Required MCU command
+
+The essence of all these errors is that the Klipper version does not match the MCU version.
+
+You can view the MCU version in the System tab.
+
+<img width="700" height="396" alt="{9CCFD772-CCDB-42ED-B952-DA15231DCF68}" src="https://github.com/user-attachments/assets/80e6a573-b372-4620-a7bc-7cbf020bc874" />
+
+<img width="438" height="277" alt="{52EC8847-ACAB-461D-A9FA-633CDAF180CC}" src="https://github.com/user-attachments/assets/9bba3ff2-9a0e-4aa6-8327-f93fd1b46c3a" />
+
+For example, you are running Klipper 13, but the MCU used is from Klipper 11 or 12.
+
+Or vice versa. You're running native Klipper, but you've loaded an MCU for Klipper 13.
+
+If your MCU version starts with ```?-20230317_182329-ubuntu20-virtual-machine```, then you've loaded an MCU for Klipper 12 (AD5X) or Klipper 11 (Ad5M/Ad5mPro).
+
+Accordingly, zMod needs to load native Klipper.
+
+- Go to ```mod_data/variables.cfg``` and delete the line ```klipper13 = 1```.
+- Save the file
+- Turn the printer off and on (do not reboot!)
+
+If you're running the MCU for Klipper 13, its version **must** match the mod version.
+
+Example:
+- MCU: v0.13.0-**375**-gba79d72f-dirty
+- zMod: 1.6.2.**375**-170
+
+As we can see, version **375** matches, so everything is fine.
+
+If not:
+- If Klipper is working, run ```UPDATE_MCU FORCE=13``` - this command will install the latest MCU version.
+- If Klipper isn't working, switch to the native Klipper as described above. And [install the native Factory firmware](https://github.com/ghzserg/zmod/wiki/R#how-to-install-native-firmware), which will install the native MCU.
 
 <div align="center">
 
