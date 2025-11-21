@@ -151,3 +151,14 @@ Fix E0011 Off
 - [OrcaPlug_PLA.3mf](https://github.com/ghzserg/zmod/releases/download/R/OrcaPlug_PLA.3mf)
 - [Earphone.support_PLA.3mf](https://github.com/ghzserg/zmod/releases/download/R/Earphone.support_PLA.3mf)
 - [FISH_PLA.3mf](https://github.com/ghzserg/zmod/releases/download/R/FISH_PLA.3mf)
+
+# MD5
+
+- [addMD5.bat](https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat)
+- [addMD5.sh](https://github.com/ghzserg/zmod/releases/download/R/addMD5.sh)
+- [addMD5.py](https://github.com/ghzserg/zmod/releases/download/R/addMD5.py)
+- [addmd5-darwin-amd64](https://github.com/asd2003ru/addmd5/releases) (MacOS Intel)
+- [addmd5-darwin-arm64](https://github.com/asd2003ru/addmd5/releases) (MacOS Silicon)
+- [addmd5-linux-amd64](https://github.com/asd2003ru/addmd5/releases) (Linux)
+- [addmd5-windows-amd64.exe](https://github.com/asd2003ru/addmd5/releases) (Windows)
+
