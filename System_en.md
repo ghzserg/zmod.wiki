@@ -202,15 +202,22 @@ Verify file integrity via MD5 checksum.
 
 **Note:** Enabled by default via [`FORCE_MD5`](https://github.com/ghzserg/zmod/wiki/Global_en#force_md5).
 
-*Use [addMD5.bat](https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat) or [addMD5.sh](https://github.com/ghzserg/zmod/releases/download/R/addMD5.sh) (Linux/Mac) in post-processing scripts.*
-
-Add to Orca: Process Profile -> Other -> Post-Processing Scripts. ```'С:\folder\addMD5.bat';```
+*Add [addMD5.bat](https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat) or
+[addMD5.sh](https://github.com/ghzserg/zmod/releases/download/R/addMD5.sh) for Mac/Linux to your post-processing scripts* (don't forget to add executable permissions to the file `chmod +x addMD5.sh`) or
+[addMD5.py](https://github.com/ghzserg/zmod/releases/download/R/addMD5.py) it's located in mod. [More details](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5)
 
 You can also use [Go binaries built for the main architectures](https://github.com/asd2003ru/addmd5/releases/) from @asd2003ru:
 - `addmd5-darwin-amd64` (MacOS Intel). Don't forget to run ```chmod +x addmd5-darwin-amd64```
 - `addmd5-darwin-arm64` (MacOS Silicon). Don't forget to run ```chmod +x addmd5-darwin-arm64```
 - `addmd5-linux-amd64` (Linux). Don't forget to run ```chmod +x addmd5-linux-amd64```
 - `addmd5-windows-amd64.exe` (Windows)
+
+Download it to your computer and then add it to Orca. `Process Profile` -> `Other` -> `Post-Processing Scripts`.
+
+Here are the options for adding:
+- ```"С:\path_to_file\addMD5.bat";```
+- ```"C:\python_folder\python.exe" "C:\Scripts\add_md5.py";```
+- ```"/home/user/addmd5-linux-amd64";```
 
 <div align="center">
 
