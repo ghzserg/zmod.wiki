@@ -835,6 +835,11 @@ WeightValue - это значение на тензодатчиках в гра�
 
 Посмотреть версию MCU можно на вкладке `Система`
 
+<img width="700" height="396" alt="{9CCFD772-CCDB-42ED-B952-DA15231DCF68}" src="https://github.com/user-attachments/assets/80e6a573-b372-4620-a7bc-7cbf020bc874" />
+
+<img width="438" height="277" alt="{52EC8847-ACAB-461D-A9FA-633CDAF180CC}" src="https://github.com/user-attachments/assets/9bba3ff2-9a0e-4aa6-8327-f93fd1b46c3a" />
+
+
 Например у вас запущен Klipper 13, а используется MCU от 11 или 12 Klipper.
 
 Или наоборот. Вы работаете с родным Klipper - а загрузили MCU для 13 Klipper.
