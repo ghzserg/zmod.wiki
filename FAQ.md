@@ -83,6 +83,7 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 - Поддержки Телеграм бота
 - Поддержки Klipper 13
 - Всех функций что перечислены в сравнении с KlipperMod
+- [Родная прошивка отправляет множество данных на китайские сервера](https://github.com/FlashForge/Orca-Flashforge/issues/26), этого можно избежать если использовать zmod c GuppyScreen
 
 <div align="center">
 

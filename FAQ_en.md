@@ -131,6 +131,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 - Klipper 13 support
 - Telegram bot support
 - All features listed in the comparison with KlipperMod
+- [The native firmware sends a lot of data to Chinese servers](https://github.com/FlashForge/Orca-Flashforge/issues/26), this can be avoided by using zmod with GuppyScreen
 
 <div align="center">
 
