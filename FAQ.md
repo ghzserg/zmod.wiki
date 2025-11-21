@@ -822,3 +822,44 @@ WeightValue - это значение на тензодатчиках в гра�
 </div>
 
 ---
+
+### MCU Protocol error
+
+Вот некоторые ошибки, где которые зависят от MCU:
+- MCU Protocol error
+- Unknown temperature sensor flashforge_loadcell
+- Required MCU command
+
+Суть всех этих ошибок в том что версия Klipper не соответсвует версии MCU.
+
+Например у вас запущен Klipper 13, а используется MCU от 11 или 12 Klipper.
+
+Или наоборот. Вы работаете с родным Klipper - а загрузили MCU для 13 Klipper.
+
+Если у вас версия MCU начинается с ```?-20230317_182329-ubuntu20-virtual-machine``` - значит загружен MCU для Klipper 12 (AD5X) или Klipper 11 (Ad5M/Ad5mPro).
+
+Соотвенно нужно чтобы zMod загрузил родной Klipper.
+
+- Заходим ```mod_data/variables.cfg``` и удаляем строчку ```klipper13 = 1```.
+- Сохраняем файл
+- Выключаем принтер и включаем его (не перезагружаем!)
+
+Если же у вас запущен MCU для 13 Klipper, то его версия **должна** совпадать с версией мода.
+
+Пример:
+- MCU: v0.13.0-**375**-gba79d72f-dirty
+- zMod: 1.6.2.**375**-170
+
+Как видим версия **375** совпала - значит все в порядке.
+
+Если это не так:
+- Если Klipper работает, то делаем ```UPDATE_MCU FORCE=13``` - эта команда  установит актуальную версию MCU
+- Если **Klipper не работает**, то переходим на родной Klipper как было написано выше. И [устанавливаем родную Factory прошивкуъ(https://github.com/ghzserg/zmod/wiki/R#how-to-install-native-firmware), которая установит родной MCU.
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
