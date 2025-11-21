@@ -302,7 +302,15 @@ Example: `SAVE_ZMOD_DATA MESH_TEST=0`
 
 Verify file MD5 hash and delete on mismatch: 0 (disable), 1 (enable) (1).
 
-*Use [addMD5.bat](https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat) or [addMD5.sh](https://github.com/ghzserg/zmod/releases/download/R/addMD5.sh) (Linux/Mac) in post-processing scripts. Add to Orca: Process Profile -> Other -> Post-Processing Scripts.*
+*Use [addMD5.bat](https://github.com/ghzserg/zmod/releases/download/R/addMD5.bat) or [addMD5.sh](https://github.com/ghzserg/zmod/releases/download/R/addMD5.sh) (Linux/Mac) in post-processing scripts.*
+
+Add to Orca: Process Profile -> Other -> Post-Processing Scripts. ```'С:\folder\addMD5.bat';```
+
+You can also use [Go binaries built for the main architectures](https://github.com/asd2003ru/addmd5/releases/) from @asd2003ru:
+- `addmd5-darwin-amd64` (MacOS Intel). Don't forget to run ```chmod +x addmd5-darwin-amd64```
+- `addmd5-darwin-arm64` (MacOS Silicon). Don't forget to run ```chmod +x addmd5-darwin-arm64```
+- `addmd5-linux-amd64` (Linux). Don't forget to run ```chmod +x addmd5-linux-amd64```
+- `addmd5-windows-amd64.exe` (Windows)
 
 Example: `SAVE_ZMOD_DATA FORCE_MD5=1`
 

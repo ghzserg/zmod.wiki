@@ -137,6 +137,12 @@
 
 [Подробнее](https://github.com/ghzserg/zmod/wiki/System_ru#check_md5)
 
+Также можно использовать [бинарные файлы на Go собранные под основные архитектуры](https://github.com/asd2003ru/addmd5/releases/) от @asd2003ru:
+- `addmd5-darwin-amd64` (MacOS Intel). Не забудьте выполнить ```chmod +x addmd5-darwin-amd64```
+- `addmd5-darwin-arm64` (MacOS Silicon). Не забудьте выполнить ```chmod +x addmd5-darwin-arm64```
+- `addmd5-linux-amd64` (Linux). Не забудьте выполнить ```chmod +x addmd5-linux-amd64```
+- `addmd5-windows-amd64.exe` (Windows)
+
 *хомячёк*
 
 <div align="center">
