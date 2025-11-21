@@ -27,6 +27,7 @@
 | [AD5X](#ad5x) | [Как обратиться в поддержку к разработчику](#как-обратиться-в-поддержку-к-разработчику) |
 | [Как изменить логотип загрузки](#как-изменить-логотип-загрузки) | [Что такое откат из прошивки?](#что-такое-откат-из-прошивки) |
 | [No trigger on probe after full movement](#no-trigger-on-probe-after-full-movement) | [WeightValue](#weightvalue) |
+| [MCU Protocol error](#mcu-protocol-error) | - |
 
 ### Чем ZMOD отличается от KlipperMod/родной прошивки
 
