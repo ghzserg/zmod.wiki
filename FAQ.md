@@ -826,12 +826,14 @@ WeightValue - это значение на тензодатчиках в гра�
 
 ### MCU Protocol error
 
-Вот некоторые ошибки, где которые зависят от MCU:
+Вот некоторые ошибки, которые зависят от MCU:
 - MCU Protocol error
 - Unknown temperature sensor flashforge_loadcell
 - Required MCU command
 
-Суть всех этих ошибок в том что версия Klipper не соответсвует версии MCU.
+Суть всех этих ошибок в том, что версия Klipper не соответсвует версии MCU.
+
+Посмотреть версию MCU можно на вкладке `Система`
 
 Например у вас запущен Klipper 13, а используется MCU от 11 или 12 Klipper.
 
