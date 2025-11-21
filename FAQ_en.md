@@ -741,9 +741,11 @@ Example:
 
 As we can see, version **375** matches, so everything is fine.
 
-If not:
-- If Klipper is working, run ```UPDATE_MCU FORCE=13``` - this command will install the latest MCU version.
-- If Klipper isn't working, switch to the native Klipper as described above. And [install the native Factory firmware](https://github.com/ghzserg/zmod/wiki/R#how-to-install-native-firmware), which will install the native MCU.
+If this isn't the case and Klipper is working, run ```UPDATE_MCU FORCE=13``` - this command will install the latest MCU version.
+
+If all else fails and **Klipper isn't working**:
+- Switch to the native Klipper as described above.
+- [Install the native Factory firmware](https://github.com/ghzserg/zmod/wiki/R#how-to-install-native-firmware), which will install the native MCU.
 
 <div align="center">
 
