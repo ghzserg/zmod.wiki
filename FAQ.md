@@ -860,9 +860,11 @@ WeightValue - это значение на тензодатчиках в гра�
 
 Как видим версия **375** совпала - значит все в порядке.
 
-Если это не так:
-- Если Klipper работает, то делаем ```UPDATE_MCU FORCE=13``` - эта команда  установит актуальную версию MCU
-- Если **Klipper не работает**, то переходим на родной Klipper как было написано выше. И [устанавливаем родную Factory прошивку](https://github.com/ghzserg/zmod/wiki/R#how-to-install-native-firmware), которая установит родной MCU.
+Если это не так и Klipper работает, то делаем ```UPDATE_MCU FORCE=13``` - эта команда  установит актуальную версию MCU
+
+Если ничего не помогает и **Klipper не работает**:
+- Переходим на родной Klipper как было написано выше.
+- [Устанавливаем родную Factory прошивку](https://github.com/ghzserg/zmod/wiki/R#how-to-install-native-firmware), которая установит родной MCU.
 
 <div align="center">
 
