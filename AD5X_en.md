@@ -315,7 +315,7 @@ Replace **only** these values:
 "yOffset": 0.0,
 ```
 4. Enter the command: `UPDATE_FF_OFFSET` (this will update the settings).
-5. Then enter: `G28` (this will home the printer).
+5. Then enter: `_GOTO_TRASH` (this will move to the trash bin).
 
 ---
 
@@ -334,6 +334,9 @@ Examples:
 - Formula: `yOffset = Y - 229`
 
 Write this number to the file `/rw/Adventurer5M.json`. The bin is calibrated.
+
+5. Enter the command: `UPDATE_FF_OFFSET` (this will update the settings).
+6. Then enter: `_GOTO_TRASH` (this will move to the trash bin).
 
 ---
 
@@ -357,6 +360,9 @@ Write this number to the file `/rw/Adventurer5M.json`. The bin is calibrated.
    - Formula: `CutXOffset = 2.5 + X`
 
 Write these numbers to the file `/rw/Adventurer5M.json`. The knife is calibrated.
+
+6. Enter the command: `UPDATE_FF_OFFSET` (this will update the settings).
+7. Then enter: `_GOTO_TRASH` (this will move to the trash bin).
 
 Restart the printer — everything is ready.
 
