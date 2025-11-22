@@ -38,6 +38,7 @@
 ## AD5MPro native firmware (AD5MPro родная прошивка)
 - [3.1.3](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz)
 - [3.2.3](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-3.2.3-2.2.3-20251017-Factory.tgz)
+- [3.2.4](https://github.com/ghzserg/zmod/releases/download/R/Adventurer5MPro-3.2.4-2.2.3-20251114-Factory.tgz)
 
 # Installing full firmware on AD5X
 
