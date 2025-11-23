@@ -324,7 +324,7 @@ Replace **only** these values:
 [Alternative version of the instructions](https://github.com/ghzserg/zmod/wiki/Setup_en#ad5x-warning)
 
 1. Enter the command `_GOTO_TRASH` — the printer head will move to the trash bin.
-2. If the bin doesn't close, use the screen (or programs like Fluidd, Mainsail, GuppyScreen, etc.) to carefully move the head until the bin closes. You can use GCODE: ```G1 Y230.2```
+2. If the bin doesn't close. Сarefully move the head until the bin closes. You need use GCODE: ```G1 Y230.2```
 3. Check what **Y** coordinate you now have.
 4. Subtract 229 from this number. The result will be your `yOffset`.
 
@@ -345,7 +345,7 @@ Write this number to the file `/rw/Adventurer5M.json`. The bin is calibrated.
 [Alternative version of the instructions](https://github.com/ghzserg/zmod/wiki/Setup_en#ad5x-warning)
 
 1. Enter the command `_REZGEM_PRUTOK` — the head will move to the knife.
-2. Using the screen, move the head until the knife activates. You can use GCODE: ```G1 Y-7.7``` ```G1 X-1.7```
+2. You need use GCODE: ```G1 Y-7.7``` ```G1 X-1.7```, move the head until the knife activates.
 3. Check what X and Y coordinates you have.
 4. For **Y**:
    - Subtract your Y-coordinate from **7.5** by absolute value.
