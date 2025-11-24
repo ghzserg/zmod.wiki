@@ -344,7 +344,25 @@ SSH запускается через 3 минуты  после  старта  
    <img width="557" height="775" alt="{E4FC2206-84BC-4134-92C2-B4253D8F23E5}" src="https://github.com/user-attachments/assets/b6401b71-5827-480d-ba1c-b7114f87177b" />
    
    И нажмите кнопку "Добавить принтер"
+6. Скопируйте команду, которую выдал сайт и вставьте ее в консоль принтера
+   
+   <img width="558" height="652" alt="{CDC8146F-B9DF-44A1-9C0B-3E6828CD540E}" src="https://github.com/user-attachments/assets/ed92a80f-93cc-41b8-bde1-aa0b2b2c0ecc" />
+   
+   В примере ```zlink p=testprinter u=test m=10006 c=30006```
 
+   Нажмите кнопку ```Я уже вставил строку в принтер```
+   
+   Теперь принтер сможет подключаться к облаку.
+   
+   Чтобы запретить подключение, введите ```ZLINK_OFF```
+
+7. Теперь у вас есть возможность подключаться к Fluidd или Mainsail через интернет
+   
+   <img width="526" height="654" alt="{CA6FC599-6060-4E3B-B525-EBB76D8780A1}" src="https://github.com/user-attachments/assets/0208dbad-8627-4636-b971-cfe0c5d7f8bd" />
+   
+   Достаточно нажать нужную кнопку.
+
+PS: Камера может прогрузиться позже, чем интерфейс - это нормально
 
 ---
 <div align="center">
