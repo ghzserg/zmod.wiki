@@ -83,7 +83,7 @@ The built-in camera consumes excessive memory and offers poor image quality. Use
 **On the printer screen:**
 `Settings` -> `Camera Tab` -> Disable `Camera` and `Video` toggles.
 
-Then, run the [ZCAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on) macro.
+Then, run the [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on) macro.
 
 - [What is an alternative camera?](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-is-an-alternative-camera)
 - [I installed ZMOD, and my camera disappeared! It worked in Orca-FF!](https://github.com/ghzserg/zmod/wiki/FAQ_en#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)

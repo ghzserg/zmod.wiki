@@ -352,7 +352,7 @@ The native camera, which is turned on from the screen, has a number of disadvant
 - Only one connection to the camera. Having opened it in the orc, you will no longer see it in the browser
 - Periodic image dumps
 
-The alternative camera uses a patch from Alexander (which reduces RAM consumption), allows you to change the resolution, fps, allow multiple connections, does not overcompress the image, is easily restarted and is configured with a [macro](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on). *hare*
+The alternative camera, allows you to change the resolution, fps, allow multiple connections, does not overcompress the image, is easily restarted and is configured with a [macro](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on). *hare*
 
 - Disable the native camera on the printer screen.
 - Call the macro [CAMERA_ON](https://github.com/ghzserg/zmod/wiki/Zmod_en#camera_on)

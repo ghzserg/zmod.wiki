@@ -28,7 +28,7 @@
 *   Нет `Entware`
 *   Вместо макроса `CLOSE_DILALOGS` (медленное закрытие) **всегда используйте** `FAST_CLOSE_DILAOGS` (быстрое закрытие).
 *   Макрос `NEW_SAVE_CONFIG` **не работает**.
-*   Чтобы включить камеру, нужно использовать ```CAMERA_ON VIDEO=video3```.
+*   Чтобы включить камеру, нужно использовать ```CAMERA_ON VIDEO=video3``` или ```CAMERA_ON VIDEO=video0``` или ```CAMERA_ON VIDEO=video99```.
 
 ---
 

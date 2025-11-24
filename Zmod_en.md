@@ -58,6 +58,10 @@ Parameters:
 
 *Disable the camera on the printer's screen before calling this macro.*
 
+To enable the camera, use ```CAMERA_ON VIDEO=video0``` or ```CAMERA_ON VIDEO=video3``` or ```CAMERA_ON VIDEO=video99```.
+
+If the camera does not work, then look at the logs `mod_data/cam.log` and `mod_data/camera.log`
+
 RAM usage for stock cameras:
 - 640x480: 2.9 MiB
 - 1280x720: 7.8 MiB
