@@ -1,5 +1,6 @@
 # Changelog
 - [Version History](#version-history)
+  - [Version 1.6.3](#version-163)
   - [Version 1.6.2](#version-162)
   - [Version 1.6.1](#version-161)
   - [Version 1.6.0](#version-160)
@@ -38,6 +39,31 @@
 ---
 
 ## Version History
+
+### Version 1.6.3
+**25.11.2025 — ZMOD’s Birthday!**
+
+* [@zmod_help_bot](http://t.me/zmod_help_bot)
+* [zmod.link](https://zmod.link) | [ZLINK](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zlink) — remote printer access via cloud
+* Macro [SCREEN](https://github.com/ghzserg/zmod/wiki/System_ru#screen) — capture a screenshot of the printer’s display
+* Macro [LOAD_ZOFFSET_NATIVE](https://github.com/ghzserg/zmod/wiki/Calibrations_en#load_zoffset_native) — transfer Z-offset settings from the native screen to screenless mode
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Added global parameter [REMOVE_FILAMENT](https://github.com/ghzserg/zmod/wiki/Global_ru#remove_filament) — unload filament after print completion
+* Added [recommended settings plugin](https://github.com/ghzserg/recommend)
+* Czech language support added
+* MCU version check for Klipper 13 implemented
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Added leveling button
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Fixes for Klipper 13
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Nozzle cleaning improvements
+* [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Eliminated IFS grinding noise
+* ```CAMERA_ON VIDEO=video99``` — test all available cameras
+* Update check after print completion
+* When performing bed leveling via Fluidd/Mainsail, load cells are zeroed — but the user must manually clean the nozzle and preheat the bed beforehand
+* Fixed `PURGE_LINE` — no longer prints over supports
+* Fixed collision with frame edge on reprint
+* Fixed load cell display — prevents absurd multi-ton readings
+* Fixed chamber fan shutdown after print completion
+* Fixed remaining time display in GuppyScreen for non-Russian locales
+
 ### Version 1.6.2
 * [Plugin Support](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
 * [g28_tenz Plugin](https://github.com/ghzserg/g28_tenz) - Z-Axis Parking Using Load Cells
@@ -126,7 +152,7 @@ Interface language support:
 ### Version 1.4.2
 - Enhanced [nozzle collision detection](https://github.com/ghzserg/zmod/wiki/Global_en#nozzle_control) with optional pause instead of shutdown. Issue [#23](https://github.com/ghzserg/zmod/issues/23).
 > [!Note]
-- Nozzle Control does not work on AD5X see here  [#75] (https://github.com/ghzserg/zmod/discussions/75#discussion-8196449)
+- Nozzle Control does not work on AD5X see here[#75] (https://github.com/ghzserg/zmod/discussions/75#discussion-8196449)
 - Improved system check functionality.
 - Updated Fluidd color scheme.
 - Added global parameter [SAVE_MOONRAKER](https://github.com/ghzserg/zmod/wiki/Macros_en#save_moonraker) for custom macro button layouts.
@@ -134,25 +160,25 @@ Interface language support:
 - **AD5X**: New [COLOR](https://github.com/ghzserg/zmod/wiki/Filament_en#color) macro for filament type/color management.
 - Revised pre-print bed testing with [MESH_TEST](https://github.com/ghzserg/zmod/wiki/Macros_en#mesh_test).
 - Fixed:
-  - [#13](https://github.com/ghzserg/zmod/issues/13) (Mid-air printing after KAMP).
-  - [#14](https://github.com/ghzserg/zmod/issues/14) (Print recovery via stock screen).
-  - [#31](https://github.com/ghzserg/zmod/issues/27) (GuppyScreen freezes).
-  - [#25](https://github.com/ghzserg/zmod/issues/25) (AD5X bed calibration).
-  - [#26](https://github.com/ghzserg/zmod/issues/26) (AD5X belt spectrogram).
-  - [#27](https://github.com/ghzserg/zmod/issues/27) (AD5X installer errors).
+- [#13](https://github.com/ghzserg/zmod/issues/13) (Mid-air printing after KAMP).
+- [#14](https://github.com/ghzserg/zmod/issues/14) (Print recovery via stock screen).
+- [#31](https://github.com/ghzserg/zmod/issues/27) (GuppyScreen freezes).
+- [#25](https://github.com/ghzserg/zmod/issues/25) (AD5X bed calibration).
+- [#26](https://github.com/ghzserg/zmod/issues/26) (AD5X belt spectrogram).
+- [#27](https://github.com/ghzserg/zmod/issues/27) (AD5X installer errors).
 
 ### Version 1.4.1
 - MD5 checks for files during installation.
 - **Pro Version**: Fixed power button functionality.
 - Support for non-MJPEG cameras.
 - Alpha support for FF5X:
-  Known features:
-  - No Entware, so NEW_SAVE_CONFIG and CLOSE_DIALOGS don't work
-  - No music playing
-  - No table PID calibration, because there is no PID
-  - When activating the camera, specify VIDEO3
-  - No strain gauges, as a result there is no table protection and strain gauge reset.
-  - No filament motion sensor accessible from the klipper
+Known features:
+- No Entware, so NEW_SAVE_CONFIG and CLOSE_DIALOGS don't work
+- No music playing
+- No table PID calibration, because there is no PID
+- When activating the camera, specify VIDEO3
+- No strain gauges, as a result there is no table protection and strain gauge reset.
+- No filament motion sensor accessible from the klipper
 
 ### Version 1.4.0
 - Updated Moonraker, Fluidd, Python.
@@ -169,11 +195,11 @@ Interface language support:
 - `power_off.sh` script for shutdown tasks.
 - KAMP smart parking.
 - Fixed:
-  - Mod removal/disable issues.
-  - Nozzle collision detection (active only during prints).
-  - Fluidd/GuppyScreen head movement controls.
-  - Pause functionality in headless mode.
-  - KAMP stability.
+- Mod removal/disable issues.
+- Nozzle collision detection (active only during prints).
+- Fluidd/GuppyScreen head movement controls.
+- Pause functionality in headless mode.
+- KAMP stability.
 
 ### Version 1.3.1
 - **GuppyScreen**: COLDPULL, PID control, firmware retraction, calibration workflows.
@@ -215,9 +241,9 @@ Interface language support:
 - Hidden deprecated macros.
 - Heated bed requirement for load cell reset.
 - New parameters:
-  - [ALTER_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Macros_en#alter_cell_tare) for sensor errors.
-  - [CELL_WEIGHT](https://github.com/ghzserg/zmod/wiki/Macros_en#cell_weight) calibration threshold.
-  - [CHINA_CLOUD](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud) toggle.
+- [ALTER_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Macros_en#alter_cell_tare) for sensor errors.
+- [CELL_WEIGHT](https://github.com/ghzserg/zmod/wiki/Macros_en#cell_weight) calibration threshold.
+- [CHINA_CLOUD](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud) toggle.
 - Pro version fan fixes.
 - Timezone synchronization.
 
@@ -257,10 +283,10 @@ Interface language support:
 - [LEVELING_PRINT_FILE](https://github.com/ghzserg/zmod/wiki/Macros_en#leveling_print_file) native bed leveling.
 - [COLDPULL](https://github.com/ghzserg/zmod/wiki/Filament_en#coldpull) nozzle cleaning.
 - [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) parameters:
-  - `PRINT_LEVELING`: Native bed leveling.
-  - `USE_KAMP`: Adaptive mesh.
-  - `CLOSE_DIALOGS`: Auto-close dialogs.
-  - `USE_SWAP`: Memory management.
+- `PRINT_LEVELING`: Native bed leveling.
+- `USE_KAMP`: Adaptive mesh.
+- `CLOSE_DIALOGS`: Auto-close dialogs.
+- `USE_SWAP`: Memory management.
 
 ### Version 0.2.1.1
 - Async MIDI playback.
@@ -276,8 +302,8 @@ Interface language support:
 - Fluidd/Mainsail update.
 - [NEW_SAVE_CONFIG](https://github.com/ghzserg/zmod/wiki/Macros_en#new_save_config) non-freezing saves.
 - [SAVE_ZMOD_DATA](https://github.com/ghzserg/zmod/wiki/Global_en#save_zmod_data) parameters:
-  - LED brightness.
-  - MIDI triggers.
+- LED brightness.
+- MIDI triggers.
 
 ### Version 0.1.8
 - Telegram bot integration.
