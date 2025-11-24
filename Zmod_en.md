@@ -42,6 +42,7 @@ It can be called from:
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#remove_zmod">REMOVE_ZMOD</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#skip_zmod">SKIP_ZMOD</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zrestore">ZRESTORE</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_en#zlink">ZLINK</a></td>
  </tr>
 </tbody>
 </table>
@@ -286,3 +287,74 @@ Resume printing after power loss or printer errors.
 
 </div>
 
+### ZLINK
+
+Connect to the cloud at [zmod.link](https://zmod.link)
+
+- The cloud lets you control your printer via Fluidd or Mainsail from anywhere.
+- Printer memory usage increases by 1 MB.
+- Data is transmitted from the printer to the cloud using encryption.
+- Cloud access from any location also uses encryption.
+- Users can see only their own printers and cannot connect to others.
+
+**How to connect:**
+
+1. Open the printer console and enter the command ```ZLINK```
+
+   <img width="1563" height="163" alt="{90DC4366-D258-4912-8028-22C589DF4E91}" src="https://github.com/user-attachments/assets/bee350ee-8d99-465c-9621-48788c6f7a9c" />
+
+2. Copy the key—it’s highlighted in the screenshot.
+
+3. Go to [zmod.link](https://zmod.link/) and enter your login and password.
+
+   <img width="547" height="615" alt="{264D6782-600F-4700-B9D2-0582F7427FD2}" src="https://github.com/user-attachments/assets/d8d3f51e-4fc7-4e1e-8fa7-dfc07ddbeab2" />
+
+4. Click the **“Add Printer”** button.
+
+   <img width="569" height="502" alt="image" src="https://github.com/user-attachments/assets/72346ee6-dde6-4736-80b1-2eb2927bf983" />
+
+5. Enter the printer name and the key copied in step 1.
+
+   Example:
+   - `testprinter`
+   - `ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDxX5XzNDXg+sbTArdiOzFpMtHXzgAhfC2N2ogS4TUsQYV4AD6HfSFL3J4ISNZ2DgesZf35rfH1I/qI2ckQVGlE=`
+
+   <img width="557" height="775" alt="{E4FC2206-84BC-4134-92C2-B4253D8F23E5}" src="https://github.com/user-attachments/assets/b6401b71-5827-480d-ba1c-b7114f87177b" />
+
+   Then click **“Add Printer”**.
+
+6. Copy the command provided by the website and paste it into the printer console.
+
+   <img width="558" height="652" alt="{CDC8146F-B9DF-44A1-9C0B-3E6828CD540E}" src="https://github.com/user-attachments/assets/ed92a80f-93cc-41b8-bde1-aa0b2b2c0ecc" />
+
+   In the example:  
+   ```zlink p=testprinter u=test m=10006 c=30006```
+
+   Click the button **“I’ve already pasted the string into the printer”**.
+
+   Your printer can now connect to the cloud.
+
+   To disable connection, enter ```ZLINK_OFF```.
+
+7. You can now connect to Fluidd or Mainsail over the internet.
+
+   <img width="526" height="654" alt="{CA6FC599-6060-4E3B-B525-EBB76D8780A1}" src="https://github.com/user-attachments/assets/0208dbad-8627-4636-b971-cfe0c5d7f8bd" />
+
+   Just click the desired button.
+
+**PS:** The camera may load later than the UI—that’s normal.  
+**PPS:** If something doesn’t work, refresh the page with **Ctrl + F5** and visit [zmod.link](https://zmod.link).
+
+   <img width="540" height="449" alt="{30D01CA4-3E9E-40EC-BCD1-9A8597DCCFDE}" src="https://github.com/user-attachments/assets/0d48b9be-a9df-4bfd-a38a-6d883ab31e73" />
+
+   <img width="500" height="393" alt="{D03D643F-907C-4A6D-A48E-D881AAC33268}" src="https://github.com/user-attachments/assets/69f9d8d5-67ca-476e-b362-e35abb1d4832" />
+
+---
+
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/System_en)  
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)  
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Filament_en)
+
+</div>

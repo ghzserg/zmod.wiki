@@ -314,18 +314,56 @@ SSH запускается через 3 минуты  после  старта  
 
 Подключить к облаку [zmod.link](https://zmod.link)
 
-Облако позволяет управлять принтером через Fluidd или Mainsail из любой точки.
-
-Потребление памяти на принтере возрастает на 1 мб.
-
-Данные передаются в облако с принтера с использованием шифрования.
-
-Доступ к облаку из любого места тоже использует шифрование.
-
-Пользователь видит только свои принтеры и не может подключиться к другим.
+- Облако позволяет управлять принтером через Fluidd или Mainsail из любой точки.
+- Потребление памяти на принтере возрастает на 1 мб.
+- Данные передаются в облако с принтера с использованием шифрования.
+- Доступ к облаку из любого места тоже использует шифрование.
+- Пользователь видит только свои принтеры и не может подключиться к другим.
 
 Как подключиться:
-1. 
+1. Открыть консоль на принтере и ввести команду ```ZLINK```
+   
+   <img width="1563" height="163" alt="{90DC4366-D258-4912-8028-22C589DF4E91}" src="https://github.com/user-attachments/assets/bee350ee-8d99-465c-9621-48788c6f7a9c" />
+2. Скопировать ключ - он выделен на скриншоте
+3. Зайти на сайт [zmod.link](https://zmod.link/) и ввести логин и пароль
+   
+   <img width="547" height="615" alt="{264D6782-600F-4700-B9D2-0582F7427FD2}" src="https://github.com/user-attachments/assets/d8d3f51e-4fc7-4e1e-8fa7-dfc07ddbeab2" />
+4. Нажмите кнопку "Добавить принтер"
+   
+   <img width="569" height="502" alt="image" src="https://github.com/user-attachments/assets/72346ee6-dde6-4736-80b1-2eb2927bf983" />
+5. Введите имя принтера и ключ, который скопировали на шаге 1
+   
+   Пример:
+   - `testprinter`
+   - `ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDxX5XzNDXg+sbTArdiOzFpMtHXzgAhfC2N2ogS4TUsQYV4AD6HfSFL3J4ISNZ2DgesZf35rfH1I/qI2ckQVGlE=`
+   
+   <img width="557" height="775" alt="{E4FC2206-84BC-4134-92C2-B4253D8F23E5}" src="https://github.com/user-attachments/assets/b6401b71-5827-480d-ba1c-b7114f87177b" />
+   
+   И нажмите кнопку "Добавить принтер"
+6. Скопируйте команду, которую выдал сайт и вставьте ее в консоль принтера
+   
+   <img width="558" height="652" alt="{CDC8146F-B9DF-44A1-9C0B-3E6828CD540E}" src="https://github.com/user-attachments/assets/ed92a80f-93cc-41b8-bde1-aa0b2b2c0ecc" />
+   
+   В примере ```zlink p=testprinter u=test m=10006 c=30006```
+
+   Нажмите кнопку ```Я уже вставил строку в принтер```
+   
+   Теперь принтер сможет подключаться к облаку.
+   
+   Чтобы запретить подключение, введите ```ZLINK_OFF```
+
+7. Теперь у вас есть возможность подключаться к Fluidd или Mainsail через интернет
+   
+   <img width="526" height="654" alt="{CA6FC599-6060-4E3B-B525-EBB76D8780A1}" src="https://github.com/user-attachments/assets/0208dbad-8627-4636-b971-cfe0c5d7f8bd" />
+   
+   Достаточно нажать нужную кнопку.
+
+PS: Камера может прогрузиться позже, чем интерфейс - это нормально
+PPS: Если что-то работает не так, то обновите страницу Ctrl + F5 и зайдите на [zmod.link](https://zmod.link)
+
+   <img width="540" height="449" alt="{30D01CA4-3E9E-40EC-BCD1-9A8597DCCFDE}" src="https://github.com/user-attachments/assets/0d48b9be-a9df-4bfd-a38a-6d883ab31e73" />
+
+   <img width="500" height="393" alt="{D03D643F-907C-4A6D-A48E-D881AAC33268}" src="https://github.com/user-attachments/assets/69f9d8d5-67ca-476e-b362-e35abb1d4832" />
 
 ---
 <div align="center">
