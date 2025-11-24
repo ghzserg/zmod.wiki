@@ -42,6 +42,7 @@
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_ru#remove_zmod">REMOVE_ZMOD</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_ru#skip_zmod">SKIP_ZMOD</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_ru#zrestore">ZRESTORE</a></td>
+  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Zmod_ru#zlink">ZLINK</a></td>
  </tr>
 </tbody>
 </table>
@@ -297,6 +298,34 @@ SSH запускается через 3 минуты  после  старта  
 
 Чтобы работала функция восстановления **название файла для печати не должно начинаться с цифры**.
 
+
+---
+<div align="center">
+
+[![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://github.com/ghzserg/zmod/wiki/System_ru)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://github.com/ghzserg/zmod/wiki/Filament_ru)
+
+</div>
+
+---
+
+### ZLINK
+
+Подключить к облаку [zmod.link](https://zmod.link)
+
+Облако позволяет управлять принтером через Fluidd или Mainsail из любой точки.
+
+Потребление памяти на принтере возрастает на 1 мб.
+
+Данные передаются в облако с принтера с использованием шифрования.
+
+Доступ к облаку из любого места тоже использует шифрование.
+
+Пользователь видит только свои принтеры и не может подключиться к другим.
+
+Как подключиться:
+1. 
 
 ---
 <div align="center">

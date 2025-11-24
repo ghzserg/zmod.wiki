@@ -37,7 +37,7 @@
 
 ## История версий
 
-### Версия 1.6.x
+### Версия 1.6.3
 * [@zmod_help_bot](http://t.me/zmod_help_bot)
 * [zmod.link](https://zmod.link) [ZLINK](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zlink) - удаленное подключение к принтеру через облако
 * Макрос [SCREEN](https://github.com/ghzserg/zmod/wiki/System_ru#screen) получить снимок экрана принтера
