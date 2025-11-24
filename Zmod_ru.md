@@ -59,6 +59,8 @@
 
 Чтобы включить камеру, нужно использовать ```CAMERA_ON VIDEO=video0``` или ```CAMERA_ON VIDEO=video3``` или ```CAMERA_ON VIDEO=video99```
 
+<img width="734" height="221" alt="{D2A001DD-7C89-4AB9-9CB9-741B7007B0B4}" src="https://github.com/user-attachments/assets/e8ddbbd3-ebbf-4b4e-86cc-2a62365a4a88" />
+
 Если камера не работает, то смотрите логи `mod_data/cam.log` и `mod_data/camera.log`
 
 Потребление оперативной памяти на  стоковой камере:
