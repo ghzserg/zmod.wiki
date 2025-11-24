@@ -38,6 +38,8 @@
 ## История версий
 
 ### Версия 1.6.x
+* [@zmod_help_bot](http://t.me/zmod_help_bot)
+* [zmod.link](https://zmod.link) [ZLINK](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zlink) - удаленное подключение к принтеру через облако
 * Макрос [SCREEN](https://github.com/ghzserg/zmod/wiki/System_ru#screen) получить снимок экрана принтера
 * Макрос [LOAD_ZOFFSET_NATIVE](https://github.com/ghzserg/zmod/wiki/Calibrations_en#load_zoffset_native) - перенести настройки z-offset с родного экрана в режим без экрана
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Добавлен глобальный параметр [REMOVE_FILAMENT](https://github.com/ghzserg/zmod/wiki/Global_ru#remove_filament) - извлечь филамент после печати
@@ -48,6 +50,7 @@
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Исправления для Klipper 13
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Исправление чистки сопла
 * [AD5X](https://github.com/ghzserg/zmod/wiki/AD5X): Убран хруст IFS
+* ```CAMERA_ON VIDEO=video99``` - тест всех доступных камер
 * Проверка обновлений после окончания печати
 * При снятии стола через Fluidd/Mainsail сбрасываются тензы. Но пользователь сам должен очищать сопло и прогревать заранее стол.
 * Исправление PURGE_LINE, не печтает по поддержкам
