@@ -363,6 +363,11 @@ SSH запускается через 3 минуты  после  старта  
    Достаточно нажать нужную кнопку.
 
 PS: Камера может прогрузиться позже, чем интерфейс - это нормально
+PPS: Если что-то работает не так, то обновите страницу Ctrl + F5 и зайдите на [zmod.link](https://zmod.link)
+
+   <img width="540" height="449" alt="{30D01CA4-3E9E-40EC-BCD1-9A8597DCCFDE}" src="https://github.com/user-attachments/assets/0d48b9be-a9df-4bfd-a38a-6d883ab31e73" />
+
+   <img width="500" height="393" alt="{D03D643F-907C-4A6D-A48E-D881AAC33268}" src="https://github.com/user-attachments/assets/69f9d8d5-67ca-476e-b362-e35abb1d4832" />
 
 ---
 <div align="center">
