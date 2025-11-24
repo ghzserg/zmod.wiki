@@ -325,7 +325,26 @@ SSH запускается через 3 минуты  после  старта  
 Пользователь видит только свои принтеры и не может подключиться к другим.
 
 Как подключиться:
-1. 
+1. Открыть консоль на принтере и ввести команду ```ZLINK```
+   
+   <img width="1563" height="163" alt="{90DC4366-D258-4912-8028-22C589DF4E91}" src="https://github.com/user-attachments/assets/bee350ee-8d99-465c-9621-48788c6f7a9c" />
+2. Скопировать ключ - он выделен на скриншоте
+3. Зайти на сайт [zmod.link](https://zmod.link/) и ввести логин и пароль
+   
+   <img width="547" height="615" alt="{264D6782-600F-4700-B9D2-0582F7427FD2}" src="https://github.com/user-attachments/assets/d8d3f51e-4fc7-4e1e-8fa7-dfc07ddbeab2" />
+4. Нажмите кнопку "Добавить принтер"
+   
+   <img width="569" height="502" alt="image" src="https://github.com/user-attachments/assets/72346ee6-dde6-4736-80b1-2eb2927bf983" />
+5. Введите имя принтера и ключ, который скопировали на шаге 1
+   
+   Пример:
+   - `testprinter`
+   - `ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDxX5XzNDXg+sbTArdiOzFpMtHXzgAhfC2N2ogS4TUsQYV4AD6HfSFL3J4ISNZ2DgesZf35rfH1I/qI2ckQVGlE=`
+   
+   <img width="557" height="775" alt="{E4FC2206-84BC-4134-92C2-B4253D8F23E5}" src="https://github.com/user-attachments/assets/b6401b71-5827-480d-ba1c-b7114f87177b" />
+   
+   И нажмите кнопку "Добавить принтер"
+
 
 ---
 <div align="center">
