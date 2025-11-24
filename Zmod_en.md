@@ -60,6 +60,8 @@ Parameters:
 
 To enable the camera, use ```CAMERA_ON VIDEO=video0``` or ```CAMERA_ON VIDEO=video3``` or ```CAMERA_ON VIDEO=video99```.
 
+<img width="734" height="221" alt="{D2A001DD-7C89-4AB9-9CB9-741B7007B0B4}" src="https://github.com/user-attachments/assets/e8ddbbd3-ebbf-4b4e-86cc-2a62365a4a88" />
+
 If the camera does not work, then look at the logs `mod_data/cam.log` and `mod_data/camera.log`
 
 RAM usage for stock cameras:
