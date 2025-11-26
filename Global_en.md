@@ -755,6 +755,10 @@ Setting this parameter to 0 partially disables these "features."
 
 To update stock firmware, enable Chinese clouds via `SAVE_ZMOD_DATA CHINA_CLOUD=1`, reboot, and proceed with the update.
 
+Instead, you can use:
+- [zmod.link](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zlink) - cloud, for managing printers via Fluidd/Mainsail.
+- [Telegram bot](https://github.com/ghzserg/zmod/wiki/Macros).
+
 **To disable Chinese clouds on stock firmware:**
 - Format a USB drive as FAT32.
 - Place [flashforge_init.sh](https://github.com/ghzserg/zmod/blob/main/Native_firmware/cloud/rem/flashforge_init.sh) on the USB.

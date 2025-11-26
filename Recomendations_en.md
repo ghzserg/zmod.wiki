@@ -106,7 +106,9 @@ Disabling them also enables faster dialog closure after printing and native bed 
 1. `Settings` -> `WiFi Tab` -> `Network Mode` -> Enable `Local Network Only`.
 2. `Settings` -> `Cloud Tab` -> Disable `FlashCloud` and `Polar3d`.
 
-Instead, use the [Telegram Bot](https://github.com/ghzserg/zmod/wiki/Macros_en).
+Instead, you can use:
+- [zmod.link](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zlink) - cloud, for managing printers via Fluidd/Mainsail.
+- [Telegram bot](https://github.com/ghzserg/zmod/wiki/Macros).
 
 [More about Chinese cloud services](https://github.com/ghzserg/zmod/wiki/Global_en#china_cloud).
 

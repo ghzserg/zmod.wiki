@@ -102,7 +102,9 @@
 
 `Настройки` -> `Вкладка облако` -> Выключить `"FlashCloud"` и `"Polar3d"`. 
 
-Вместо этого лучше использовать [Телеграм бот](https://github.com/ghzserg/zmod/wiki/Macros).
+Вместо этого можно использовать:
+- [zmod.link](https://github.com/ghzserg/zmod/wiki/Zmod_ru#zlink) - облако, для управления принтерами через Fluidd/Mainsail.
+- [Телеграм бот](https://github.com/ghzserg/zmod/wiki/Macros).
 
 [Еще про китайские облака](https://github.com/ghzserg/zmod/wiki/Global_ru#china_cloud).
 
