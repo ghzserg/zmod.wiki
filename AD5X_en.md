@@ -203,6 +203,8 @@ In this file, each material type (PLA, ABS, PETG, etc.) has a list of values. He
 3.  **`filament_drop_length_add` (Additional Purge)**
     *   **In simple terms:** Extra purge length when switching **material types** (e.g., PLA to PETG), not just colors.
     *   **Why it’s needed:** Different materials don’t mix well, so deeper nozzle cleaning is required.
+4.  **`nozzle_cleaning_length`** — The length (in mm) of filament pulled out of the extruder when cleaning the nozzle when the spool is no longer in use. **Default: 60 mm.**
+    *   If you have a newer 4-in-1 module, set this value to 70 or higher.
 
 ---
 
@@ -211,7 +213,6 @@ In this file, each material type (PLA, ABS, PETG, etc.) has a list of values. He
 *   **`filament_tube_length`** — Total PTFE tube length from IFS module to extruder. Useful for non-standard tubes. **Default: 1000 mm.**
 *   **`filament_unload_before_cutting`** — Filament lift distance **before** cutting. **Default: 0 mm.**
 *   **`filament_unload_after_cutting`** — Filament lift distance **after** cutting, before moving to the waste bin. **Default: 5 mm.**
-*   **`nozzle_cleaning_length`** — Filament lift distance during a color change **after** moving to the waste bin. **Default: 60 mm.**
 *   **`filament_unload_after_drop`** — Retraction distance after purging to prevent oozing. **Default: 3 mm.**
 *   **`filament_load_speed`** — Filament loading speed (mm/min). **Default: 300 mm/min (5 mm/s).**
 *   **`filament_unload_speed`** — Filament unloading speed (mm/min). IFS operates twice as fast. **Default: 600 mm/min (10 mm/s).**

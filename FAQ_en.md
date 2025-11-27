@@ -754,3 +754,38 @@ If all else fails and **Klipper isn't working**:
 </div>
 
 ---
+
+### Filament has run out or stopped
+
+Filament runout or jam detected
+
+For AD5M, you need to calibrate the sensor steps by trial and error. Enter this in `mod_data/user.cfg`
+
+Increase this number. The standard 8 is sufficient for some, but some sensors only work correctly at 17.
+```
+[filament_motion_sensor e0_sensor]
+detection_length: 8
+```
+
+Filament jam detected (IFS)
+
+For AD5X, you need to calibrate the IFS sensor steps by trial and error. Enter this in `mod_data/user.cfg`
+
+Increase this number. For some, the standard 10 is enough, but some IFS only work correctly at 17.
+```
+[zmod_ifs_motion_sensor ifs_motion_sensor]
+detection_length: 8
+```
+
+Filament stalling in IFS can also be related to:
+- There's 1 filament in the extruder, but 2 filament is being pulled out
+- A filament is inserted into the extruder, but it already contains an old filament
+- 4-in-1 modules and their tubes have different lengths, so you need to adjust the ```nozzle_cleaning_length``` parameter in ```mod_data/filament``` to 70 or higher. [More](https://github.com/ghzserg/zmod/wiki/AD5X_en#basic-parameters-most-frequently-adjusted)
+
+<div align="center">
+
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#faq)
+
+</div>
+
+---
