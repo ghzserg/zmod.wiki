@@ -472,6 +472,9 @@ The stock screen is the primary tool for Z-Offset adjustment. It automatically m
 *   For the AD5M printer, the stock screen always adds a fixed value of **0.025 mm** to your setting.
 *   Therefore, the Z-Offset you see in the Fluidd or Mainsail interface will always be **0.025 mm MORE** than the value you set on the printer screen. This is normal!
 
+**Second important rule:**
+**The Z-Offset for native and non-native screens is different; each has its own unique setting. Use ```LOAD_ZOFFSET_NATIVE``` to copy the Z-Offset from the native screen to non-native screen mode.
+
 #### Adjusting Z-Offset via Fluidd / Mainsail / GuppyScreen when operating *without the stock screen*
 
 **How it Works:**
