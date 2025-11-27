@@ -593,7 +593,7 @@ Then disable Wi-Fi on the native screen.
 
 ##### FIX_E0011
 
-Common causes of E0011 error:
+Common causes of E0011 error (Timer too close):
 - Host did not respond within the allotted time (0.025 sec)
 - MCU did not respond within the allotted time (0.025 sec)
 
