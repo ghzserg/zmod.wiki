@@ -231,6 +231,10 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 When using the screen, the mod doesn't interfere with z-offset. The z-offset saved on the screen is used.
 
+The offset for native and non-native screens is not the same, and each has its own unique behavior and is configured separately.
+
+Use ```LOAD_ZOFFSET_NATIVE``` to copy the Z-offset from native screens to non-native screens.
+
 Z-offset adjustments via Fluidd/Mainsail/GuppyScreen only affect until reboot. Changing it without understanding nozzle movement is not recommended.
 
 Any `SET_GCODE_OFFSET` call (automatically triggered when adjusting Z-offset from Fluid/Mainsail/GuppyScreen) saves the current z-offset to the mod's global parameters. This saved value is used only if the [LOAD_ZOFFSET](https://github.com/ghzserg/zmod/wiki/Global_en#load_zoffset) global parameter is enabled (disabled by default; enable with `SAVE_ZMOD_DATA LOAD_ZOFFSET=1`), native screen isn't used, and the [START_PRINT](https://github.com/ghzserg/zmod/wiki/Main_en#start_print) macro is utilized.
