@@ -613,6 +613,16 @@ Fix E0011 and `Communication timeout during homing` errors. Changing this parame
 
 Example: `SAVE_ZMOD_DATA FIX_E0011=1`
 
+This error may also occur:
+- If you disabled swap on FF5M/FF5MPro.
+
+  Run the `MEM` macro and see if there is swap and what size it is.
+
+  Enable swap if it is disabled: ```SAVE_ZMOD_DATA USE_SWAP=1```
+- If you are using FF5M/FF5MPro, run a full test. This includes PID calibration, removing the table map, and removing shapers simultaneously.
+
+  It is better to carry out all calibrations [here according to this instructions](https://github.com/ghzserg/zmod/wiki/Setup_en#printer-calibration-for-beginners)
+
 The `Communication timeout during homing` error may occur due to high communication latency between the host and MCUs. Round-trip time should consistently stay below 10ms. Temporary latency spikes can cause homing failures.
 
 `TRSYNC_TIMEOUT` is a Klipper parameter (default: 0.025 sec) that compensates for system delays.
