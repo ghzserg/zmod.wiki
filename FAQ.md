@@ -37,7 +37,7 @@
   - KlipperMod использует KlipperScreen как экран для принтера.
   - В ZMOD вместо KlipperScreen родной экран или GuppyScreen
   - KlipperMod использует Moonraker-timelapse
-  - ZMOD использует moonraker-telegram-bot на ВНЕШНЕМ хосте с поддержкой таймлапс
+  - ZMOD использует moonraker-telegram-bot на ВНЕШНЕМ хосте с поддержкой таймлапс или [плагин TimeLapse](https://github.com/ghzserg/timelapse/)
 
 Разная философия.
 
@@ -52,7 +52,7 @@ ZMOD НЕ основан на KlipperMod, и НЕ является его раз
 
 #### Что есть в KlipperMod и чего нет в ZMOD:
 - [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - экран для принтера. В ZMOD вместо KlipperScreen родной экран или GuppyScreen
-- [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в ZMOD используется Телеграм бот
+- [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - в ZMOD используется Телеграм бот или [плагин TimeLapse](https://github.com/ghzserg/timelapse/)
 - Настройка сети через iwd/wpa_supplicant( в случае с guppyscreen) - в zMod настройка сети через родной экран, запуск сети возможен и без родного экрана
 
 #### Что есть в ZMOD и чего нет в KlipperMod:

@@ -94,7 +94,7 @@ Differences between KlipperMod and ZMOD:
 - KlipperMod uses KlipperScreen as a printer screen.
 - ZMOD uses the native screen or GuppyScreen instead of KlipperScreen.
 - KlipperMod uses Moonraker-timelapse.
-- ZMOD uses moonraker-telegram-bot on an EXTERNAL host with timelapse support.
+- ZMOD uses moonraker-telegram-bot on an EXTERNAL host with timelapse support and plugin timelapse
 
 Different philosophies:
 - KlipperMod is essentially an alternative firmware implementation.
@@ -108,7 +108,7 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 
 #### What's in KlipperMod but not in ZMOD:
 *   [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - screen for the printer. In ZMOD, native screen or GuppyScreen is used instead of KlipperScreen
-*   [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - ZMOD uses Telegram bot
+*   [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - ZMOD uses Telegram bot and [plugin Timelapse](https://github.com/ghzserg/timelapse/)
 *   Network configuration via iwd/wpa_supplicant (in case of guppyscreen) - in ZMOD network configuration is done through the native screen, network startup is possible even without the native screen
 
 #### What's in ZMOD but not in KlipperMod:
