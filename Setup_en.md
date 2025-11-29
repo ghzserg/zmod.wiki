@@ -455,6 +455,8 @@ On our printer, **Z-Offset is ONLY relevant DURING printing**. The values you se
 
 The stock screen is the primary tool for Z-Offset adjustment. It automatically manages the offset, and its settings are saved reliably.
 
+**To make the printer select the offset automatically, you need to start building the table map from the native screen.**
+
 **How to Adjust:**
 
 1.  Adjustment is possible **only during printing**.
