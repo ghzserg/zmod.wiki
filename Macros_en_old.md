@@ -104,14 +104,6 @@ Full bed calibration with nozzle cleaning.
 
 ---
 
-### LEVELING_PRINT_FILE
-Print a file with native screen bed leveling.
-- **FILENAME**: File to print.
-
-*Requires enabling "Local Network Only" in printer settings.*
-
----
-
 ### CANCEL
 Abort the current print.
 

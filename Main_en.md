@@ -35,7 +35,6 @@ It can be called from:
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#clear_nozzle">CLEAR_NOZZLE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#new_save_config">NEW_SAVE_CONFIG</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#leveling_print_file">LEVELING_PRINT_FILE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#cancel">CANCEL</a></td>
  </tr>
  <tr>
@@ -278,21 +277,6 @@ Controlled by the [`CLOSE_DIALOGS`](https://github.com/ghzserg/zmod/wiki/Global_
 
 Trigger `SAVE_CONFIG` without freezing the native screen.
 *May take ~1 minute and occasionally cause screen glitches.*
-
-<div align="center">
-
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#main)
-
-</div>
-
----
-### LEVELING_PRINT_FILE
-
-Print a file with bed leveling from the native screen.
-- `FILENAME` — name of the file to print.
-
-*Requires enabling "Local Network Only" in printer settings.*
-[Bed leveling options](https://github.com/ghzserg/zmod/wiki/FAQ_en#what-options-are-available-for-bed-leveling)
 
 <div align="center">
 

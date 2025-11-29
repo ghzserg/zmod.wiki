@@ -36,7 +36,6 @@ It can be called from:
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#clear_nozzle">CLEAR_NOZZLE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#new_save_config">NEW_SAVE_CONFIG</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#leveling_print_file">LEVELING_PRINT_FILE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_en#cancel">CANCEL</a></td>
  </tr>
  <tr>
@@ -349,9 +348,6 @@ It can be called from:
 
 ### LED_ON
 [LED_ON](https://github.com/ghzserg/zmod/wiki/Main_en#led_on)
-
-### LEVELING_PRINT_FILE
-[LEVELING_PRINT_FILE](https://github.com/ghzserg/zmod/wiki/Main_en#leveling_print_file)
 
 ### LOAD_CELL_TARE
 [LOAD_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Calibrations_en#load_cell_tare)

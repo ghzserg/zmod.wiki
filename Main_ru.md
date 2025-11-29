@@ -35,7 +35,6 @@
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_ru#clear_nozzle">CLEAR_NOZZLE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_ru#new_save_config">NEW_SAVE_CONFIG</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_ru#leveling_print_file">LEVELING_PRINT_FILE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_ru#cancel">CANCEL</a></td>
  </tr>
  <tr>
@@ -303,23 +302,6 @@ SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 Работает около минуты.
 
 Иногда  может приводить к некорректной работе родного экрана
-
-<div align="center">
-
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#main)
-
-</div>
-
----
-
-### LEVELING_PRINT_FILE
-
-Печать файла с построением карты стола с родного экрана.
-- FILENAME - имя файла для печати
-
-*Для LEVELING_PRINT_FILE необходимо через меню экрана принтера перейти на вкладку "Настройки" -> "Иконка WiFi" -> "Сетевой режим" -> **включить ползунок** "Только локальные сети"*
-
-[Какие есть варианты снятия карты стола?](https://github.com/ghzserg/zmod/wiki/FAQ#%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D0%B5%D1%81%D1%82%D1%8C-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B-%D1%81%D0%BD%D1%8F%D1%82%D0%B8%D1%8F-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D1%81%D1%82%D0%BE%D0%BB%D0%B0)
 
 <div align="center">
 

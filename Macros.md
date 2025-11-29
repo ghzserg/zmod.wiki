@@ -36,7 +36,6 @@
  <tr>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_ru#clear_nozzle">CLEAR_NOZZLE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_ru#new_save_config">NEW_SAVE_CONFIG</a></td>
-  <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_ru#leveling_print_file">LEVELING_PRINT_FILE</a></td>
   <td align="center"><a href="https://github.com/ghzserg/zmod/wiki/Main_ru#cancel">CANCEL</a></td>
  </tr>
  <tr>
@@ -348,9 +347,6 @@
 
 ### LED_ON
 [LED_ON](https://github.com/ghzserg/zmod/wiki/Main_ru#led_on)
-
-### LEVELING_PRINT_FILE
-[LEVELING_PRINT_FILE](https://github.com/ghzserg/zmod/wiki/Main_ru#leveling_print_file)
 
 ### LOAD_CELL_TARE
 [LOAD_CELL_TARE](https://github.com/ghzserg/zmod/wiki/Calibrations_ru#load_cell_tare)
