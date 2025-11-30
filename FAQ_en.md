@@ -627,7 +627,7 @@ No - all settings are saved
 ### Help
 ### How to Contact Support
 
-0. [Update ZMOD to the latest version](https://github.com/ghzserg/zmod/wiki/Setup_en#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0).
+0. [Update ZMOD to the latest version and all plugins](https://github.com/ghzserg/zmod/wiki/Setup_en#%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D0%B0).
 1. Describe the issue clearly (screenshots, photos, text).
 2. Run [CLEAR_EMMC](https://github.com/ghzserg/zmod/wiki/System_en#clear_emmc) to clear logs.
 3. **Power off the printer.**
