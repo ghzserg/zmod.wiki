@@ -466,6 +466,8 @@ SAVE_ZMOD_DATA USE_KAMP=1 PRINT_LEVELING=1 CLEAR=LINE_PURGE
 
 **Чтобы принтер подобрал zoffset автоматически, нужно запустить построение карты стола с родного экрана.**
 
+<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/7e5f1ba4-832e-493b-94be-14aadf67ad4e" />
+
 **Как отрегулировать:**
 
 1.  Регулировка возможна **только во время печати**.
