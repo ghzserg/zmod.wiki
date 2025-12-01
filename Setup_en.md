@@ -212,6 +212,8 @@ max_power: 0.6
 This allows the bed to heat up faster and the PID will tune correctly.
 After changing and saving the parameter, you need to reboot the printer.
 
+Or you can enable the recommendation plugin and it will automatically correct this file: ```ENABLE_PLUGIN NAME=recommend```
+
 **Important Note Before Starting!**
 The same rule applies here as with the extruder: calibrate for the temperature you plan to use most often (e.g., 60°C for PLA or 110°C for ABS).
 
