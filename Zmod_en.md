@@ -177,6 +177,8 @@ Update firmware via network using a USB drive.
 2. If using without the native screen, ensure the USB is inserted **before** powering on.
 3. This macro checks for the latest release, downloads it to the USB, verifies the MD5 hash, and installs it after reboot.
 
+Attention! Disable the plugins you are using.
+
 <div align="center">
 
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#zmod)
