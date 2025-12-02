@@ -148,7 +148,7 @@ Remaining active:
 ### TAR_CONFIG
 
 Backup configuration files into an archive.
-Download the archive via: **Configuration → mod_data → config.tar**
+Download the archive via: **Configuration → mod_data → config.tar.gz**
 
 <div align="center">
 
@@ -159,8 +159,8 @@ Download the archive via: **Configuration → mod_data → config.tar**
 ---
 ### RESTORE_TAR_CONFIG
 
-Restore configurations from the `config.tar` archive.
-Upload the archive to: **Configuration → mod_data → config.tar**
+Restore configurations from the `config.tar.gz` archive.
+Upload the archive to: **Configuration → mod_data → config.tar.gz**
 
 <div align="center">
 
@@ -176,8 +176,6 @@ Update firmware via network using a USB drive.
 1. Insert the USB drive into the printer and power it on.
 2. If using without the native screen, ensure the USB is inserted **before** powering on.
 3. This macro checks for the latest release, downloads it to the USB, verifies the MD5 hash, and installs it after reboot.
-
-Attention! Disable the plugins you are using.
 
 <div align="center">
 

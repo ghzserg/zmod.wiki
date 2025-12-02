@@ -634,7 +634,7 @@ No - all settings are saved
 4. Power it back on.
 5. Reproduce the issue.
 6. Run [TAR_CONFIG](https://github.com/ghzserg/zmod/wiki/Zmod_en#tar_config) to save logs.
-7. Submit the issue with `config.tar` and description.
+7. Submit the issue with `config.tar.gz` and description.
 8. [Open a GitHub issue](https://github.com/ghzserg/zmod/issues).
 
 <div align="center">
@@ -786,13 +786,6 @@ Filament stalling in IFS can also be related to:
 - There's 1 filament in the extruder, but 2 filament is being pulled out
 - A filament is inserted into the extruder, but it already contains an old filament
 - 4-in-1 modules and their tubes have different lengths, so you need to adjust the ```nozzle_cleaning_length``` parameter in ```mod_data/filament``` to 70 or higher. [More](https://github.com/ghzserg/zmod/wiki/AD5X_en#basic-parameters-most-frequently-adjusted)
-
-Adjust the `stall_count` parameter to determine the number of attempts to count a rod as stalled.
-Set via `mod_data/user.cfg`:
-```
-[zmod_ifs]
-stall_count: 3
-```
 
 <div align="center">
 
