@@ -368,6 +368,22 @@ filament_NEWTYPE: 300
 
 ---
 
+## Настройка корзины на родной прошивке AD5X
+
+1. Перейти на вкладку "i" и зажать `Device Info` на 20 секунд
+   
+   <img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/fa166a53-e2ef-4523-a408-3612066c3dcb" />
+2. Выбрать `TOOL` и нажать на кнопку регулировки
+   
+   <img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/5dd72b3c-ec25-4026-b2d7-fac87acffa17" />
+3. Отрегулируйте положение головы в корзине, так чтобы она закрывалась
+   
+   <img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/7b506200-0d61-4b88-aaf8-40475e3ad463" />
+   
+   Нажмите  кнопку `Set`
+
+---
+
 ## **10. IFS команды**
 - IFS_F10 - Вставить пруток
 - IFS_F11 - Извлечь пруток
