@@ -184,7 +184,7 @@ If you encounter this issue, you need to calibrate the print head position using
 
 ## Printer Calibration for Beginners
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#printer-calibration-for-beginners)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#printer-calibration-for-beginners)
 
 | | |
 |---|---|
@@ -215,7 +215,7 @@ But these settings are quite generic; few people print at a nozzle temperature o
 
 ### Extruder PID Tuning
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#extruder-pid-tuning)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#extruder-pid-tuning)
 
 **Why is this needed?**
 Imagine the extruder is an oven. If the temperature constantly "jumps," your dish (your part) might bake unevenly. PID calibration "teaches" your printer to maintain the exact temperature without fluctuations. This is critical for print quality.
@@ -254,7 +254,7 @@ Calibrate specifically for the conditions you print in:
 
 ### Bed PID Tuning
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#bed-pid-tuning)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#bed-pid-tuning)
 
 **Why is this needed?**
 Your printer's bed, like the extruder, must accurately maintain its temperature. If it fluctuates, it can lead to first-layer adhesion issues or even warping (curling) of the part at the edges. Bed PID calibration teaches it to reach and hold the target temperature quickly and stably without overshooting.
@@ -303,7 +303,7 @@ The same rule applies here as with the extruder: calibrate for the temperature y
 
 ### Bed Screws Leveling (BED_LEVEL_SCREWS_TUNE)
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#bed-screws-leveling-bed-level-screws-tune)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#bed-screws-leveling-bed-level-screws-tune)
 
 **Why is this needed?**
 Your bed is held by several screws. If they are tightened differently, the bed becomes tilted, and the distance between it and the nozzle becomes uneven. This causes poor adhesion in some areas, and in others, the nozzle might even scrape the model. This calibration helps perfectly level the bed by adjusting its 4 mounting screws.
@@ -357,7 +357,7 @@ Before calibration, clean the nozzle, otherwise the measurements will be incorre
 
 ### Precise Bed Mesh Leveling (AUTO_FULL_BED_LEVEL)
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#precise-bed-mesh-leveling-auto-full-bed-level)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#precise-bed-mesh-leveling-auto-full-bed-level)
 
 **Why is this needed?**
 Even a perfectly leveled bed can have slight dips or bumps. A bed mesh (or "mesh calibration") is like a "topographic map" of your bed. The printer remembers these irregularities and will slightly move the Z-axis during printing to keep the nozzle at the perfect distance from the surface. This guarantees flawless first-layer adhesion across the entire bed area.
@@ -387,7 +387,7 @@ In this example, we are building a mesh for printing on an 80°C bed and saving 
 
 #### How to Use the Saved Mesh in Printing?
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#how-to-use-the-saved-mesh-in-printing)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#how-to-use-the-saved-mesh-in-printing)
 
 To make the printer automatically load the required mesh at the start of each print, add the following lines to the **Start G-code** in your slicer (OrcaSlicer):
 
@@ -427,7 +427,7 @@ In this case, the bed mesh corresponding to the bed temperature will be loaded.
 
 ### Adaptive Bed Leveling (KAMP)
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#adaptive-bed-leveling-kamp)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#adaptive-bed-leveling-kamp)
 
 **Why is this needed?**
 [KAMP](https://wiki.zmod.link/Calibrations/#kamp) is a smart system that builds a bed mesh not over the entire area, but only in the zone where your models are located! This significantly speeds up print preparation, especially on large printers, while retaining all the benefits of a precise bed mesh.
@@ -448,7 +448,7 @@ When using KAMP (and full calibration too), the printer follows a smart scheme t
 
 #### KAMP Configuration
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#kamp-configuration)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#kamp-configuration)
 
 **When to Use KAMP?**
 In most cases, there is no need to build a bed mesh before every print. The exception is if you use **removable plates with different thicknesses** (e.g., PEI sheet and glass), as they may have different heights.
@@ -496,7 +496,7 @@ SAVE_ZMOD_DATA CLEAR=LINE_PURGE
 
 #### Summary: How to Set Up KAMP for Perfect Printing
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#summary-how-to-set-up-kamp-for-perfect-printing)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#summary-how-to-set-up-kamp-for-perfect-printing)
 
 To enable smart bed mesh leveling before each print, run the following command once:
 
@@ -516,7 +516,7 @@ Now, before each print, the printer will take a bed mesh only where there are ob
 
 ### How Z-Offset Works on Your Printer
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#how-z-offset-works-on-your-printer)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#how-z-offset-works-on-your-printer)
 
 **What is Z-Offset?**
 Simply put, it is the **precise distance between the nozzle tip and the bed** at the moment the printer considers them to have "touched." The correct Z-Offset ensures that the first layer of plastic adheres perfectly to the bed – not too low (the nozzle will scrape the bed) and not too high (the plastic won't stick). [Learn more](https://wiki.zmod.link/FAQ/#how-does-z-offset-work)
@@ -526,7 +526,7 @@ On our printer, **Z-Offset is ONLY relevant DURING printing**. The values you se
 
 #### Adjusting Z-Offset from the Stock Printer Screen
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#adjusting-z-offset-from-the-stock-printer-screen)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#adjusting-z-offset-from-the-stock-printer-screen)
 
 The stock screen is the primary tool for Z-Offset adjustment. It automatically manages the offset, and its settings are saved reliably.
 
@@ -557,7 +557,7 @@ The stock screen is the primary tool for Z-Offset adjustment. It automatically m
 
 #### Adjusting Z-Offset via Fluidd / Mainsail / GuppyScreen when operating *without the stock screen*
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#adjusting-z-offset-via-fluidd-mainsail-guppyscreen-when-operating-without-the-stock-screen)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#adjusting-z-offset-via-fluidd-mainsail-guppyscreen-when-operating-without-the-stock-screen)
 
 **How it Works:**
 
@@ -580,7 +580,7 @@ This documentation is outdated. [The latest version is available here](https://w
 
 #### About Z-Offset in Simple Terms:
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#about-z-offset-in-simple-terms)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#about-z-offset-in-simple-terms)
 
 *   **Adjust Z-Offset only during the first layer printing.**
 *   **When working with the stock screen — adjust z-offset on it.**
@@ -604,7 +604,7 @@ This documentation is outdated. [The latest version is available here](https://w
 
 ### Input Shaper Calibration (Input Shaper)
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#input-shaper-calibration-input-shaper)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#input-shaper-calibration-input-shaper)
 
 **What are Input Shapers and Why are They Needed?**
 When the printer moves quickly, it can vibrate, like a car at high speed. These vibrations are imprinted on your model as "ringing" or "ghosting" on the walls. Input Shapers are smart algorithms that "predict" and suppress these vibrations, allowing for faster printing without loss of quality.
@@ -613,7 +613,7 @@ Your printer has already automatically configured the input shapers during the f
 
 #### Important Note: The `FIX_SCV` Parameter
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#important-note-the-fix-scv-parameter)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#important-note-the-fix-scv-parameter)
 
 **What's the Problem?**
 The graph and input shaper calculations in Klipper by default use the value `square_corner_velocity = 5`. But in our printer, this parameter is set to `25`. This discrepancy causes the calculated maximum acceleration values on the graphs to be several times higher than they should be.
@@ -637,7 +637,7 @@ Don't forget to restart your printer!
 
 #### How to Use the `ZSHAPER` Macro
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#how-to-use-the-zshaper-macro)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#how-to-use-the-zshaper-macro)
 
 [ZSHAPER](https://wiki.zmod.link/Calibrations/#zshaper) - this macro makes the printer vibrate at different frequencies, measures the response, and builds graphs to find the ideal input shaper parameters for the X and Y axes.
 
@@ -667,7 +667,7 @@ To avoid overloading the system, **calibrate the axes separately**.
 
 #### How to Interpret the Results and Make a Decision
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#how-to-interpret-the-results-and-make-a-decision)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#how-to-interpret-the-results-and-make-a-decision)
 
 **Where to View the Graphs?**
 After executing `ZSHAPER`, graphs and CSV files will appear on the **"Configuration" -> mod_data** tab in your web interface (Fluidd/Mainsail).
@@ -704,7 +704,7 @@ max_accel: 8700 ; Maximum acceleration for X and Y axes
 
 #### Quick Action Algorithm for Input Shaper Calibration:
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Setup/#quick-action-algorithm-for-input-shaper-calibration)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/SetupCalibrations/#quick-action-algorithm-for-input-shaper-calibration)
 1.  Execute `SAVE_ZMOD_DATA FIX_SCV=1` for correct calculations.
 2.  Add `square_corner_velocity: 9` to `mod_data/user.cfg` for better quality.
 3.  Start calibration for the desired axis, e.g., `ZSHAPER Y=1`.
