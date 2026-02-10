@@ -1,5 +1,7 @@
 # How to Contact Developer Support
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#how-to-contact-developer-support)
+
 Open the Telegram bot [@zmod_help_bot](http://t.me/zmod_help_bot) and ask it your question. It knows all the documentation.
 
 1. [Update zMod and all plugins to the latest version](https://wiki.zmod.link/ru/Setup/#updating-the-mod)
@@ -30,6 +32,8 @@ chroot /usr/data/.mod/.zmod/
 
 ## Why I Ask You to Create Tickets — Explained Simply
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#why-i-ask-you-to-create-tickets-explained-simply)
+
 
 Imagine your printer is a car.
 
@@ -44,6 +48,8 @@ And I have to start with the most basic question:
 > **“Okay — what make, model, and year is your car?”**
 
 ### Why This Matters — A Breakdown
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#why-this-matters-a-breakdown)
 
 Our “fleet” includes **over 100 unique configurations**. Just by major categories:
 
@@ -87,6 +93,8 @@ On top of that, some users **modify hardware themselves**, install outdated firm
 
 ### The Result
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#the-result)
+
 When you write just **“doesn’t work”**, I waste **hours** just trying to identify:
 - Which model you have
 
@@ -103,12 +111,18 @@ That’s **inefficient**, **delays help**, and **frustrates everyone**.
 
 ## ✅ How to “Bring Your Car to the Shop” — Ticket Checklist
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#how-to-bring-your-car-to-the-shop-ticket-checklist)
+
 To help me **skip the guessing and start fixing**, please follow this checklist:
 
 ### 1. **Update to the latest version**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#1-update-to-the-latest-version)
 > Follow the [official update guide](https://wiki.zmod.link/ru/Setup/#updating-the-mod).
 
 ### 2. **Describe the issue clearly and concretely**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#2-describe-the-issue-clearly-and-concretely)
 > ❌ Bad: _“It doesn’t work.”_
 
 > ✅ Good:
@@ -128,6 +142,8 @@ To help me **skip the guessing and start fixing**, please follow this checklist:
 > 🔹 Attach the **G-code file** (the problem may be in the file itself!).
 
 ### 3. **Run full diagnostics**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#3-run-full-diagnostics)
 > Do these steps **in strict order**:
 > 1. `CLEAR_EMMC` — clear old logs
 
@@ -140,6 +156,8 @@ To help me **skip the guessing and start fixing**, please follow this checklist:
 > 5. Run `TAR_CONFIG` — generates `config.tar.gz` containing all logs
 
 ### 4. **Submit the ticket correctly**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#4-submit-the-ticket-correctly)
 > - Go to [Issues page](https://github.com/ghzserg/zmod/issues)
 
 > - Create **one** new issue
@@ -158,6 +176,8 @@ To help me **skip the guessing and start fixing**, please follow this checklist:
 ---
 
 ## What This Achieves
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Help/#what-this-achieves)
 
 You stop shouting:
 

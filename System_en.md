@@ -46,6 +46,8 @@ It can be called from:
 
 ### DISPLAY_ON
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#display-on)
+
 Enable the standard screen and reboot the printer.
 
 <div align="center">
@@ -56,6 +58,8 @@ Enable the standard screen and reboot the printer.
 
 ---
 ### DISPLAY_OFF
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#display-off)
 
 - `GUPPY`: `0` = disable GuppyScreen, `1` = enable GuppyScreen (default: `1`)
 
@@ -86,6 +90,8 @@ Adjust activation timing via the [`DISPLAY_OFF_TIMEOUT`](https://wiki.zmod.link/
 ---
 ### MEM
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#mem)
+
 View memory usage.
 
 <div align="center">
@@ -96,6 +102,8 @@ View memory usage.
 
 ---
 ### TEST_EMMC
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#test-emmc)
 
 Test EMMC performance and wear level.
 Parameters:
@@ -118,6 +126,8 @@ Parameters:
 ---
 ### CLEAR_EMMC
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#clear-emmc)
+
 Clear EMMC storage.
 Parameters:
 - `LOG` — clear log files: `1` = yes, `0` = no (default: `1`).
@@ -132,6 +142,8 @@ Parameters:
 ---
 ### DATE_GET
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#date-get)
+
 Display current system time.
 
 <div align="center">
@@ -142,6 +154,8 @@ Display current system time.
 
 ---
 ### DATE_SET
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#date-set)
 
 Set system date and time.
 - `DT` — date/time in `YYYY.MM.DD-HH:MM:SS` format.
@@ -154,6 +168,8 @@ Set system date and time.
 
 ---
 ### WEB
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#web)
 
 Switch between Fluidd and Mainsail web interfaces.
 
@@ -178,6 +194,8 @@ Attention! The author uses Fluidd; Mainsail is user-tested only. If you have any
 ---
 ### SET_TIMEZONE
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#set-timezone)
+
 Set timezone.
 - `ZONE` — timezone identifier (default: `Asia/Yekaterinburg`).
 
@@ -189,6 +207,8 @@ Set timezone.
 
 ---
 ### CHECK_MD5
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#check-md5)
 
 Igor Polunovskiy
 
@@ -230,6 +250,8 @@ Here are the options for adding:
 ---
 ### UPDATE_MCU
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#update-mcu)
+
 Updates the printer's MCU.
 
 Changes the MCU firmware from the native Klipper version (11 for FF5M/FF5MPRO, 12 for AD5X) to Klipper 13 and back.
@@ -260,6 +282,8 @@ If something goes wrong, the only way back is through [factory](https://wiki.zmo
 
 ### RESET_PASSWD
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#reset-passwd)
+
 Set ssh root password to root
 
 <div align="center">
@@ -270,6 +294,8 @@ Set ssh root password to root
 
 ---
 ### CHECK_SYSTEM
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#check-system)
 
 Diagnose OS file integrity.
 - `RESTORE` — `0` = no repair, `1` = repair damaged files (default: `0`).
@@ -300,6 +326,8 @@ Checks:
 ---
 
 ### SCREEN
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/System/#screen)
 
 Get a screenshot of the printer
 

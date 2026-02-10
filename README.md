@@ -1,5 +1,7 @@
 # FF5M / FF5M Pro / AD5X ZMOD
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#ff5m-ff5m-pro-ad5x-zmod)
+
 <img width="698" height="291" alt="image" src="https://github.com/user-attachments/assets/849ce93f-7dd9-49ef-8f89-f017ea6e2ace" />
 
 [На русском](https://github.com/ghzserg/zmod/blob/main/README_ru.md)
@@ -23,12 +25,18 @@ ZMOD for FlashForge AD5M/PRO/AD5X: Full Control Over Your Printer
 Congratulations on your FlashForge printer purchase! The stock firmware is great for getting started, but if you want to unlock your device’s full potential, ZMOD is a powerful and free solution that transforms your printer from “user-friendly” to “professional-grade”.
 
 ### What is ZMOD?
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#what-is-zmod)
 ZMOD is a custom firmware modification installed *on top of* the stock software. It does **not** replace the original firmware — instead, it extends it, adding a vast number of features familiar from advanced printers, all while preserving the benefits and ease of use of the native interface.
 
 ### Key Advantages of ZMOD vs. Stock Firmware
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#key-advantages-of-zmod-vs-stock-firmware)
 Here’s what you gain by installing ZMOD:
 
 #### 1. Full Remote Control
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#1-full-remote-control)
 **Stock firmware**: You can send files over Wi-Fi, but only via Orca FF or the FlashForge app (both may be unavailable due to server issues).
 **ZMOD**: Complete browser-based control from your PC or phone:
 - **Fluidd / Mainsail**: Intuitive web interfaces showing live print stats, temperatures, fan speed control, axis movement, and full console access.
@@ -37,6 +45,8 @@ Here’s what you gain by installing ZMOD:
 - **Notification in Telegram and 100+ other services** [notify plugin](https://github.com/ghzserg/notify/)
 
 #### 2. Advanced Calibration & Bed Leveling
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#2-advanced-calibration-bed-leveling)
 **Stock firmware**: Basic automatic bed leveling (ABL).
 **ZMOD**:
 - **Adaptive Mesh (KAMP)**: The printer generates a mesh map only over the area where your model is located — saving time and improving accuracy.
@@ -46,6 +56,8 @@ Here’s what you gain by installing ZMOD:
 - **Screw Tilt Adjustment**: Fully level the bed in under 10 minutes.
 
 #### 3. Intelligent Reliability Features
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#3-intelligent-reliability-features)
 **Stock firmware**: Basic filament-runout detection. No firmware or file integrity checks → print hangs possible.
 **ZMOD**:
 - **Nozzle Collision Detection**: Uses strain gauges to detect nozzle collisions with the print or bed — and automatically pauses to prevent damage.
@@ -54,6 +66,8 @@ Here’s what you gain by installing ZMOD:
 - **G-code File Integrity Check**: Verifies MD5 checksums during file transfer.
 
 #### 4. Flexible Filament Handling (Especially for AD5X)
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#4-flexible-filament-handling-especially-for-ad5x)
 **Stock firmware**: Standard spool selection via UI menu.
 **ZMOD (for AD5X)**:
 - **Smart COLOR Menu**: Visually select spools, color changes, and material types directly from the web UI.
@@ -61,6 +75,8 @@ Here’s what you gain by installing ZMOD:
 - **Fine-tuned Purge Control**: Reduce purge filament volume during color changes, saving material.
 
 #### 5. Ecosystem & Integration
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#5-ecosystem-integration)
 **Stock firmware**: Closed system.
 **ZMOD**:
 - **Telegram Bot**: Get real-time notifications and camera snapshots in Telegram for print start/completion.
@@ -69,6 +85,8 @@ Here’s what you gain by installing ZMOD:
 - **Jingle Playback**: Plays custom tunes when prints start or finish.
 
 #### 6. Optimization & Low-level Control
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#6-optimization-low-level-control)
 **Stock firmware**: Limited configurability.
 **ZMOD**:
 - **Stock LCD Disable**: Frees up RAM (critical on AD5M with only 128 MB).
@@ -78,6 +96,8 @@ Here’s what you gain by installing ZMOD:
 - **Full ROOT Access**: Full system control always available.
 
 #### 7. Klipper 13
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#7-klipper-13)
 **Stock firmware**: AD5M runs outdated Klipper v11, plagued by bugs (E0011, E0017, incorrect object exclusion, broken SCV, faulty resume, etc.).
 **ZMOD**:
 - Fixes known Klipper bugs and enables a modern, stable version.
@@ -85,6 +105,8 @@ Here’s what you gain by installing ZMOD:
 ---
 
 ### Summary: Who Is ZMOD For?
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#summary-who-is-zmod-for)
 
 | If you are… | ZMOD gives you… |
 |-------------|-----------------|
@@ -103,6 +125,8 @@ ZMOD doesn’t *replace* the stock firmware — it enhances it, giving you the *
 
 ## Do NOT install this mod if the following stock firmware fixes suffice
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#do-not-install-this-mod-if-the-following-stock-firmware-fixes-suffice)
+
 These features are ported to the stock firmware:
 1. I want to install Klipper. (Klipper is already in the printer, but there is no web interface)
 2. [Install root](https://wiki.zmod.link/Native_FW/#root)
@@ -114,26 +138,38 @@ These features are ported to the stock firmware:
 8. [Convert FF5MPro to FF5M](https://wiki.zmod.link/Native_FW/#5mpro-to-5m)
 
 ## Plugins
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#plugins)
 zMod support [Plugins](https://wiki.zmod.link/Plugin/)
 
 ## Version History
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#version-history)
 [Changelog](https://wiki.zmod.link/Changelog/)
 
 ## FAQ
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#faq)
 
 [Must-read](https://wiki.zmod.link/FAQ/)
 
 ## Printer Stability Recommendations
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#printer-stability-recommendations)
+
 [Read if encountering issues](https://wiki.zmod.link/Recomendations/)
 
 ## Macro List
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#macro-list)
 
 All features are accessed via macros.
 
 [Macro List](https://wiki.zmod.link/Macros/)
 
 ## Credits
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#credits)
 
 - Root access based on [@darksimpson](https://t.me/darksimpson)'s work. Login: `root`, password: `root`. [Link](https://t.me/c/2000598629/12695/186253)
 - Beeper (M300) implementation by [@drmax_gc](https://t.me/drmax_gc). [Link](https://t.me/FF_5M_5M_Pro/1/333800)
@@ -144,9 +180,13 @@ The mod uses the developments of [KlipperMod](https://github.com/xblax/flashforg
 
 ## Installation/Update/Removal
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#installation-update-removal)
+
 [Installation/Update/Removal Guide](https://wiki.zmod.link/Setup/)
 
 ## Support Development
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#support-development)
 
 Since people have been asking, I accept donations but please remember that I work on zMod for fun and not for the money. I will not accept donations to work on specific bugs or features.
 

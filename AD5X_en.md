@@ -1,5 +1,7 @@
 ### AD5X
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#ad5x)
+
 1. [Key Features](#1-key-features)
 2. [File Preparation in Orca](#2-how-to-prepare-a-file-in-orca)
 3. [Color Selection (`COLOR`)](#3-how-to-use-the-color-selection-menu-macro-color)
@@ -17,6 +19,8 @@
 11. [IFS Firmware Recovery](#11-ifs-firmware-recovery)
     
 ### [Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#plugins-https-github-com-ghzserg-g28-tenz-blob-main-plugin-en-md)
 - [**bambufy**](https://github.com/function3d/bambufy) - Bambu Studio compatibility, better prime towers, accurate estimates, waste reduction
 - [**nopoop**](https://github.com/ghzserg/nopoop) - Maximum waste reduction by ninjamida
 - [lessWaste](https://github.com/Hrybmo/lessWaste/) - форк bambufy
@@ -26,6 +30,8 @@
 [@zmod_help_bot](http://t.me/zmod_help_bot)
 
 ## **1. Key Features**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#1-key-features)
 
 Differences from AD5M:
 *   No `Entware` support
@@ -37,6 +43,8 @@ Differences from AD5M:
 ---
 
 ## **2. How to Prepare a File in Orca**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#2-how-to-prepare-a-file-in-orca)
 
 [Send Files via "Octo/Klipper" for Printing](https://wiki.zmod.link/Recomendations/#send-files-via-octoklipper-for-printing)
 
@@ -52,6 +60,8 @@ The printer has 4 spools (№1, №2, №3, №4). Only spools №1 and №3 are
 ---
 
 ## **3. How to Use the Color Selection Menu (Macro `COLOR`)**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#3-how-to-use-the-color-selection-menu-macro-color)
 
 <img width="874" height="286" alt="image" src="https://github.com/user-attachments/assets/c0538a17-88a9-4aee-a65c-cff4cc1773d0" />
 
@@ -106,6 +116,8 @@ You can perform four actions:
 
 ## **4. Print Menu (Macro `PRINT`)**
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#4-print-menu-macro-print)
+
 This window opens **automatically** when you start printing.
 <img width="567" height="564" alt="image" src="https://github.com/user-attachments/assets/a046c089-22d3-474e-89b6-89815412d068" />
 
@@ -138,6 +150,8 @@ SAVE_ZMOD_DATA SILENT=1
 
 ## **5. How to Manually Tell the Printer Which Spool Is Loaded**
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#5-how-to-manually-tell-the-printer-which-spool-is-loaded)
+
 Sometimes you manually change the spool, but the printer doesn’t recognize it and displays outdated information.
 
 To fix this, use a dedicated command.
@@ -161,6 +175,8 @@ After this command, the printer will know which spool is active and won’t mix 
 ---
 
 ## **6. How to Configure Waste Filament During Filament Change**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#6-how-to-configure-waste-filament-during-filament-change)
 
 These settings help reduce plastic waste when switching spools. To adjust them, first **disable the printer’s native screen** using the `DISPLAY_OFF` macro.
 
@@ -209,6 +225,8 @@ In this file, each material type (PLA, ABS, PETG, etc.) has a list of values. He
 
 #### **Basic Parameters (Most Frequently Adjusted):**
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#basic-parameters-most-frequently-adjusted)
+
 For these settings to work, you need to **disable the printer's native display** using the `DISPLAY_OFF` macro.
 
 1.  **`temp`** — Nozzle temperature for filament change. **Default value depends on material type.**
@@ -225,6 +243,8 @@ For these settings to work, you need to **disable the printer's native display**
 ---
 
 ##### **Advanced Parameters (Do Not Adjust If Unsure of the Result):**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#advanced-parameters-do-not-adjust-if-unsure-of-the-result)
 
 For these settings to work, you need to **disable the printer's native display** using the `DISPLAY_OFF` macro.
 
@@ -246,6 +266,8 @@ For these settings to work, you need to **disable the printer's native display**
 
 ## **7. Add custom filament types**
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#7-add-custom-filament-types)
+
 For these settings to work, you need to **disable the printer's native display** using the `DISPLAY_OFF` macro.
 
 To add a new filament type, add the following to ```mod_data/user.cfg```:
@@ -260,6 +282,8 @@ Where NEWTYPE is replaced with the desired filament type (e.g., HIPS), and the n
 ---
 
 ## **8. Add custom colors**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#8-add-custom-colors)
 
 For these settings to work, you need to **disable the printer's native display** using the `DISPLAY_OFF` macro.
 
@@ -306,6 +330,8 @@ The text ```_transparent``` will be displayed on buttons.
 
 ## 9. Fixing Trash Bin and Filament Cutting Knife Operation
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#9-fixing-trash-bin-and-filament-cutting-knife-operation)
+
 [Alternative version of the instructions](https://wiki.zmod.link/Setup/#ad5x-warning)
 
 Different AD5X printers may have different coordinates for the trash bin and knife. Sometimes the difference can reach up to 4 mm.
@@ -344,6 +370,8 @@ Replace **only** these values:
 
 ### Trash Bin Calibration
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#trash-bin-calibration)
+
 [Alternative version of the instructions](https://wiki.zmod.link/Setup/#ad5x-warning)
 
 1. Enter the command `_GOTO_TRASH` — the printer head will move to the trash bin.
@@ -364,6 +392,8 @@ Write this number to the file `/rw/Adventurer5M.json`. The bin is calibrated.
 ---
 
 ### Knife Calibration
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#knife-calibration)
 
 [Alternative version of the instructions](https://wiki.zmod.link/Setup/#ad5x-warning)
 
@@ -392,6 +422,8 @@ Restart the printer — everything is ready.
 ---
 
 ## Setting up the basket on the AD5X stock firmware
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#setting-up-the-basket-on-the-ad5x-stock-firmware)
 
 1. Go to the "i" tab and press the `Status` button
    
@@ -422,6 +454,8 @@ Restart the printer — everything is ready.
 ---
 
 ## **10. IFS commands**
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#10-ifs-commands)
 
 For these settings to work, you need to **disable the printer's native display** using the `DISPLAY_OFF` macro.
 
@@ -459,6 +493,8 @@ filament_NEWTYPE: 300
 
 ## **11. IFS Firmware Recovery**
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#11-ifs-firmware-recovery)
+
 To recover the IFS firmware, you need an **ARM J-LINK V9** programmer.
 
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/ae91768b-00d8-4e36-a62d-3056a7e117bf" />
@@ -488,6 +524,8 @@ Connect:
 3. Press **F7** and wait for the device to be flashed.
 
 ## IFS: sensor error: Serial communication error: read failed: device reports readiness to read but returned no data (device disconnected or multiple access on port?)
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#ifs-sensor-error-serial-communication-error-read-failed-device-reports-readiness-to-read-but-returned-no-data-device-disconnected-or-multiple-access-on-port)
 
 This error occurs when the native display and the mod access the IFS simultaneously.
 

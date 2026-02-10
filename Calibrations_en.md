@@ -53,6 +53,8 @@ It can be called from:
 
 ### BED_LEVEL_SCREWS_TUNE
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#bed-level-screws-tune)
+
 Bed screw leveling calibration ([guide](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe)).
 Parameters:
 - `EXTRUDER_TEMP` — extruder temperature (default: `240`)
@@ -69,6 +71,8 @@ Measures the distance between the nozzle and bed screws, provides adjustment ins
 ---
 ### LOAD_CELL_TARE
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#load-cell-tare)
+
 Reset load cell weight. Used during bed calibration.
 
 <div align="center">
@@ -79,6 +83,8 @@ Reset load cell weight. Used during bed calibration.
 
 ---
 ### PID_TUNE_BED
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#pid-tune-bed)
 
 Bed PID calibration.
 - `TEMPERATURE` — bed temperature (default: `80`)
@@ -98,6 +104,8 @@ PID_CALIBRATE HEATER=heater_bed TARGET={temperature}
 
 ---
 ### PID_TUNE_EXTRUDER
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#pid-tune-extruder)
 
 Extruder PID calibration.
 Parameters:
@@ -121,6 +129,8 @@ PID_CALIBRATE HEATER=extruder TARGET={temperature}
 ---
 ### ZSHAPER
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#zshaper)
+
 Input shaper calibration.
 Results are stored in:
 - `calibration_data_x.png`
@@ -140,6 +150,8 @@ Read [fix_scv](https://wiki.zmod.link/Global/#fix_scv)
 ---
 ### BELTS_SHAPER_CALIBRATION
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#belts-shaper-calibration)
+
 CoreXY belt frequency analysis using a half-axis test.
 - `SPECTROGRAM` — `0` = disable spectrogram, `1` = enable (default: `1`)
 
@@ -155,6 +167,8 @@ CoreXY belt frequency analysis using a half-axis test.
 
 ---
 ### KAMP
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#kamp)
 
 Adaptive bed mesh calibration with nozzle cleaning.
 Parameters:
@@ -179,6 +193,8 @@ KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_
 
 ---
 ### AUTO_FULL_BED_LEVEL
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#auto-full-bed-level)
 
 Full bed leveling with nozzle cleaning.
 Parameters:
@@ -208,7 +224,9 @@ M104 S[nozzle_temperature_initial_layer]
 
 ---
 
-### LOAD_ZOFFSET_NATIVE 
+### LOAD_ZOFFSET_NATIVE
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Calibrations/#load-zoffset-native)
 
 Move the z-offset from the native screen to screenless mode
 

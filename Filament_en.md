@@ -35,6 +35,8 @@ It can be called from:
 
 ### COLDPULL
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Filament/#coldpull)
+
 Cold pull (nozzle cleaning) without force.
 Implements [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172).
 
@@ -51,6 +53,8 @@ Implements [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172).
 ---
 ### M600
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Filament/#m600)
+
 Pause and filament change.
 
 <div align="center">
@@ -62,6 +66,8 @@ Pause and filament change.
 ---
 
 ### COLOR
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Filament/#color)
 
 *AD5X only*
 
@@ -78,6 +84,8 @@ Works only in native screen mode.
 
 ### SET_PAUSE_NEXT_LAYER
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Filament/#set-pause-next-layer)
+
 Set pause/trigger a macro on the next layer:
 - `ENABLE` — `0` = disable, `1` = enable (default: `1`)
 - `MACRO` — macro to call (e.g., `PAUSE`)
@@ -90,6 +98,8 @@ Set pause/trigger a macro on the next layer:
 
 ---
 ### SET_PAUSE_AT_LAYER
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Filament/#set-pause-at-layer)
 
 Enable/disable pause at a specific layer number:
 - `ENABLE` — `0` = disable, `1` = enable (default: `1`)

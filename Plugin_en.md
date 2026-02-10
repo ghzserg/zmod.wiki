@@ -1,5 +1,7 @@
 # Plugins in zMod
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#plugins-in-zmod)
+
 Any user can create and connect their own plugin to **zmod**.
 
 Plugins included with zMod:
@@ -19,6 +21,8 @@ To enable the repository of external plugins not developed by the zMod author, r
 
 ## Plugin Management
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#plugin-management)
+
 **Enable plugin:**
 ```gcode
 ENABLE_PLUGIN name=g28_tenz
@@ -33,9 +37,13 @@ DISABLE_PLUGIN name=g28_tenz
 ---
 ## Installing Classic Klipper Plugins with Python Modules
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#installing-classic-klipper-plugins-with-python-modules)
+
 For classic Klipper plugins that work with Python modules (e.g., [klipper-led_effect](https://github.com/julianschill/klipper-led_effect)), a special installation process is required that involves creating a symbolic link to the Klipper module.
 
 ### Example: Installing led_effect
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#example-installing-led-effect)
 
 `led_effect` is a plugin for controlling WS2812 RGB LED strips through Klipper.
 
@@ -45,11 +53,17 @@ Run these commands in the chroot environment:
 
 ```bash
 # For AD5M:
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#for-ad5m)
 chroot /data/.mod/.zmod/
 # For AD5X:
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#for-ad5x)
 chroot /usr/data/.mod/.zmod/
 
 # Same for all models:
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#same-for-all-models)
 cd /opt/config/mod_data/plugins/
 git clone https://github.com/julianschill/klipper-led_effect.git
 ```
@@ -86,11 +100,15 @@ After creating the symbolic link, you need to restart Klipper using the restart 
 
 ### Important Notes
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#important-notes)
+
 > **The module must be compatible with your Klipper version**
 > Ensure that the plugin version is compatible with your installed Klipper version.
 
 ---
 ## Creating Your Own Plugin
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#creating-your-own-plugin)
 
 Plugin example: https://github.com/ghzserg/g28_tenz
 (In all examples below, the name `g28_tenz` is used — replace it with your plugin’s name.)
@@ -98,6 +116,8 @@ Plugin example: https://github.com/ghzserg/g28_tenz
 ---
 
 ### Adding a Plugin
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#adding-a-plugin)
 
 In the file
 ```mod_data/user.moonraker.conf```
@@ -122,10 +142,14 @@ primary_branch: main
 
 ### Installation Script
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#installation-script)
+
 After calling `ENABLE_PLUGIN`, the file `install.sh` will be executed automatically.
 After calling `DISABLE_PLUGIN`, the file `uninstall.sh` will be executed automatically.
 
 ### Single-language Plugin
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#single-language-plugin)
 Must contain the file:
 ```
 g28_tenz.cfg
@@ -133,6 +157,8 @@ g28_tenz.cfg
 All functionality goes inside this file.
 
 ### Multi-language Plugin
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#multi-language-plugin)
 Files are placed in language-specific subdirectories:
 ```
 en/g28_tenz.cfg
@@ -149,6 +175,8 @@ RESPOND PREFIX="info" MSG="===Cutting the filament==="
 ---
 
 #### Translation
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Plugin/#translation)
 
 Translations are stored in the `translate/` directory in files like `de.csv`:
 

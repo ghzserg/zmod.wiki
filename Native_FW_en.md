@@ -1,8 +1,12 @@
 # Native firmware
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#native-firmware)
+
 [Here is the native firmware for AD5M, AD5MPro, AD5X printers](https://github.com/ghzserg/FF/releases/R)
 
 ## How to install native firmware
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#how-to-install-native-firmware)
 1. Reset the printer to default settings.
 2. Format a USB drive to FAT/FAT16/FAT32.
 3. Copy the appropriate file to the USB root directory
@@ -11,6 +15,8 @@
 6. Power on the printer.
 
 ## AD5X native firmware
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#ad5x-native-firmware)
 - [1.0.2](https://github.com/ghzserg/FF/releases/download/R/AD5X-1.0.2-1.0.2-20250120-Factory.tgz)
 - [1.0.7](https://github.com/ghzserg/FF/releases/download/R/AD5X-1.0.7-1.0.3-20250408-Factory.tgz)
 - [1.0.8](https://github.com/ghzserg/FF/releases/download/R/AD5X-1.0.8-1.0.5-20250418-Factory.tgz)
@@ -22,6 +28,8 @@
 - [3.0.3](https://github.com/ghzserg/FF/releases/download/R/AD5X-3.0.3-1.1.1-3.0.7-20260119.tgz)
 
 ## AD5M native firmware
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#ad5m-native-firmware)
 - [3.1.3](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-3.1.3-2.2.3-20250107-Factory.tgz)
 - [3.1.9](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-3.1.9-2.2.3-20250807-Factory.tgz)
 - [3.2.3](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-3.2.3-2.2.3-20251016-Factory.tgz)
@@ -32,6 +40,8 @@
 
 
 ## AD5MPro native firmware
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#ad5mpro-native-firmware)
 - [3.1.3](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz)
 - [3.2.3](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-3.2.3-2.2.3-20251017-Factory.tgz)
 - [3.2.4](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-3.2.4-2.2.3-20251114-Factory.tgz)
@@ -41,6 +51,8 @@
 
 ## Installing full firmware on AD5X
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#installing-full-firmware-on-ad5x)
+
 Installation takes a long time, up to an hour.
 
 Download to flash drive
@@ -49,6 +61,8 @@ Download to flash drive
 - After the update, if you need to reflash the MCU, install [AD5X](https://github.com/ghzserg/FF/releases/download/R/AD5X-1.1.7-1.1.0-3.0.6-20250912-Factory.tgz)
 
 ## Installing full firmware on FF5M
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#installing-full-firmware-on-ff5m)
 
 Installation takes a long time, up to an hour.
 
@@ -60,17 +74,23 @@ Download to flash drive
 
 ## AD5X-ENABLE-zmod.tgz
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#ad5x-enable-zmod-tgz)
+
 Enabling zmod on AD5X after updating the native firmware allows you to activate the mod without completely reinstalling it
 
 [AD5X-ENABLE-zmod.tgz](https://github.com/ghzserg/FF/releases/download/R/AD5X-ENABLE-zmod.tgz)
 
 ## SET XY
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#set-xy)
+
 For those who've lost their minds and moved their "home" (parking lot to the poop bin). Extract the archive contents to the root of a flash drive, insert the flash drive, and reboot the printer. The calibration will load. First, press Reset. Then, use the on-screen control buttons to adjust the correct head position. Press the Set button to lock this. Reboot the printer without the flash drive. Archive from official Flashforge support.
 
 [Set.XY.Offset.zip](https://github.com/ghzserg/FF/releases/download/R/Set.XY.Offset.zip)
 
 ## Root
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#root)
 
 - User: root
 - Password: root
@@ -79,7 +99,9 @@ For those who've lost their minds and moved their "home" (parking lot to the poo
 - [Adventurer5MPro-root](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-root.tgz)
 - [AD5X-root](https://github.com/ghzserg/FF/releases/download/R/AD5X-root.tgz)
 
-## E0011 native firmware 
+## E0011 native firmware
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#e0011-native-firmware)
 
 [fix_e0011](https://wiki.zmod.link/Global/#fix_e0011)
 
@@ -93,6 +115,8 @@ Fix E0011 Off
 
 ## E0017 native firmware
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#e0017-native-firmware)
+
 [fix_e0017](https://wiki.zmod.link/Global/#fix_e0017)
 
 - [Adventurer5M-e0017-4.tgz](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-e0017-4.tgz)
@@ -100,19 +124,27 @@ Fix E0011 Off
 
 ## 5M to 5MPro
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#5m-to-5mpro)
+
 [Adventurer5M-3.1.3-2.2.3-20250107-Factory-5M2PRO.tgz](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-3.1.3-2.2.3-20250107-Factory-5M2PRO.tgz)
 
 ## 5MPro to 5M
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#5mpro-to-5m)
+
 [Adventurer5MPro-3.1.3-2.2.3-20250107-Factory-PRO25M.tgz](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-3.1.3-2.2.3-20250107-Factory-PRO25M.tgz)
 
 ## 5X IFS
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#5x-ifs)
 Backup IFS firmware
 - [3.0.6](https://github.com/ghzserg/FF/releases/download/R/ifc_3.0.6.zip)
 
 - [IFS Firmware Recovery](https://wiki.zmod.link/AD5X/#11-ifs-firmware-recovery)
 
 ## G-code
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#g-code)
 
 - [3DBenchy_PLA.3mf](https://github.com/ghzserg/FF/releases/download/R/3DBenchy_PLA.3mf)
 - [FlashForge-TestModel-01.3mf](https://github.com/ghzserg/FF/releases/download/R/FlashForge-TestModel-01.3mf)
@@ -121,6 +153,8 @@ Backup IFS firmware
 - [FISH_PLA.3mf](https://github.com/ghzserg/FF/releases/download/R/FISH_PLA.3mf)
 
 ## MD5
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Native/#md5)
 
 - [addMD5.bat](https://github.com/ghzserg/FF/releases/download/R/addMD5.bat)
 - [addMD5.sh](https://github.com/ghzserg/FF/releases/download/R/addMD5.sh)

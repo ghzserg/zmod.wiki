@@ -31,6 +31,8 @@ It can be called from:
 ---
 ### AIR_CIRCULATION_INTERNAL
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Pro/#air-circulation-internal)
+
 Enable internal air circulation.
 
 <div align="center">
@@ -42,6 +44,8 @@ Enable internal air circulation.
 ---
 ### AIR_CIRCULATION_EXTERNAL
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Pro/#air-circulation-external)
+
 Enable external air circulation.
 
 <div align="center">
@@ -52,6 +56,8 @@ Enable external air circulation.
 
 ---
 ### AIR_CIRCULATION_STOP
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Pro/#air-circulation-stop)
 
 Disable air circulation.
 

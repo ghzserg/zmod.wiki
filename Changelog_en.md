@@ -1,4 +1,6 @@
 # Changelog
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#changelog)
 - [Version History](#version-history)
   - [Version 1.6.6](#version-166)
   - [Version 1.6.5](#version-165)
@@ -44,18 +46,26 @@
 
 ## Version History
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-history)
+
 ### Version 1.6.6
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-6-6)
 27.01.2026
 * Updated Fluidd/Mainsail/Klipper
 * Updates for Klipper, Fluidd, Mainsail, and Moonraker are independent of mod updates
 
 ### Version 1.6.5
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-6-5)
 14.01.2026
 * Updated Fluidd/ Mainsail / Clipper
 * Additional camera settings are available
 * Automatic Z offset selection
 
 ### Version 1.6.4
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-6-4)
 11.12.2025
 * Improved ease of setup and use
 * Update Fluidd/Mainsail/Klipper
@@ -63,6 +73,8 @@
 * IFS crackling noise removed
 
 ### Version 1.6.3
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-6-3)
 **25.11.2025 — ZMOD’s Birthday!**
 
 * [@zmod_help_bot](http://t.me/zmod_help_bot)
@@ -87,6 +99,8 @@
 * Fixed remaining time display in GuppyScreen for non-Russian locales
 
 ### Version 1.6.2
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-6-2)
 * [Plugin Support](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
 * [g28_tenz Plugin](https://github.com/ghzserg/g28_tenz) - Z-Axis Parking Using Load Cells
 * [bambufy Plugin](https://github.com/function3d/bambufy) - Compatible with Bambu Studio and Orca Slicer, improves turret control, provides accurate time and material consumption estimates, reduces waste, supports quick color changes, and offers advanced printing features. From @function3d
@@ -106,12 +120,16 @@
 * Improved compatibility with the latest versions of the native firmware
 
 ### Version 1.6.1
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-6-1)
 - [AD5X ](https://wiki.zmod.link/AD5X/) - Klipper 13 support. [UPDATE_MCU](https://wiki.zmod.link/System/#update_mcu)
 - [AD5X ](https://wiki.zmod.link/AD5X/) - Temperature sensor in the head
 - [AD5X](https://wiki.zmod.link/AD5X/) - Work without a native screen. IFS works fully with the reset quantity setting
 - Minor fixes
 
 ### Version 1.6.0
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-6-0)
 - AD5M - Klipper 13 support. [UPDATE_MCU](https://wiki.zmod.link/ru/System/#update_mcu)
 - AD5M - Temperature sensor in the head
 - Minor fixes
@@ -121,6 +139,8 @@ Thanks for mcu support [@darksimpson](https://github.com/darksimpson)
 Thanks for tenz support [@minicx](https://github.com/loss-and-quick/)
 
 ### Version 1.5.4
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-5-4)
 - AD5X - sound works
 - AD5X - strain gauges and nozzle impact control on the table work
 - AD5X - telegram bot works
@@ -133,11 +153,15 @@ Thanks for tenz support [@minicx](https://github.com/loss-and-quick/)
 - AD5X - a [flash drive for activating the mod has been created, after updating the native firmware](https://wiki.zmod.link/Native_FW/)
 
 ### Version 1.5.3
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-5-3)
 * Fixed Klipper bug [#119](https://github.com/ghzserg/zmod/issues/119), which required using [this](https://wiki.zmod.link/Recomendations/#avoid-using-russian-characters-in-filenames)
 * Nozzle control is now enabled when printing from the screen immediately
 * Minor cosmetic fixes
 
 ### Version 1.5.2
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-5-2)
 * Documentation structure update thanks to @TMTYD
 * New RESTORE_TAR_CONFIG macro
 * Guppy display fix
@@ -147,6 +171,8 @@ Thanks for tenz support [@minicx](https://github.com/loss-and-quick/)
 * Default enabled CHINA_CLOUD
 
 ### Version 1.5.1
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-5-1)
 - **AD5X**: support for AD5X-1.0.8-1.0.5-20250418 firmware
 - **AD5X**: fix _LINE_PURGE
 - **AD5X**: support for updating the MCU IFS
@@ -160,11 +186,15 @@ Thanks for tenz support [@minicx](https://github.com/loss-and-quick/)
 - Fix guppyscreen for different languages
 
 ### Version 1.5.0
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-5-0)
 Interface language support:
 - ZMOD - English, German, French, Italian, Spanish, Chinese, Japanese, Korean
 - GuppyScreen - English, German, French, Italian, Spanish
 
 ### Version 1.4.3
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-4-3)
 - Automatic webcam configuration.
 - Notification when switching web interfaces.
 - **AD5X**: Fixed fast dialog closing.
@@ -172,6 +202,8 @@ Interface language support:
 - Fixed screen shutdown issue on newer printer revisions.
 
 ### Version 1.4.2
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-4-2)
 - Enhanced [nozzle collision detection](https://wiki.zmod.link/Global/#nozzle_control) with optional pause instead of shutdown. Issue [#23](https://github.com/ghzserg/zmod/issues/23).
 > [!Note]
 - Nozzle Control does not work on AD5X see here[#75] (https://github.com/ghzserg/zmod/discussions/75#discussion-8196449)
@@ -190,6 +222,8 @@ Interface language support:
 - [#27](https://github.com/ghzserg/zmod/issues/27) (AD5X installer errors).
 
 ### Version 1.4.1
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-4-1)
 - MD5 checks for files during installation.
 - **Pro Version**: Fixed power button functionality.
 - Support for non-MJPEG cameras.
@@ -203,6 +237,8 @@ Known features:
 - No filament motion sensor accessible from the klipper
 
 ### Version 1.4.0
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-4-0)
 - Updated Moonraker, Fluidd, Python.
 - [Power-loss recovery](https://wiki.zmod.link/Zmod/#zrestore).
 - [Belt spectrogram analysis](https://wiki.zmod.link/Macros/#belts_shaper_calibration).
@@ -224,12 +260,16 @@ Known features:
 - KAMP stability.
 
 ### Version 1.3.1
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-3-1)
 - **GuppyScreen**: COLDPULL, PID control, firmware retraction, calibration workflows.
 - Nozzle collision detection limited to active prints.
 - Improved headless mode stability.
 - Faster dialog closing with [NEW_SAVE_CONFIG](https://wiki.zmod.link/Macros/#new_save_config).
 
 ### Version 1.3.0
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-3-0)
 - [GuppyScreen](https://wiki.zmod.link/System/#display_off) integration.
 - Experimental Klipper v12 support (disabled by default).
 - Updated SSH tools (`dropbear`).
@@ -240,6 +280,8 @@ Known features:
 - Removed [SOFT_REMOVE](https://wiki.zmod.link/Macros/#soft_remove).
 
 ### Version 1.1.2
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-1-2)
 - [CHECK_SYSTEM](https://wiki.zmod.link/System/#check_system) for OS integrity checks.
 - [NOZZLE_CONTROL](https://wiki.zmod.link/Global/#nozzle_control) emergency shutdown.
 - [UPDATE_MCU](https://wiki.zmod.link/Macros/#update_mcu) firmware updater.
@@ -248,6 +290,8 @@ Known features:
 - EMMC optimization.
 
 ### Version 1.1.1
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-1-1)
 - Fixed [LOAD_CELL_TARE](https://wiki.zmod.link/Macros/#load_cell_tare) by Alexander K.
 - Removed deprecated parameters.
 - Z-axis parking sequence.
@@ -258,6 +302,8 @@ Known features:
 - [TEST_EMMC](https://wiki.zmod.link/Macros/#test_emmc) wear reporting.
 
 ### Version 1.1.0
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-1-0)
 - Moonraker update.
 - Faster Moonraker startup.
 - Hidden deprecated macros.
@@ -270,6 +316,8 @@ Known features:
 - Timezone synchronization.
 
 ### Version 1.0.5
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-0-5)
 - [AUTO_REBOOT](https://wiki.zmod.link/Macros/#auto_reboot) firmware restart option.
 - Optimized G28 usage.
 - Universal [MD5 checks](https://wiki.zmod.link/System/#check_md5).
@@ -279,6 +327,8 @@ Known features:
 - [E0017 fix](https://wiki.zmod.link/Global/#fix_e0017).
 
 ### Version 1.0.4
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-0-4)
 - [Firmware retraction](https://wiki.zmod.link/FAQ/#what-is-firmware-retraction).
 - Driver fan auto-activation.
 - [TEST_EMMC](https://wiki.zmod.link/Macros/#test_emmc) speed tests.
@@ -287,20 +337,28 @@ Known features:
 - [LINE_PURGE](https://wiki.zmod.link/Global/#clear) fallback.
 
 ### Version 1.0.0
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-0-0)
 - Network-based updates.
 - [CAMERA_ON](https://wiki.zmod.link/Zmod/#camera_on) device selection.
 
 ### Version 0.2.4
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-2-4)
 - USB update notifications.
 - Screen-leveling priority.
 - Pause button positioning.
 - Installer auto-reboot.
 
 ### Version 0.2.3
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-2-3)
 - [M600](https://wiki.zmod.link/Macros/#m600) filament change.
 - MD5 validation warnings.
 
 ### Version 0.2.2
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-2-2)
 - [FAST_CLOSE_DIALOGS](https://wiki.zmod.link/Macros/#fast_close_dialogs).
 - [LEVELING_PRINT_FILE](https://wiki.zmod.link/Macros/#leveling_print_file) native bed leveling.
 - [COLDPULL](https://wiki.zmod.link/Filament/#coldpull) nozzle cleaning.
@@ -311,16 +369,22 @@ Known features:
 - `USE_SWAP`: Memory management.
 
 ### Version 0.2.1.1
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-2-1-1)
 - Async MIDI playback.
 - [STOP_MOTOR](https://wiki.zmod.link/Global/#save_zmod_data) post-print.
 - [AUTO_REBOOT](https://wiki.zmod.link/Global/#save_zmod_data) timer.
 - [PRECLEAR](https://wiki.zmod.link/Global/#save_zmod_data) nozzle purge.
 
 ### Version 0.2.1
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-2-1)
 - [ZSHAPER](https://wiki.zmod.link/Calibrations/#zshaper) calibration.
 - Headless mode fixes.
 
 ### Version 0.2.0
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-2-0)
 - Fluidd/Mainsail update.
 - [NEW_SAVE_CONFIG](https://wiki.zmod.link/Macros/#new_save_config) non-freezing saves.
 - [SAVE_ZMOD_DATA](https://wiki.zmod.link/Global/#save_zmod_data) parameters:
@@ -328,36 +392,54 @@ Known features:
 - MIDI triggers.
 
 ### Version 0.1.8
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-1-8)
 - Telegram bot integration.
 - SSH management macros.
 
 ### Version 0.1.7
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-1-7)
 - Macro stability fixes.
 - [STOP_ZMOD](https://wiki.zmod.link/Macros/#stop_zmod) service control.
 
 ### Version 0.1.6
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-1-6)
 - [KAMP](https://wiki.zmod.link/Calibrations/#kamp) adaptive meshing.
 - PID calibration fixes.
 
 ### Version 0.1.5
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-1-5)
 - [ZSHAPER](https://wiki.zmod.link/Calibrations/#zshaper) CSV export.
 - Temperature-aware bed calibration.
 
 ### Version 0.1.4
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-1-4)
 - Camera memory optimization.
 - [CAMERA_ON](https://wiki.zmod.link/Zmod/#camera_on) resolution control.
 
 ### Version 0.1.3
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-1-3)
 - MIDI playback support.
 - User config separation.
 
 ### Version 0.1.1
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-1-1)
 - Headless mode ([DISPLAY_OFF](https://wiki.zmod.link/System/#display_off)).
 - [MEM](https://wiki.zmod.link/Macros/#mem) resource monitor.
 
 ### Version 0.0.9-fix
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-0-9-fix)
 - Installer fixes.
 
 ### Version 0.0.9
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-0-0-9)
 - Initial pause/resume/cancel support.
 - [REBOOT](https://wiki.zmod.link/Macros/#reboot)/[SHUTDOWN](https://wiki.zmod.link/Macros/#shutdown) macros.

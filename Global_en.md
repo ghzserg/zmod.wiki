@@ -127,6 +127,8 @@ It can be called from:
 ---
 ### LANG
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#lang)
+
 Set the language for ZMOD operation.
 
 - LANG - language: en (English), ru (Russian), de (German), fr (French), it (Italian), es (Spanish), zh (Chinese), ja (Japanese), ko (Korean), pt (Portugal), cs (Czech), tr(Turkish)
@@ -145,6 +147,8 @@ LANG LANG=en
 ---
 ### SET_TIMEZONE
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#set-timezone)
+
 Change the timezone.
 - ZONE - time zone (Asia/Yekaterinburg)
 
@@ -156,6 +160,8 @@ Change the timezone.
 
 ---
 ### NOZZLE_CONTROL
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#nozzle-control)
 
 Control nozzle collision with the bed or part detachment.
 
@@ -196,6 +202,8 @@ To enable nozzle control on initial layers, add `ZCONTROL_PAUSE` in the slicer a
 
 ### GET_ZMOD_DATA
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#get-zmod-data)
+
 Retrieve ZMOD global parameters/flags.
 After execution, the console displays saved parameters applied at runtime.
 
@@ -211,6 +219,8 @@ After execution, the console displays saved parameters applied at runtime.
 
 ### GLOBAL
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#global)
+
 Simplified management of global parameters. Only parameters that can be changed with a button click are available. Parameters that require entering a number, specifying a file name, etc. are not controlled by this macro.
 
 After changing parameters, it is recommended to restart the printer.
@@ -224,6 +234,8 @@ After changing parameters, it is recommended to restart the printer.
 ---
 
 ### SAVE_ZMOD_DATA
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#save-zmod-data)
 
 Save ZMOD global parameters/flags (applied during every print).
 
@@ -247,7 +259,11 @@ Second option. Write the required command in the Fluidd console, for example: `S
 
 ### Print start/bed mapping parameters [START_PRINT]:
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#print-start-bed-mapping-parameters-start-print)
+
 ##### MIDI_START
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#midi-start)
 
 Play MIDI on print start (""), 0 to disable.
 
@@ -262,6 +278,8 @@ Example: `SAVE_ZMOD_DATA MIDI_START=Pain-Shut-your-mouth.mid`
 ---
 ##### PRECLEAR
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#preclear)
+
 Enable nozzle pre-clearing in CLEAR_NOZZLE: 0 (no), 1 (yes) (0).
 
 Example: `SAVE_ZMOD_DATA PRECLEAR=0`
@@ -274,6 +292,8 @@ Example: `SAVE_ZMOD_DATA PRECLEAR=0`
 
 ---
 ##### PRINT_LEVELING
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#print-leveling)
 
 Build bed mesh before each print (using native screen if enabled): 0 (no), 1 (yes) (0).
 *For native screen bed leveling, enable "Local Network Only" via the printer menu: Settings -> WiFi icon -> Network Mode.*
@@ -289,6 +309,8 @@ Example: `SAVE_ZMOD_DATA PRINT_LEVELING=1`
 ---
 ##### USE_KAMP
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#use-kamp)
+
 Use Adaptive Mesh (KAMP) instead of full bed mesh where possible: 0 (no), 1 (yes) (0).
 Recommended to set `SAVE_ZMOD_DATA CLEAR=LINE_PURGE` to align purge location with KAMP mesh.
 
@@ -303,6 +325,8 @@ Example: `SAVE_ZMOD_DATA USE_KAMP=1`
 ---
 
 ##### MESH_TEST
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#mesh-test)
 
 Test the bed mesh before printing:
 - 0 - No
@@ -353,6 +377,8 @@ Example: `SAVE_ZMOD_DATA MESH_TEST=0`
 
 ##### FORCE_MD5
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#force-md5)
+
 Igor Polunovskiy
 
 Verify file MD5 hash and delete on mismatch: 0 (disable), 1 (enable) (1).
@@ -385,6 +411,8 @@ Example: `SAVE_ZMOD_DATA FORCE_MD5=1`
 ---
 ##### DISABLE_SKEW
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#disable-skew)
+
 1 (disable SKEW correction), 0 (load `skew_profile` via `SKEW_PROFILE LOAD=skew_profile`) (1).
 
 [Details](https://www.klipper3d.org/Skew_Correction.html)
@@ -399,6 +427,8 @@ Example: `SAVE_ZMOD_DATA DISABLE_SKEW=1`
 
 ---
 ##### LOAD_ZOFFSET
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#load-zoffset)
 
 Load Z-offset from global parameters saved via SET_GCODE_OFFSET: 1 (yes), 0 (no) (1).
 
@@ -415,6 +445,8 @@ Example: `SAVE_ZMOD_DATA LOAD_ZOFFSET=0`
 ---
 ##### DISABLE_PRIMING
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#disable-priming)
+
 Disable nozzle priming via extrusion: 0 (no), 1 (yes) (0).
 
 Example: `SAVE_ZMOD_DATA DISABLE_PRIMING=0`
@@ -427,6 +459,8 @@ Example: `SAVE_ZMOD_DATA DISABLE_PRIMING=0`
 
 ---
 ##### CLEAR
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#clear)
 
 Select nozzle purge algorithm (LINE_PURGE):
 - _CLEAR1 - Orca-style (may scratch bed with KAMP)
@@ -450,7 +484,11 @@ Example: `SAVE_ZMOD_DATA CLEAR=LINE_PURGE`
 
 ### Print end/cancel parameters [END_PRINT]:
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#print-end-cancel-parameters-end-print)
+
 ##### MIDI_END
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#midi-end)
 
 Play MIDI on print end (""), 0 to disable.
 
@@ -464,6 +502,8 @@ Example: `SAVE_ZMOD_DATA MIDI_END=Pain-Shut-your-mouth.mid`
 
 ---
 ##### CLOSE_DIALOGS
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#close-dialogs)
 
 Automatically close dialogs after print end/cancel: 0 (no), 1 (yes, slow), 2 (yes, fast) (0).
 *For fast closing, enable "Local Network Only" via the printer menu.*
@@ -479,6 +519,8 @@ Example: `SAVE_ZMOD_DATA CLOSE_DIALOGS=2`
 ---
 ##### STOP_MOTOR
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#stop-motor)
+
 Automatically disable motors 25 seconds after print end/cancel: 0 (no), 1 (yes) (1).
 
 Example: `SAVE_ZMOD_DATA STOP_MOTOR=1`
@@ -491,6 +533,8 @@ Example: `SAVE_ZMOD_DATA STOP_MOTOR=1`
 
 ---
 ##### AUTO_REBOOT
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#auto-reboot)
 
 Automatically reboot the printer after printing completes (0):
 - 0 - no reboot
@@ -509,7 +553,11 @@ Example: `SAVE_ZMOD_DATA AUTO_REBOOT=0`
 
 ### System-wide parameters:
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#system-wide-parameters)
+
 ##### MOTION_SENSOR
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#motion-sensor)
 
 Use a [filament motion sensor](https://aliexpress.ru/item/1005007480443587.html) instead of the filament presence sensor (0):
 - 0 - no
@@ -528,6 +576,8 @@ Example: `SAVE_ZMOD_DATA MOTION_SENSOR=1`
 ---
 
 ##### SILENT
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#silent)
 
 AD5X only
 
@@ -548,6 +598,8 @@ Example: `SAVE_ZMOD_DATA SILENT=0`
 
 ##### AUTOINSERT
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#autoinsert)
+
 AD5X Only
 
 Automatically Load Filament
@@ -565,6 +617,8 @@ Example: `SAVE_ZMOD_DATA AUTOINSERT=0`
 ---
 
 ##### USE_TRASH_ON_PRINT
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#use-trash-on-print)
 
 AD5X only
 
@@ -586,6 +640,8 @@ Example: `SAVE_ZMOD_DATA USE_TRASH_ON_PRINT=0`
 
 ##### REMOVE_FILAMENT
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#remove-filament)
+
 AD5X only
 
 Only when running without the native display
@@ -605,6 +661,8 @@ Example: `SAVE_ZMOD_DATA REMOVE_FILAMENT=1`
 ---
 
 ##### FIX_SCV
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#fix-scv)
 
 Fix incorrect SCV ([square_corner_velocity](https://www.klipper3d.org/Config_Reference.html#printer)) when rendering acceleration graphs and calculating input shapers.
 
@@ -637,6 +695,8 @@ This reduces cornering speeds and generally improves print quality with a slight
 
 ##### WIFI
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#wifi)
+
 On some firmware versions, Wi-Fi occasionally fails to start.
 
 To fix this, connect to a Wi-Fi network via the native screen.
@@ -657,6 +717,8 @@ Then disable Wi-Fi on the native screen.
 ---
 
 ##### FIX_E0011
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#fix-e0011)
 
 Common causes of E0011 error (Timer too close):
 - Host did not respond within the allotted time (0.025 sec)
@@ -725,6 +787,8 @@ Stock file `/opt/klipper/klippy/mcu.py` sets `TRSYNC_TIMEOUT = 0.025`. The patch
 ---
 ##### FIX_E0017
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#fix-e0017)
+
 Fix E0017 error. Changing this parameter will reboot the printer. 0-no, 1-yes (1):
 
 In the stock file `/opt/klipper/klippy/toolhead.py`, `LOOKAHEAD_FLUSH_TIME = 0.5`. Original Klipper uses `LOOKAHEAD_FLUSH_TIME = 0.250`. Our mod works best with `LOOKAHEAD_FLUSH_TIME = 0.150`.
@@ -762,6 +826,8 @@ Example: `SAVE_ZMOD_DATA FIX_E0017=1`
 ---
 ##### LED
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#led)
+
 LED brightness at startup (50).
 
 Example: `SAVE_ZMOD_DATA LED=50`
@@ -774,6 +840,8 @@ Example: `SAVE_ZMOD_DATA LED=50`
 
 ---
 ##### MIDI_ON
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#midi-on)
 
 Play MIDI at startup (""). Use `0` to disable.
 
@@ -788,6 +856,8 @@ Example: `SAVE_ZMOD_DATA MIDI_ON=Pain-Shut-your-mouth.mid`
 ---
 ##### NEW_SAVE_CONFIG
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#new-save-config)
+
 Use alternative SAVE_CONFIG (invokes `SAVE_CONFIG` without freezing the native screen). [NEW_SAVE_CONFIG](https://wiki.zmod.link/Main/#new_save_config) for PID calibration: 0-no, 1-yes (0).
 
 Example: `SAVE_ZMOD_DATA NEW_SAVE_CONFIG=0`
@@ -800,6 +870,8 @@ Example: `SAVE_ZMOD_DATA NEW_SAVE_CONFIG=0`
 
 ---
 ##### USE_SWAP
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#use-swap)
 
 Enable SWAP (1):
 - 0 - no (*Only for upgraded 256MB RAM*)
@@ -816,6 +888,8 @@ Example: `SAVE_ZMOD_DATA USE_SWAP=1`
 
 ---
 ##### CHINA_CLOUD
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#china-cloud)
 
 Enable Chinese cloud services: 0-no, 1-yes (1).
 
@@ -857,6 +931,8 @@ Instead, you can use:
 ---
 ##### NICE
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#nice)
+
 Set Klipper process priority: 1 (lowest) to 40 (highest) (20).
 
 Example: `SAVE_ZMOD_DATA NICE=20`
@@ -882,6 +958,8 @@ renice $NICE $(ps |grep klippy.py| grep -v grep| awk '{print $1}')
 ---
 ##### DISPLAY_OFF_TIMEOUT
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#display-off-timeout)
+
 Set the timeout (in seconds) to turn off the native screen when not in use. Default: 180.
 
 Note: The native screen needs at least 5 seconds to configure WiFi.
@@ -897,6 +975,8 @@ Example: `SAVE_ZMOD_DATA DISPLAY_OFF_TIMEOUT=120`
 ---
 ##### PRO_POWEROFF_TIMEOUT
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#pro-poweroff-timeout)
+
 Set the timeout (in minutes) for FF5M Pro to auto-power off. Default: 0 (disabled).
 
 Example: `SAVE_ZMOD_DATA PRO_POWEROFF_TIMEOUT=10`
@@ -910,6 +990,8 @@ Example: `SAVE_ZMOD_DATA PRO_POWEROFF_TIMEOUT=10`
 ---
 
 ##### SAVE_MOONRAKER
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#save-moonraker)
 
 - 0 - Load macro button layouts from ZMOD (default).
 - 1 - Allow saving macro button changes locally in Fluidd/Moonraker.
@@ -930,6 +1012,8 @@ Example: `SAVE_ZMOD_DATA SAVE_MOONRAKER=1`
 ---
 
 ##### SAVE_FILAMENT_SENSORS
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Global/#save-filament-sensors)
 
 - 0 - Do not save the state of filament sensors after a reboot; they will always be enabled (default)
 - 1 - Save the state of the sensors after a reboot. If you disable a sensor, it will also be disabled after a reboot.

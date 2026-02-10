@@ -1,5 +1,9 @@
 # FAQ
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#faq)
 ## Frequently Asked Questions
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#frequently-asked-questions)
 
 > [!Note]
 > Installed the mod.
@@ -35,6 +39,8 @@
 
 ## Configuration Storage
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#configuration-storage)
+
 Access the **mod_data** folder via Fluidd web interface:
 `Configuration` → `Configuration Files` → `mod_data`
 
@@ -58,6 +64,8 @@ Any function can be overridden in `mod_data/user.cfg` or `printer.cfg`
 ---
 
 ## Known Peculiarities:
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#known-peculiarities)
 - During actions like `M109` (extruder heating), `M190` (bed heating), PID calibration, or any gcode-pausing task, the stock screen freezes.
 - Restarting Klipper freezes the stock screen (use [NEW_SAVE_CONFIG](https://wiki.zmod.link/Main/#new_save_config) for restarts).
 - After canceling a print, press "OK" on the stock screen (use [CLOSE_DIALOGS](https://wiki.zmod.link/Main/#close_dialogs) or [FAST_CLOSE_DIALOGS](https://wiki.zmod.link/Main/#f
@@ -73,6 +81,8 @@ ast_close_dialogs)).
 ---
 
 ## Screenless Version Notes:
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#screenless-version-notes)
 - Remove all start gcode and use [START_PRINT](https://wiki.zmod.link/Main/#start_print) and [END_PRINT](https://wiki.zmod.link/Main/#end_print) macros.
 - Stock camera disabled; use the alternative via [CAMERA_ON](https://github.com/https://wiki.zmod.link/Zmod/#camera_on).
 - Manually set [Z_OFFSET] in [START_PRINT](https://wiki.zmod.link/Main/#start_print) or use [LOAD_ZOFFSET](https://wiki.zmod.link/Global/#load_zoffset) to load saved offsets.
@@ -93,6 +103,8 @@ ast_close_dialogs)).
 
 ### How is ZMOD different from KlipperMod/native firmware?
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#how-is-zmod-different-from-klippermod-native-firmware)
+
 Differences between KlipperMod and ZMOD:
 - KlipperMod uses pure Klipper with minimal Flashforge 5m (pro)-specific changes.
 - ZMOD uses the standard Klipper from the native firmware, as well as Klipper 13.
@@ -112,11 +124,15 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 **ZMOD is binary incompatible with KlipperMod.**
 
 #### What's in KlipperMod but not in ZMOD:
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#what-s-in-klippermod-but-not-in-zmod)
 *   [KlipperScreen](https://klipperscreen.readthedocs.io/en/latest/) - screen for the printer. In ZMOD, native screen or GuppyScreen is used instead of KlipperScreen
 *   [Moonraker-timelapse](https://github.com/mainsail-crew/moonraker-timelapse) - ZMOD uses Telegram bot and [plugin Timelapse](https://github.com/ghzserg/timelapse/)
 *   Network configuration via iwd/wpa_supplicant (in case of guppyscreen) - in ZMOD network configuration is done through the native screen, network startup is possible even without the native screen
 
 #### What's in ZMOD but not in KlipperMod:
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#what-s-in-zmod-but-not-in-klippermod)
 *   [AD5X](https://wiki.zmod.link/ru/AD5X/) support
 *   Support for [the following languages](https://wiki.zmod.link/Global/#lang): English, German, French, Italian, Spanish, Chinese, Japanese, Korean, Portugal, Russsian
 *   Native screen support
@@ -133,6 +149,8 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 *   Implemented [COLDPULL](https://wiki.zmod.link/Filament/#coldpull) (nozzle cleaning) without force. Implementation of [this algorithm](https://t.me/FF_5M_5M_Pro/2836/447172)
 
 #### What's in ZMOD but not in native firmware:
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#what-s-in-zmod-but-not-in-native-firmware)
 - Moonraker/Fluidd/Mainsail support
 - Klipper 13 support
 - Telegram bot support
@@ -148,6 +166,8 @@ ZMOD is NOT based on KlipperMod and is NOT its evolution. However, ZMOD uses som
 ---
 
 ### What is a MACRO? How to Run, Download, and Use It
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#what-is-a-macro-how-to-run-download-and-use-it)
 
 A macro is a small program written in Klipper/Gcode.
 
@@ -168,6 +188,8 @@ It can be called:
 
 ### I'm using the screen version. I send a file to print, but the screen shows temperature 0 0 and printing doesn't start.
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#i-m-using-the-screen-version-i-send-a-file-to-print-but-the-screen-shows-temperature-0-0-and-printing-doesn-t-start)
+
 Add these two lines at the very beginning of the start code:
 ```
 M190 S[bed_temperature_initial_layer_single]
@@ -186,6 +208,8 @@ Without these lines, the printer screen doesn't know the target temperatures for
 ---
 
 ### Do I need to change anything in the start code?
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#do-i-need-to-change-anything-in-the-start-code)
 
 If using the native screen, no changes are needed.
 
@@ -234,6 +258,8 @@ SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length]
 
 ### How does Z-Offset work?
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#how-does-z-offset-work)
+
 When using the screen, the mod doesn't interfere with z-offset. The z-offset saved on the screen is used.
 
 The offset for native and non-native screens is not the same, and each has its own unique behavior and is configured separately.
@@ -248,6 +274,8 @@ Z-offset can also be set via [START_PRINT](https://wiki.zmod.link/Main/#start_pr
 - Z_OFFSET - Set Z offset (0.0)
 
 ### What options are available for bed leveling?
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#what-options-are-available-for-bed-leveling)
 
 To enable auto-leveling for every print, enter once in Fluidd/Mainsail console:
 ```
@@ -266,6 +294,8 @@ To use another mesh, disable auto-leveling (`SAVE_ZMOD_DATA PRINT_LEVELING=0`):
 - Pre-level using [AUTO_FULL_BED_LEVEL](https://wiki.zmod.link/Calibrations/#auto_full_bed_level). E.g., `AUTO_FULL_BED_LEVEL EXTRUDER_TEMP=230 BED_TEMP=80 PROFILE=my_80_degree_mesh`
 
 #### Via global parameters
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#via-global-parameters)
 Use `PRINT_LEVELING` and `USE_KAMP` parameters. Enable with:
 ```
 SAVE_ZMOD_DATA PRINT_LEVELING=1
@@ -281,6 +311,8 @@ SAVE_ZMOD_DATA USE_KAMP=1
 ---
 
 #### By modifying the start code and START_PRINT macro
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#by-modifying-the-start-code-and-start-print-macro)
 Examples:
 
 > [!IMPORTANT]
@@ -304,6 +336,8 @@ Examples:
 ---
 
 #### Via macros and buttons in Fluidd
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#via-macros-and-buttons-in-fluidd)
 Use:
 - [AUTO_FULL_BED_LEVEL](https://wiki.zmod.link/Calibrations/#auto_full_bed_level) (Fluidd button `BED LEVELING`)
 - [KAMP](https://wiki.zmod.link/Calibrations/#kamp)
@@ -318,6 +352,8 @@ Use:
 ---
 
 ### Why are animal names periodically mentioned in the documentation?
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#why-are-animal-names-periodically-mentioned-in-the-documentation)
 
 Documentation is often unread, though 90% of questions are answered here. To verify if someone actually read it, animal names are hidden in the text. If directed here, read the docs and mention the animal related to your question:
 - [FAQ](https://wiki.zmod.link/FAQ/)
@@ -335,6 +371,8 @@ Documentation is often unread, though 90% of questions are answered here. To ver
 ---
 
 ### What's the difference between using the screen and without the native screen?
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#what-s-the-difference-between-using-the-screen-and-without-the-native-screen)
 
 The printer can operate in two modes:
 - With the native screen - in this case, almost all operating logic is controlled by the native screen, and many features cannot be changed.
@@ -361,6 +399,8 @@ Read [features of screenless operation](#screenless-version-notes).
 
 ### What is an alternative camera?
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#what-is-an-alternative-camera)
+
 The native camera, which is turned on from the screen, has a number of disadvantages.
 - High RAM consumption
 - Low image quality
@@ -375,6 +415,8 @@ The alternative camera, allows you to change the resolution, fps, allow multiple
 Read: [I installed a printer, and ZMOD hid my camera!](https://wiki.zmod.link/FAQ/#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-its-gone)
 
 #### Camera Setup
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#camera-setup)
 
 **Basic Parameters**
 
@@ -444,6 +486,8 @@ The program will show a list of available cameras.
 
 #### I installed the printer, but ZMOD hid my camera! In Orca-FF I could see it, but now it's gone!
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#i-installed-the-printer-but-zmod-hid-my-camera-in-orca-ff-i-could-see-it-but-now-it-s-gone)
+
 In Fluidd: `Settings` -> `Cameras`. Create a new camera with:
 - Stream URL: `http://your_IP:8080/?action=stream`
 - Snapshot URL: `http://your_IP:8080/?action=snapshot`
@@ -466,6 +510,8 @@ Assign a static IP to the printer on your router.
 ---
 
 #### I have 2 cameras / how to disable/turn the camera
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#i-have-2-cameras-how-to-disable-turn-the-camera)
 
 If you do not have a camera, or you are not satisfied with the settings of the automatic camera, then you need to open a file through Fluidd / Mainsal `mod_data/user.moonraker.conf`
 `Settings`
@@ -492,6 +538,8 @@ To turn the camera:
 ---
 
 ### Cannot Update MCU
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#cannot-update-mcu)
 
 After rebooting, the following error appears:
 ```
@@ -520,6 +568,8 @@ The difference between `REBOOT` and `FIRMWARE_RESTART` is that `REBOOT` restarts
 
 ### I Switched the Web Interface, and Now Nothing Works
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#i-switched-the-web-interface-and-now-nothing-works)
+
 If you switched the interface using the [WEB](https://wiki.zmod.link/System/#web) macro *выхухоль*:
 
 1. Press `Ctrl + F5` or `Ctrl + Shift + R` or `Option + Command + E`
@@ -537,6 +587,8 @@ If you switched the interface using the [WEB](https://wiki.zmod.link/System/#web
 ---
 
 ### I Access the Printer via Orca/Browser and See "Welcome to Moonraker"
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#i-access-the-printer-via-orca-browser-and-see-welcome-to-moonraker)
 
 ZMOD uses the following ports:
 - `7125` — Moonraker
@@ -556,6 +608,8 @@ To access the printer, enter its IP address **without specifying a port**. *кр
 ---
 
 ### What is Firmware Retraction?
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#what-is-firmware-retraction)
 
 In ZMOD, Fluidd/Mainsail has sliders to adjust firmware retraction speed and distance. These do not affect prints unless the G-code file is sliced with firmware retraction enabled.
 
@@ -601,6 +655,8 @@ Use `GET_RETRACTION` to view current settings.
 
 ### After installing ZMOD, my screen is dead and not responding to touches.
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#after-installing-zmod-my-screen-is-dead-and-not-responding-to-touches)
+
 - [Install the latest native firmware and ZMOD updates](https://wiki.zmod.link/Recomendations/#install-latest-native-firmware-and-zmod-updates)
 - Read [known peculiarities](#known-peculiarities) *bison*
 - You might have disabled the screen. Enable it with the [DISPLAY_ON](https://wiki.zmod.link/System/#display_on) macro
@@ -614,6 +670,8 @@ Use `GET_RETRACTION` to view current settings.
 ---
 
 ### I have installed the latest version, and the developer says you need to update.
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#i-have-installed-the-latest-version-and-the-developer-says-you-need-to-update)
 
 - Make sure you put the latest version from a flash drive
 
@@ -636,6 +694,8 @@ Settings-> Software updates-> Press Check for update
 
 ### I want to remove ZMOD - I have to recalib?
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#i-want-to-remove-zmod---i-have-to-recalib)
+
 No - all settings are saved
 
 <div align="center">
@@ -647,6 +707,8 @@ No - all settings are saved
 ---
 
 ### Entware in ZMOD: How to Use It
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#entware-in-zmod-how-to-use-it)
 
 **Warning! There is no Entware in [AD5X](https://wiki.zmod.link/ru/AD5X/)**
 
@@ -670,6 +732,8 @@ No - all settings are saved
 
 ### Known features
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#known-features)
+
 [Known features](https://github.com/ghzserg/zmod#known-peculiarities)
 
 <div align="center">
@@ -682,7 +746,11 @@ No - all settings are saved
 
 ### AD5X Specifics
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#ad5x-specifics)
+
 #### AD5X
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#ad5x)
 
 [AD5X](https://wiki.zmod.link/ru/AD5X/)
 
@@ -695,7 +763,11 @@ No - all settings are saved
 ---
 
 ### Help
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#help)
 ### How to Contact Support
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#how-to-contact-support)
 
 1. [Update ZMOD to the latest version and all plugins](https://wiki.zmod.link/Setup/#updating-the-mod).
 2. Translate the mod into Russian ```LANG LANG=ru``` or English ```LANG LANG=en```
@@ -717,6 +789,8 @@ No - all settings are saved
 ---
 
 ### How to change the boot logo
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#how-to-change-the-boot-logo)
 
 The logo is located in the folder ```mod_data/logo```.
 
@@ -744,6 +818,8 @@ Removing the mod will restore the original logo. If this doesn't happen on the A
 
 ### No trigger on probe after full movement
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#no-trigger-on-probe-after-full-movement)
+
 This error usually occurs if the z-axis isn't raised enough during measurement.
 
 This can be fixed programmatically as follows:
@@ -766,6 +842,8 @@ Hardware - all screws must be adjusted and the bed must not be warped.
 
 ### WeightValue
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#weightvalue)
+
 WeightValue is the value on the load cells in grams. It is displayed in degrees, as it is implemented through the temperature sensor interface. Therefore, Fluidd and Mainsail display degrees.
 
 What is this sensor for?
@@ -783,6 +861,8 @@ What is this sensor for?
 ---
 
 ### MCU Protocol error
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#mcu-protocol-error)
 
 Here are some errors that depend on the MCU:
 - MCU Protocol error
@@ -827,6 +907,8 @@ If all else fails and **Klipper isn't working**:
 ---
 
 ### Filament has run out or stopped
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#filament-has-run-out-or-stopped)
 
 Filament runout or jam detected
 
@@ -876,6 +958,8 @@ After repairs, test printing and filament lock/unlock behavior using the [IFS co
 
 ### Before each print, the printer measures the center of the bed.
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#before-each-print-the-printer-measures-the-center-of-the-bed)
+
 Before printing, the printer:
 - heats the bed and nozzle.
 - cleans the nozzle.
@@ -901,6 +985,8 @@ Solution:
 ---
 
 ### E0120
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#e0120)
 
 This is a Klipper error.
 

@@ -1,5 +1,7 @@
 # Support Development
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Sponsor/#support-development)
+
 [@zmod_help_bot](http://t.me/zmod_help_bot)
 
 Since people have been asking, I accept donations but please remember that I work on zMod for fun and not for the money. I will not accept donations to work on specific bugs or features.

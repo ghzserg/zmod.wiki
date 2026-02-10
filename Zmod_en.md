@@ -49,6 +49,8 @@ It can be called from:
 
 ### CAMERA_ON
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#camera-on)
+
 Enable alternative camera implementation.
 Parameters:
 - `WIDTH` — image width (default: `640`)
@@ -81,6 +83,8 @@ RAM usage for stock cameras:
 `Camera Off Waiting...` - this message is displayed if the camera stream is not yet available. The camera starts after Klipper launches, during the global settings information display.
 
 #### Camera Setup
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#camera-setup)
 
 **Basic Parameters**
 
@@ -149,6 +153,8 @@ The program will show a list of available cameras.
 ---
 ### CAMERA_OFF
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#camera-off)
+
 Disable alternative camera implementation.
 
 <div align="center">
@@ -160,6 +166,8 @@ Disable alternative camera implementation.
 ---
 ### CAMERA_RESTART
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#camera-restart)
+
 Restart the alternative camera implementation.
 
 <div align="center">
@@ -170,6 +178,8 @@ Restart the alternative camera implementation.
 
 ---
 ### REMOVE_ZMOD
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#remove-zmod)
 
 Uninstall Zmod.
 - `FULL`: `0` = keep `/opt/config/mod_data`, `1` = delete `/opt/config/mod_data` (default: `0`)
@@ -187,6 +197,8 @@ Warning! Disable all plugins yourself and switch to the native Klipper.
 
 ---
 ### SKIP_ZMOD
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#skip-zmod)
 
 Reboot into the original system without Zmod.
 Disables Zmod, Moonraker, and Fluidd configurations.
@@ -206,6 +218,8 @@ Remaining active:
 ---
 ### TAR_CONFIG
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#tar-config)
+
 Backup configuration files into an archive.
 Download the archive via: **Configuration → mod_data → config.tar.gz**
 
@@ -218,6 +232,8 @@ Download the archive via: **Configuration → mod_data → config.tar.gz**
 ---
 ### RESTORE_TAR_CONFIG
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#restore-tar-config)
+
 Restore configurations from the `config.tar.gz` archive.
 Upload the archive to: **Configuration → mod_data → config.tar.gz**
 
@@ -229,6 +245,8 @@ Upload the archive to: **Configuration → mod_data → config.tar.gz**
 
 ---
 ### ZFLASH
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#zflash)
 
 Update firmware via network using a USB drive.
 
@@ -245,6 +263,8 @@ Update firmware via network using a USB drive.
 ---
 
 ### STOP_ZMOD
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#stop-zmod)
 
 Unload guppy, moonraker, and fluidd/Mainsail from memory. The Telegram bot will also stop working.
 
@@ -270,6 +290,8 @@ If this line is added to the start code, GUPPY will be unloaded from memory afte
 
 ### START_ZMOD
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#start-zmod)
+
 Re-enable guppy, moonraker, and fluidd/Mainsail after STOP_ZMOD.
 
 Parameters:
@@ -292,6 +314,8 @@ If this line is added to the end code, GUPPY will be launched after the print fi
 
 ---
 ### ZSSH_ON
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#zssh-on)
 
 Enable SSH tunneling.
 Parameters:
@@ -328,6 +352,8 @@ SSH starts 3 minutes after Klipper boots and automatically restarts at the begin
 ---
 ### ZSSH_OFF
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#zssh-off)
+
 Disable SSH client.
 
 <div align="center">
@@ -338,6 +364,8 @@ Disable SSH client.
 
 ---
 ### ZSSH_RESTART
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#zssh-restart)
 
 Restart the SSH client.
 
@@ -350,6 +378,8 @@ Restart the SSH client.
 ---
 ### ZSSH_RELOAD
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#zssh-reload)
+
 Reload SSH client if not running.
 This macro is triggered at the start of prints (via `START_PRINT`).
 
@@ -361,6 +391,8 @@ This macro is triggered at the start of prints (via `START_PRINT`).
 
 ---
 ### ZRESTORE
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#zrestore)
 
 Resume printing after power loss or printer errors.
 
@@ -379,6 +411,8 @@ Resume printing after power loss or printer errors.
 
 ---
 ### ZLINK
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Zmod/#zlink)
 
 Connect to the cloud [zmod.link](https://zmod.link/link/)
 

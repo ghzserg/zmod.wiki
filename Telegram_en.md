@@ -53,7 +53,11 @@ If you only need notifications in Telegram, then [use the Notify plugin](https:/
 
 
 ## Telegram Bot
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#telegram-bot)
 ### Description
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#description)
 
 If you only need notifications in Telegram, then [use the Notify plugin](https://github.com/ghzserg/notify/)
 
@@ -89,6 +93,8 @@ Download the configuration file from the printer at `mod/telegram/`. [Sample-con
 
 ---
 ### Bot Registration
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#bot-registration)
 How to register your bot:
 1. Go to [@BotFather](https://t.me/BotFather)
 2. Send `/newbot`
@@ -104,7 +110,11 @@ How to register your bot:
 
 ---
 ### Server Deployment
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#server-deployment)
 #### One-Command Telegram Bot Installation on Debian
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#one-command-telegram-bot-installation-on-debian)
 
 If you only need notifications in Telegram, then [use the Notify plugin](https://github.com/ghzserg/notify/)
 
@@ -138,6 +148,8 @@ Add SSH keys manually.
 
 ---
 #### Step-by-Step Telegram Bot Installation
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#step-by-step-telegram-bot-installation)
 
 If you only need notifications in Telegram, then [use the Notify plugin](https://github.com/ghzserg/notify/)
 
@@ -188,6 +200,8 @@ usermod -a -G docker tbot
 
 ---
 #### Adding SSH Keys
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#adding-ssh-keys)
 1. Log in as the `tbot` user:
    ```bash
    su - tbot
@@ -208,6 +222,8 @@ usermod -a -G docker tbot
 
 ---
 #### Starting ZSSH on the Printer
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#starting-zssh-on-the-printer)
 After setup, run the [ZSSH_ON](https://wiki.zmod.link/Zmod/#zssh_on) macro on the printer with the required parameters.
 
 SSH will automatically restart 3 minutes after each reboot.
@@ -219,6 +235,8 @@ SSH will automatically restart 3 minutes after each reboot.
 </div>
 
 #### Spoolman
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#spoolman)
 
 Edit the [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml) file.
 
@@ -269,6 +287,8 @@ sync_rate: 5
 
 #### TimeZone
 
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#timezone)
+
 Edit the file [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml)
 
 Specify your time zone. The example file specifies ```TZ=Asia/Yekaterinburg```
@@ -282,6 +302,8 @@ Specify your time zone. The example file specifies ```TZ=Asia/Yekaterinburg```
 </div>
 
 #### Installation and Setup for Armbian (by noyhay)
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#installation-and-setup-for-armbian-by-noyhay)
 
 If you only need notifications in Telegram, then [use the Notify plugin](https://github.com/ghzserg/notify/)
 
@@ -342,6 +364,8 @@ sudo reboot
 ---
 
 #### Telegram Bot Installation On Kubernetes Via Helm (by aldiserg)
+
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Telegram/#telegram-bot-installation-on-kubernetes-via-helm-by-aldiserg)
 
 If you only need notifications in Telegram, then [use the Notify plugin](https://github.com/ghzserg/notify/)
 
