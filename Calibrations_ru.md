@@ -53,6 +53,8 @@
 
 ### BED_LEVEL_SCREWS_TUNE
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#bed-level-screws-tune)
+
 Калибровка винтов стола ([инструкция](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe))
 - EXTRUDER_TEMP - температура  экструдера (240)
 - BED_TEMP - температура  стола (80)
@@ -69,6 +71,8 @@
 
 ### LOAD_CELL_TARE
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#load-cell-tare)
+
 Cброс веса тензодатчиков. Вызывается при калибровке стола
 
 <div align="center">
@@ -80,6 +84,8 @@ Cброс веса тензодатчиков. Вызывается при ка�
 ---
 
 ### PID_TUNE_BED
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#pid-tune-bed)
 
 Калибровка PID стола
 - TEMPERATURE - температура стола (80)
@@ -100,6 +106,8 @@ PID_CALIBRATE HEATER=heater_bed TARGET={temperature}
 ---
 
 ### PID_TUNE_EXTRUDER
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#pid-tune-extruder)
 
 Калибровка PID экструдера
 
@@ -125,6 +133,8 @@ PID_CALIBRATE HEATER=extruder TARGET={temperature}
 
 ### ZSHAPER
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#zshaper)
+
 Калибровка шейперов. 
 
 Изображения шейперов лежат на вкладке "Конфигурация" -> mod_data
@@ -147,6 +157,8 @@ Csv файлы находятся там же.
 
 ### BELTS_SHAPER_CALIBRATION
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#belts-shaper-calibration)
+
 Выполнение специального теста полуоси для анализа и сравнения профилей частот отдельных ремней на принтерах CoreXY
 
 SPECTROGRAM - 0 - не строить спектрограмму, 1 - строить спектрограмму (1)
@@ -162,6 +174,8 @@ SPECTROGRAM - 0 - не строить спектрограмму, 1 - строи
 ---
 
 ### KAMP
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#kamp)
 
 Адаптивная калибровка стола с очисткой сопла
 - EXTRUDER_TEMP - температура  экструдера (240)
@@ -187,6 +201,8 @@ KAMP EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_
 ---
 
 ### AUTO_FULL_BED_LEVEL
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#auto-full-bed-level)
 
 Калибровка стола с очисткой сопла
 - EXTRUDER_TEMP - температура  экструдера (230)
@@ -215,6 +231,8 @@ M104 S[nozzle_temperature_initial_layer]
 ---
 
 ### LOAD_ZOFFSET_NATIVE
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Calibrations/#load-zoffset-native)
 
 Перенести настройки z-offset с родного экрана в режим без экрана
 

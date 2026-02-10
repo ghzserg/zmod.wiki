@@ -56,7 +56,11 @@ D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiser
 
 ## Telegram Bot
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#telegram-bot)
+
 ### Описание
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#описание)
 
 Если вам достаточно только уведомлений в Telegram - то [используйте плагин Notify](https://github.com/ghzserg/notify/blob/main/Readme_ru.md)
 
@@ -95,6 +99,8 @@ D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiser
 
 ### Регистрация бота
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#регистрация-бота)
+
 Как зарегистрировать свой бот
 1. Идете к [@BotFather](https://t.me/BotFather)
 2. `/newbot`
@@ -112,7 +118,11 @@ D0%BC-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-helm-%D0%B2-kubernetes-%D0%BE%D1%82-aldiser
 
 ### Развертывание сервера
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#развертывание-сервера)
+
 #### Установка телеграмм бота одной командой на Debian
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#установка-телеграмм-бота-одной-командой-на-debian)
 
 Если вам достаточно только уведомлений в Telegram - то [используйте плагин Notify](https://github.com/ghzserg/notify/blob/main/Readme_ru.md)
 
@@ -147,6 +157,8 @@ apt update && apt install wget -y
 ---
 
 #### Установка телеграмм бота по шагам
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#установка-телеграмм-бота-по-шагам)
 
 Если вам достаточно только уведомлений в Telegram - то [используйте плагин Notify](https://github.com/ghzserg/notify/blob/main/Readme_ru.md)
 
@@ -199,6 +211,8 @@ usermod -a -G docker tbot
 ---
 
 #### Добавление ssh ключей
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#добавление-ssh-ключей)
 1. Заходим под пользователем `tbot`
    ```bash
    su - tbot
@@ -221,6 +235,8 @@ usermod -a -G docker tbot
 ---
 
 #### Запуск ZSSH на принтере
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#запуск-zssh-на-принтере)
 После этого запускаете на принтере [ZSSH_ON](https://wiki.zmod.link/ru/Zmod/#zssh_on) c необходимыми параметрами.
 
 После  каждой перезагрузки ssh, будет запускаться автоматически через 3 минуты.
@@ -232,6 +248,8 @@ usermod -a -G docker tbot
 </div>
 
 #### TimeZone
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#timezone)
 
 Отредактируйте файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml)
 
@@ -246,6 +264,8 @@ usermod -a -G docker tbot
 </div>
 
 #### Spoolman
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#spoolman)
 
 Отредактируйте файл [docker-compose.yml](https://github.com/ghzserg/zmod_ff5m/blob/1.6/telegram/docker-compose.yml)
 
@@ -295,6 +315,8 @@ sync_rate: 5
 ---
 
 #### Установка и настройка для armbian (от noyhay)
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#установка-и-настройка-для-armbian-от-noyhay)
 
 Если вам достаточно только уведомлений в Telegram - то [используйте плагин Notify](https://github.com/ghzserg/notify/blob/main/Readme_ru.md)
 
@@ -355,6 +377,8 @@ cat >.ssh/authorized_keys
 
 #### Установка бота телеграмм через helm в kubernetes (от aldiserg)
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#установка-бота-телеграмм-через-helm-в-kubernetes-от-aldiserg)
+
 Если вам достаточно только уведомлений в Telegram - то [используйте плагин Notify](https://github.com/ghzserg/notify/blob/main/Readme_ru.md)
 
 Скачиваем helm и устанавливаем на компьютер [https://helm.sh/docs/intro/install/](https://helm.sh/docs/intro/install/)
@@ -399,6 +423,8 @@ helm upgrade --install zmod_ff5m_tg_bot ./ -n default -f values.yaml
 
 #### Решение проблемы с подключением принтера к серверу через SSH
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#решение-проблемы-с-подключением-принтера-к-серверу-через-ssh)
+
 После переустановки ОС на сервере меняются **SSH host-ключи**, и принтер отказывается подключаться с ошибкой:
 ```
 ssh-ed25519 host key mismatch ...
@@ -406,7 +432,11 @@ ssh-ed25519 host key mismatch ...
 
 ##### Решение
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#решение)
+
 ###### 1. Очистка сохранённых ключей на принтере
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#1-очистка-сохранённых-ключей-на-принтере)
 
 Подключитесь к принтеру по SSH:
 
@@ -432,6 +462,8 @@ rm -f know*
 
 ###### 2. Пересоздание пары SSH-ключей на принтере (при необходимости)
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#2-пересоздание-пары-ssh-ключей-на-принтере-при-необходимости)
+
 Если требуется сгенерировать новую пару ключей, нужно удалить старые файлы:
 
 ``` bash
@@ -450,6 +482,8 @@ rm -f ssh.pub.txt ssh.key
 ------------------------------------------------------------------------
 
 ###### 3. Проверка подключения
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Telegram/#3-проверка-подключения)
 
 После очистки ключей на принтере и обновления `authorized_keys` на
 сервере --- запустите ZSSH макрос на принтере.

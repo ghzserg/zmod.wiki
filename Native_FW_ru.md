@@ -1,8 +1,12 @@
 # Родная прошивка
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#родная-прошивка)
+
 [Здесь находится родная прошивка для принтеров AD5M, AD5MPro, AD5X](https://github.com/ghzserg/FF/releases/R)
 
 ## Как установить родную прошивку
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#как-установить-родную-прошивку)
 1. Сбросить принтер до настроек по умолчанию
 2. Отформатировать USB Flash в FAT/FAT16/FAT32
 3. Поместить файл в корневую папку USB Flash
@@ -11,6 +15,8 @@
 6. Включить принтер
 
 ## AD5X родная прошивка
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#ad5x-родная-прошивка)
 - [1.0.2](https://github.com/ghzserg/FF/releases/download/R/AD5X-1.0.2-1.0.2-20250120-Factory.tgz)
 - [1.0.7](https://github.com/ghzserg/FF/releases/download/R/AD5X-1.0.7-1.0.3-20250408-Factory.tgz)
 - [1.0.8](https://github.com/ghzserg/FF/releases/download/R/AD5X-1.0.8-1.0.5-20250418-Factory.tgz)
@@ -22,6 +28,8 @@
 - [3.0.3](https://github.com/ghzserg/FF/releases/download/R/AD5X-3.0.3-1.1.1-3.0.7-20260119.tgz)
 
 ## AD5M родная прошивка
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#ad5m-родная-прошивка)
 - [3.1.3](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-3.1.3-2.2.3-20250107-Factory.tgz)
 - [3.1.9](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-3.1.9-2.2.3-20250807-Factory.tgz)
 - [3.2.3](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-3.2.3-2.2.3-20251016-Factory.tgz)
@@ -32,6 +40,8 @@
 
 
 ## AD5MPro родная прошивка
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#ad5mpro-родная-прошивка)
 - [3.1.3](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-3.1.3-2.2.3-20250107-Factory.tgz)
 - [3.2.3](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-3.2.3-2.2.3-20251017-Factory.tgz)
 - [3.2.4](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-3.2.4-2.2.3-20251114-Factory.tgz)
@@ -41,6 +51,8 @@
 
 ## Установка полной прошивки на AD5X
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#установка-полной-прошивки-на-ad5x)
+
 Установка занимает много времени до часа.
 
 Загрузите на флешку 
@@ -49,6 +61,8 @@
 - После обновления, если вам надо перешить MCU установите [AD5X](https://github.com/ghzserg/FF/releases/download/R/AD5X-1.1.7-1.1.0-3.0.6-20250912-Factory.tgz)
 
 ## Установка полной прошивки на FF5M
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#установка-полной-прошивки-на-ff5m)
 
 Установка занимает много времени до часа.
 
@@ -60,17 +74,23 @@
 
 ## AD5X-ENABLE-zmod.tgz
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#ad5x-enable-zmod-tgz)
+
 Включение zmod на AD5X после  обновления родной прошивки, позволяет активировать мод без полной его переустановки
 
 [AD5X-ENABLE-zmod.tgz](https://github.com/ghzserg/FF/releases/download/R/AD5X-ENABLE-zmod.tgz)
 
 ## Установка XY
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#установка-xy)
+
 Для тех у кого поехала крыша сместился "дом" (парковка к какашкоприемнику). Извлечь содержимое архива в корень флешки, вставить флешку и перезагрузить принтер. Загрузится калибровка. Сначала нажать Reset. Потом выставить кнопками управления на экране правильную позицию головы. Зафиксировать это дело кнопкой Set. Перезагрузить принтер без флешки. Архив от официальной поддержки flashforge.
 
 [Set.XY.Offset.zip](https://github.com/ghzserg/FF/releases/download/R/Set.XY.Offset.zip)
 
 ## Root
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#root)
 
 - Логин: root
 - Пароль: root
@@ -80,6 +100,8 @@
 - [AD5X-root](https://github.com/ghzserg/FF/releases/download/R/AD5X-root.tgz)
 
 ## E0011 на родной прошивке
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#e0011-на-родной-прошивке)
 
 [fix_e0011](https://wiki.zmod.link/ru/Global/#fix_e0011)
 
@@ -93,6 +115,8 @@ Fix E0011 Off
 
 ## E0017 на родной прошивке
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#e0017-на-родной-прошивке)
+
 [fix_e0017](https://wiki.zmod.link/ru/Global/#fix_e0017)
 
 
@@ -101,13 +125,19 @@ Fix E0011 Off
 
 ## Перевод 5M в 5MPro
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#перевод-5m-в-5mpro)
+
 [Adventurer5M-3.1.3-2.2.3-20250107-Factory-5M2PRO.tgz](https://github.com/ghzserg/FF/releases/download/R/Adventurer5M-3.1.3-2.2.3-20250107-Factory-5M2PRO.tgz)
 
 ## Перевод 5MPro в 5M
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#перевод-5mpro-в-5m)
+
 [Adventurer5MPro-3.1.3-2.2.3-20250107-Factory-PRO25M.tgz](https://github.com/ghzserg/FF/releases/download/R/Adventurer5MPro-3.1.3-2.2.3-20250107-Factory-PRO25M.tgz)
 
 ## 5X IFS
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#5x-ifs)
 Архив IFS прошивки
 
 - [3.0.6](https://github.com/ghzserg/FF/releases/download/R/ifc_3.0.6.zip)
@@ -116,6 +146,8 @@ Fix E0011 Off
 
 ## 5X G-code
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#5x-g-code)
+
 - [3DBenchy_PLA.3mf](https://github.com/ghzserg/FF/releases/download/R/3DBenchy_PLA.3mf)
 - [FlashForge-TestModel-01.3mf](https://github.com/ghzserg/FF/releases/download/R/FlashForge-TestModel-01.3mf)
 - [OrcaPlug_PLA.3mf](https://github.com/ghzserg/FF/releases/download/R/OrcaPlug_PLA.3mf)
@@ -123,6 +155,8 @@ Fix E0011 Off
 - [FISH_PLA.3mf](https://github.com/ghzserg/FF/releases/download/R/FISH_PLA.3mf)
 
 ## MD5
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Native/#md5)
 
 - [addMD5.bat](https://github.com/ghzserg/FF/releases/download/R/addMD5.bat)
 - [addMD5.sh](https://github.com/ghzserg/FF/releases/download/R/addMD5.sh)

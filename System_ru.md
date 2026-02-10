@@ -46,6 +46,8 @@
 
 ### DISPLAY_ON
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#display-on)
+
 Включить стандартный экран и перезагрузить принтер.
 
 <div align="center">
@@ -57,6 +59,8 @@
 ---
 
 ### DISPLAY_OFF
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#display-off)
 
 - GUPPY: 0 - не включать GuppyScreen, 1 - включить GuppyScreen (1)
 
@@ -91,6 +95,8 @@ GuppyScreen - альтернативная реализация экрана:
 
 ### MEM
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#mem)
+
 Посмотреть расход памяти
 
 <div align="center">
@@ -102,6 +108,8 @@ GuppyScreen - альтернативная реализация экрана:
 ---
 
 ### TEST_EMMC
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#test-emmc)
 
 Записывает SIZE Мб на EMMC и пишет скорость чтения записи.
 
@@ -129,6 +137,8 @@ chmod +x zfs.sh
 
 ### CLEAR_EMMC
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#clear-emmc)
+
 Очищает EMMC.
 
 - LOG - очищать log фалы, 1 - да, 0 - нет (1)
@@ -144,6 +154,8 @@ chmod +x zfs.sh
 
 ### DATE_GET
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#date-get)
+
 Посмотреть текущее время
 
 <div align="center">
@@ -155,6 +167,8 @@ chmod +x zfs.sh
 ---
 
 ### DATE_SET
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#date-set)
 
 Установить дату и время в формате 2024.01.01-00:00:00
 - DT - дата 2024.01.01-00:00:00
@@ -168,6 +182,8 @@ chmod +x zfs.sh
 ---
 
 ### WEB
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#web)
 
 Сменить веб интерфейс fluidd/mainsail
 
@@ -193,6 +209,8 @@ chmod +x zfs.sh
 
 ### SET_TIMEZONE
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#set-timezone)
+
 Смена часового пояса
 - ZONE - часовая зона (Asia/Yekaterinburg)
 
@@ -205,6 +223,8 @@ chmod +x zfs.sh
 ---
 
 ### CHECK_MD5
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#check-md5)
 
 Igor Polunovskiy
 
@@ -272,6 +292,8 @@ Igor Polunovskiy
 
 ### UPDATE_MCU
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#update-mcu)
+
 Обновить MCU в принтере.
 
 Меняет прошивку MCU с родной версии Klipper (11 для FF5M/FF5MPRO, 12 для AD5X) на Klipper 13 и обратно
@@ -302,6 +324,8 @@ Klipper 13 (по умолчанию отключен).
 
 ### RESET_PASSWD
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#reset-passwd)
+
 Сбросить пароль пользователя root на root
 
 <div align="center">
@@ -313,6 +337,8 @@ Klipper 13 (по умолчанию отключен).
 ---
 
 ### CHECK_SYSTEM
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#check-system)
 
 Проверить операционную систему принтера на предмет повреждений файлов.
 
@@ -341,6 +367,8 @@ Klipper 13 (по умолчанию отключен).
 ---
 
 ### SCREEN
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/System/#screen)
 
 Получить снимок экрана принтера
 

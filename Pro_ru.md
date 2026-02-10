@@ -32,6 +32,8 @@
 
 ### AIR_CIRCULATION_INTERNAL
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Pro/#air-circulation-internal)
+
 Включить внутреннюю циркуляцию
 
 <div align="center">
@@ -44,6 +46,8 @@
 
 ### AIR_CIRCULATION_EXTERNAL
 
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Pro/#air-circulation-external)
+
 Включить внешнюю циркуляцию
 
 <div align="center">
@@ -55,6 +59,8 @@
 ---
 
 ### AIR_CIRCULATION_STOP
+
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Pro/#air-circulation-stop)
 
 Выключить циркуляцию
 
