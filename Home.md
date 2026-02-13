@@ -1,5 +1,6 @@
 [Русская версия](https://github.com/ghzserg/zmod/wiki/Home_ru)
 
+- [https://zmod.link/](https://zmod.link/)
 - [https://ghzserg.github.io/](https://ghzserg.github.io/)
 - [@zmod_help_bot](http://t.me/zmod_help_bot)
 
