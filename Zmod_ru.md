@@ -182,7 +182,7 @@ CAMERA_ON VIDEO=video99
 
 Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Zmod/#remove-zmod)
 
-Удалить zMod.
+Удалить Z-Mod.
 
 - FULL: 0 - оставить папку `/opt/config/mod_data`, 1 - удалить папку `/opt/config/mod_data` (0)
 
@@ -204,7 +204,7 @@ CAMERA_ON VIDEO=video99
 
 Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Zmod/#skip-zmod)
 
-Перезагрузка в оригинальную систему. Без запуска zMod.
+Перезагрузка в оригинальную систему. Без запуска Z-Mod.
 
 Отключаются файлы конфигурации ZMOD, Moonraker, Fluidd.
 

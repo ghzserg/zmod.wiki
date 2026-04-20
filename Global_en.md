@@ -706,7 +706,7 @@ Execute `SAVE_ZMOD_DATA WIFI=1`
 Then disable Wi-Fi on the native screen.
 
 - 0 — use Wi-Fi from the native screen
-- 1 — use Wi-Fi through zMod
+- 1 — use Wi-Fi through Z-Mod
 
 <div align="center">
 

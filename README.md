@@ -140,7 +140,7 @@ These features are ported to the stock firmware:
 ## Plugins
 
 This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#plugins)
-zMod support [Plugins](https://wiki.zmod.link/Plugin/)
+Z-Mod support [Plugins](https://wiki.zmod.link/Plugin/)
 
 ## Version History
 
@@ -188,7 +188,7 @@ This documentation is outdated. [The latest version is available here](https://w
 
 This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#support-development)
 
-Since people have been asking, I accept donations but please remember that I work on zMod for fun and not for the money. I will not accept donations to work on specific bugs or features.
+Since people have been asking, I accept donations but please remember that I work on Z-Mod for fun and not for the money. I will not accept donations to work on specific bugs or features.
 
 [Sponsor](https://wiki.zmod.link/Sponsor/)
 

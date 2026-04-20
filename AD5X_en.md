@@ -342,7 +342,7 @@ Because of this:
 - Printer head may hit the wall.
 
 To fix this, you need to:
-1. Update zMod.
+1. Update Z-Mod.
 2. Open the file `/rw/Adventurer5M.json`.
 3. Find these lines:
 ```json

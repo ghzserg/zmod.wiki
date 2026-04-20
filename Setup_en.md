@@ -811,7 +811,7 @@ This documentation is outdated. [The latest version is available here](https://w
 3. Enable Chinese cloud services (if you wish to update via the stock touchscreen):
    ```SAVE_ZMOD_DATA CHINA_CLOUD=1```
 
-**For [AD5X](https://wiki.zmod.link/ru/AD5X/), [zMod activation](https://wiki.zmod.link/Native_FW/) is required via `AD5X-ENABLE-zmod.tgz` from a USB drive—after updating the stock firmware.**
+**For [AD5X](https://wiki.zmod.link/ru/AD5X/), [Z-Mod activation](https://wiki.zmod.link/Native_FW/) is required via `AD5X-ENABLE-zmod.tgz` from a USB drive—after updating the stock firmware.**
 
 <div align="center">
 
