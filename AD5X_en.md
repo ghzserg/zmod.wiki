@@ -46,7 +46,7 @@ Differences from AD5M:
 
 This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/AD5X/#2-how-to-prepare-a-file-in-orca)
 
-[Send Files via "Octo/Klipper" for Printing](https://wiki.zmod.link/Recomendations/#send-files-via-octoklipper-for-printing)
+[Send Files via "Octo/Klipper" for Printing](https://wiki.zmod.link/Recommendations/#send-files-via-octoklipper-for-printing)
 
 **You must remove unused spools from the list in Orca.**
 

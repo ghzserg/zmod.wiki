@@ -8,7 +8,7 @@
 * [Initial Printer Calibration](https://wiki.zmod.link/Setup/)
 
 * [FAQ](https://wiki.zmod.link/FAQ/)
-* [Recommendations](https://wiki.zmod.link/Recomendations/)
+* [Recommendations](https://wiki.zmod.link/Recommendations/)
 
 * [Plugins](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_en.md)
 

@@ -895,7 +895,7 @@ Enable Chinese cloud services: 0-no, 1-yes (1).
 
 Example: `SAVE_ZMOD_DATA CHINA_CLOUD=0`
 
-[Disable Chinese clouds](https://wiki.zmod.link/Recomendations/#disable-chinese-cloud-services)
+[Disable Chinese clouds](https://wiki.zmod.link/Recommendations/#disable-chinese-cloud-services)
 
 Even if all cloud options are disabled via the screen, the printer still attempts to send photos, videos, and telemetry to Chinese servers.
 

@@ -120,7 +120,7 @@ This documentation is outdated. [The latest version is available here](https://w
 
     <img width="864" height="87" alt="image" src="https://github.com/user-attachments/assets/ca96c67f-cc58-4655-8fdf-9554d1a489a3" />
 
-18. [Send Files via "Octo/Klipper" for Printing](https://wiki.zmod.link/Recomendations/#send-files-via-octoklipper-for-printing)
+18. [Send Files via "Octo/Klipper" for Printing](https://wiki.zmod.link/Recommendations/#send-files-via-octoklipper-for-printing)
 
     You **need to switch to the Octo/Klipper protocol**:
     - Protocol: `Octo/Klipper`
@@ -150,10 +150,10 @@ This documentation is outdated. [The latest version is available here](https://w
     ```SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}``` 
     
     <img width="449" height="153" alt="image" src="https://github.com/user-attachments/assets/705fb49e-2c6b-451b-9b99-9d8d1f0e80f8" />
-20. [Enable MD5 verification](https://wiki.zmod.link/Recomendations/#enable-md5-checksum-control)
+20. [Enable MD5 verification](https://wiki.zmod.link/Recommendations/#enable-md5-checksum-control)
 
     <img width="307" height="131" alt="image" src="https://github.com/user-attachments/assets/c90c096e-ff42-4479-b094-9d57261e7f36" />
-21. [Read the recommendations](https://wiki.zmod.link/Recomendations/)
+21. [Read the recommendations](https://wiki.zmod.link/Recommendations/)
 22. [Read the FAQ](https://wiki.zmod.link/FAQ/)
 
 ### AD5X Warning

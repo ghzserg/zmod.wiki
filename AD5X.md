@@ -45,7 +45,7 @@
 
 Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/AD5X/#2-как-подготовить-файл-в-orca-ad5x)
 
-[Отправляйте файлы на печать через "Octo/Klipper".](https://wiki.zmod.link/ru/Recomendations/#отправляйте-файлы-на--печать-через-octoklipper)
+[Отправляйте файлы на печать через "Octo/Klipper".](https://wiki.zmod.link/ru/Recommendations/#отправляйте-файлы-на--печать-через-octoklipper)
 
 
 **Нужно удалить неиспользуемые катушки из списка в Orca.**

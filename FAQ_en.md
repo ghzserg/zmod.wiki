@@ -357,7 +357,7 @@ This documentation is outdated. [The latest version is available here](https://w
 
 Documentation is often unread, though 90% of questions are answered here. To verify if someone actually read it, animal names are hidden in the text. If directed here, read the docs and mention the animal related to your question:
 - [FAQ](https://wiki.zmod.link/FAQ/)
-- [Recommendations](https://wiki.zmod.link/Recomendations/)
+- [Recommendations](https://wiki.zmod.link/Recommendations/)
 - [Setup/Update/Uninstall](https://wiki.zmod.link/Setup/)
 - [Macros](https://wiki.zmod.link/Macros/)
 - [Known Issues](#known-peculiarities)
@@ -597,7 +597,7 @@ ZMOD uses the following ports:
 
 To access the printer, enter its IP address **without specifying a port**. *кролик*
 
-[How to configure in Orca](https://wiki.zmod.link/Recomendations/#send-files-via-octoklipper-for-printing)
+[How to configure in Orca](https://wiki.zmod.link/Recommendations/#send-files-via-octoklipper-for-printing)
 
 <div align="center">
 
@@ -657,7 +657,7 @@ Use `GET_RETRACTION` to view current settings.
 
 This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/FAQ/#after-installing-zmod-my-screen-is-dead-and-not-responding-to-touches)
 
-- [Install the latest native firmware and ZMOD updates](https://wiki.zmod.link/Recomendations/#install-latest-native-firmware-and-zmod-updates)
+- [Install the latest native firmware and ZMOD updates](https://wiki.zmod.link/Recommendations/#install-latest-native-firmware-and-zmod-updates)
 - Read [known peculiarities](#known-peculiarities) *bison*
 - You might have disabled the screen. Enable it with the [DISPLAY_ON](https://wiki.zmod.link/System/#display_on) macro
 

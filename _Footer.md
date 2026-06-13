@@ -3,7 +3,7 @@
 - [Главная страница](https://github.com/ghzserg/zmod) | [Home Page](https://github.com/ghzserg/zmod/blob/main/README.en.md)
 - [История версий](https://wiki.zmod.link/ru/Changelog/) | [Version History](https://wiki.zmod.link/Changelog/)
 - [Часто задаваемые вопросы](https://wiki.zmod.link/ru/FAQ/) | [Frequently Asked Questions](https://wiki.zmod.link/FAQ/)
-- [Рекомендации по повышению стабильности работы принтера](https://wiki.zmod.link/ru/Recomendations/) | [Recommendations for Improving Printer Stability](https://wiki.zmod.link/Recomendations/)
+- [Рекомендации по повышению стабильности работы принтера](https://wiki.zmod.link/ru/Recommendations/) | [Recommendations for Improving Printer Stability](https://wiki.zmod.link/Recommendations/)
 - [Список Макросов](https://wiki.zmod.link/ru/Macros/) | [List of Macros](https://wiki.zmod.link/Macros/)
 - [Установка/Калибровка](https://wiki.zmod.link/ru/Setup/) | [Installation/Calibrations](https://wiki.zmod.link/Setup/)
 - [AD5X](https://wiki.zmod.link/ru/AD5X/) | [AD5X](https://wiki.zmod.link/AD5X/)

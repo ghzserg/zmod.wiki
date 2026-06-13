@@ -1,9 +1,9 @@
 # Recommendations
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#recommendations)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#recommendations)
 ## Recommendations to Improve Printer Stability
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#recommendations-to-improve-printer-stability)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#recommendations-to-improve-printer-stability)
 
 These recommendations apply to both stock firmware and ZMOD.
 
@@ -22,7 +22,7 @@ These recommendations apply to both stock firmware and ZMOD.
 
 ### Enable Object Exclusion
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#enable-object-exclusion)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#enable-object-exclusion)
 
 Enable object exclusion in Orca:
 - `Process Profile` -> `Other` -> `Custom G-code` -> Check `Exclude objects`
@@ -40,7 +40,7 @@ Enable object exclusion in Orca:
 
 ### Install the Latest Stock Firmware and ZMOD Updates
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#install-the-latest-stock-firmware-and-zmod-updates)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#install-the-latest-stock-firmware-and-zmod-updates)
 
 Only the latest version of ZMOD is actively supported.
 
@@ -48,7 +48,7 @@ The developer lacks resources to maintain older versions, so [install the latest
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -56,7 +56,7 @@ The developer lacks resources to maintain older versions, so [install the latest
 
 ### Replace Spiral/Auto Z-Hop
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#replace-spiral-auto-z-hop)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#replace-spiral-auto-z-hop)
 
 The printer does not support this feature.
 
@@ -65,7 +65,7 @@ The printer does not support this feature.
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -73,7 +73,7 @@ The printer does not support this feature.
 
 ### Disable "Arc Move" Approximation
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#disable-arc-move-approximation)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#disable-arc-move-approximation)
 
 While the printer supports arc moves, they reduce print quality and may cause errors.
 
@@ -82,7 +82,7 @@ While the printer supports arc moves, they reduce print quality and may cause er
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -90,7 +90,7 @@ While the printer supports arc moves, they reduce print quality and may cause er
 
 ### Disable the Built-in Camera on the Printer Screen
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#disable-the-built-in-camera-on-the-printer-screen)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#disable-the-built-in-camera-on-the-printer-screen)
 
 The built-in camera consumes excessive memory and offers poor image quality. Use an alternative camera instead.
 
@@ -104,7 +104,7 @@ Then, run the [CAMERA_ON](https://wiki.zmod.link/Zmod/#camera_on) macro.
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -112,11 +112,11 @@ Then, run the [CAMERA_ON](https://wiki.zmod.link/Zmod/#camera_on) macro.
 
 ### Disable Chinese Cloud Services
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#disable-chinese-cloud-services)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#disable-chinese-cloud-services)
 
 ### Lan mode error
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#lan-mode-error)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#lan-mode-error)
 
 These services are unstable and may disconnect intermittently. Reconnection attempts can overload the printer with queued requests, causing errors.
 
@@ -134,7 +134,7 @@ Instead, you can use:
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -142,7 +142,7 @@ Instead, you can use:
 
 ### Enable [MD5] Checksum Control
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#enable-md5-checksum-control)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#enable-md5-checksum-control)
 
 Igor Polunovskiy
 
@@ -175,7 +175,7 @@ Here are the options for adding:
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -183,7 +183,7 @@ Here are the options for adding:
 
 ### Send Files via "Octo/Klipper" for Printing
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#send-files-via-octo-klipper-for-printing)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#send-files-via-octo-klipper-for-printing)
 
 The native FF protocol occasionally transfers corrupted files and lacks metadata support for the Telegram bot.
 
@@ -202,7 +202,7 @@ Note that the native screen will no longer display thumbnails.
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -210,7 +210,7 @@ Note that the native screen will no longer display thumbnails.
 
 ### Enable Fix for E0017 Error
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#enable-fix-for-e0017-error)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#enable-fix-for-e0017-error)
 
 [E0017 Fix](https://wiki.zmod.link/Global/#fix_e0017)
 
@@ -218,7 +218,7 @@ Enabled by default.
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -226,7 +226,7 @@ Enabled by default.
 
 ### Enable Fix for E0011 Error
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#enable-fix-for-e0011-error)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#enable-fix-for-e0011-error)
 
 Resolves `E0011` and `Communication timeout during homing` errors.
 
@@ -236,7 +236,7 @@ Resolves `E0011` and `Communication timeout during homing` errors.
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -244,7 +244,7 @@ Resolves `E0011` and `Communication timeout during homing` errors.
 
 ### Verify Stock OS File Integrity
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#verify-stock-os-file-integrity)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#verify-stock-os-file-integrity)
 
 Improper printer shutdowns can corrupt the filesystem, leading to minor or major bugs.
 
@@ -252,7 +252,7 @@ The [CHECK_SYSTEM](https://wiki.zmod.link/System/#check_system) macro checks fil
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -260,7 +260,7 @@ The [CHECK_SYSTEM](https://wiki.zmod.link/System/#check_system) macro checks fil
 
 ### Enable Nozzle Collision Detection
 
-This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recomendations/#enable-nozzle-collision-detection)
+This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Recommendations/#enable-nozzle-collision-detection)
 
 Disabled by default. Enable using the [NOZZLE_CONTROL](https://wiki.zmod.link/Global/#nozzle_control) macro:
 
@@ -272,7 +272,7 @@ This halts Klipper if the nozzle scratches the bed or a part detaches. **Highly 
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 

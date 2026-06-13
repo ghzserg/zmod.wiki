@@ -72,6 +72,6 @@ Disable air circulation.
 
 [![Back](https://github.com/ghzserg/zmod/wiki/images/Back.svg)](https://wiki.zmod.link/Telegram/)
 [![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#pro)
-[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://wiki.zmod.link/Recomendations/)
+[![Forward](https://github.com/ghzserg/zmod/wiki/images/Forward.svg)](https://wiki.zmod.link/Recommendations/)
 
 </div>

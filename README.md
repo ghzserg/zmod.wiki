@@ -157,7 +157,7 @@ This documentation is outdated. [The latest version is available here](https://w
 
 This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/README/#printer-stability-recommendations)
 
-[Read if encountering issues](https://wiki.zmod.link/Recomendations/)
+[Read if encountering issues](https://wiki.zmod.link/Recommendations/)
 
 ## Macro List
 

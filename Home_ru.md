@@ -6,7 +6,7 @@
 * [Первоначальная калибровка принтера](https://wiki.zmod.link/ru/Setup/)
 
 * [FAQ](https://wiki.zmod.link/ru/FAQ/)
-* [Рекомендации](https://wiki.zmod.link/ru/Recomendations/)
+* [Рекомендации](https://wiki.zmod.link/ru/Recommendations/)
 
 * [Плагины](https://github.com/ghzserg/g28_tenz/blob/main/Plugin_ru.md)
 

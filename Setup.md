@@ -118,7 +118,7 @@
     Или введите в консоли ```ENABLE_PLUGIN name=recommend```
 
     <img width="864" height="87" alt="image" src="https://github.com/user-attachments/assets/ca96c67f-cc58-4655-8fdf-9554d1a489a3" />
-18. [Настройте  Orca](https://wiki.zmod.link/ru/Recomendations/#отправляйте-файлы-на--печать-через-octoklipper)  
+18. [Настройте  Orca](https://wiki.zmod.link/ru/Recommendations/#отправляйте-файлы-на--печать-через-octoklipper)  
     Весь стартовый код нужно заменить на этот:
 
     ```
@@ -149,10 +149,10 @@
 
     <img width="673" height="467" alt="image" src="https://github.com/user-attachments/assets/70d5da64-0604-44e5-9102-887b758b5cf0" />
     <img width="473" height="395" alt="image" src="https://github.com/user-attachments/assets/ca4c5330-dc88-4372-a3c8-51527ae76146" />
-19. [Включите контроль MD5](https://wiki.zmod.link/ru/Recomendations/#включите--контроль-md5)
+19. [Включите контроль MD5](https://wiki.zmod.link/ru/Recommendations/#включите--контроль-md5)
 
     <img width="307" height="131" alt="image" src="https://github.com/user-attachments/assets/c90c096e-ff42-4479-b094-9d57261e7f36" />
-20. [Прочитайте рекомендации](https://wiki.zmod.link/ru/Recomendations/)
+20. [Прочитайте рекомендации](https://wiki.zmod.link/ru/Recommendations/)
 21. [Прочитайте FAQ](https://wiki.zmod.link/ru/FAQ/)
 
 ### Внимание AD5X

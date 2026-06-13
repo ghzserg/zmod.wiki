@@ -162,7 +162,7 @@ Z-Mod поддерживает [Плагины](https://wiki.zmod.link/ru/Plugin
 
 Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/README/#рекомендации-по-повышению-стабильности-работы-принтера)
 
-[Читать - если что-то работает не так](https://wiki.zmod.link/ru/Recomendations/)
+[Читать - если что-то работает не так](https://wiki.zmod.link/ru/Recommendations/)
 
 ## Список Макросов
 

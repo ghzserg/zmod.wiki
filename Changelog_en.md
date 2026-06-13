@@ -155,7 +155,7 @@ This documentation is outdated. [The latest version is available here](https://w
 ### Version 1.5.3
 
 This documentation is outdated. [The latest version is available here](https://wiki.zmod.link/Changelog/#version-1-5-3)
-* Fixed Klipper bug [#119](https://github.com/ghzserg/zmod/issues/119), which required using [this](https://wiki.zmod.link/Recomendations/#avoid-using-russian-characters-in-filenames)
+* Fixed Klipper bug [#119](https://github.com/ghzserg/zmod/issues/119), which required using [this](https://wiki.zmod.link/Recommendations/#avoid-using-russian-characters-in-filenames)
 * Nozzle control is now enabled when printing from the screen immediately
 * Minor cosmetic fixes
 

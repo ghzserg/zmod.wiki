@@ -1,9 +1,9 @@
-# Recomendations
+# Recommendations
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#recomendations)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#Recommendations)
 ## Рекомендации по повышению стабильности работы принтера
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#рекомендации-по-повышению-стабильности-работы-принтера)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#рекомендации-по-повышению-стабильности-работы-принтера)
 
 Рекомендации подходят как к родной прошивке так и к ZMOD
 
@@ -20,7 +20,7 @@
 
 ### Включите исключение моделей
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#включите-исключение-моделей)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#включите-исключение-моделей)
 
 Включите исключение моделей в Orca:
 - `Профиль процесса` -> `Прочее` -> `Выходной G-cod` -> `Исключение моделей` включить галочку
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -38,7 +38,7 @@
 
 ### Установите последнее обновление родной прошивки и ZMOD
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#установите-последнее-обновление-родной-прошивки-и-zmod)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#установите-последнее-обновление-родной-прошивки-и-zmod)
 
 Ведется поддержка только последней версии мода.
 
@@ -46,7 +46,7 @@
 
 ### Замените Cпиральный/Автоматич. Z-Hop.
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#замените-cпиральный-автоматич-z-hop)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#замените-cпиральный-автоматич-z-hop)
 
 Принтер его не поддерживает. 
 
@@ -54,7 +54,7 @@
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -62,7 +62,7 @@
 
 ### Отключите "Аппроксимация дугами" (arc_move).
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#отключите-аппроксимация-дугами-arc-move)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#отключите-аппроксимация-дугами-arc-move)
 
 Принтер их поддерживает, но они снижают качество печати и периодически приводят к ошибкам принтера.
 
@@ -70,7 +70,7 @@
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -78,7 +78,7 @@
 
 ### Отключите  на экране  принтера  встроенную камеру.
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#отключите-на-экране-принтера-встроенную-камеру)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#отключите-на-экране-принтера-встроенную-камеру)
 
 Она ест больше  памяти и качество изображения плохое. 
 
@@ -93,7 +93,7 @@
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -101,11 +101,11 @@
 
 ### Отключите китайские облака.
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#отключите-китайские-облака)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#отключите-китайские-облака)
 
 ### Lan mode error
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#lan-mode-error)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#lan-mode-error)
 
 Отключите китайские облака, т.к. они работают нестабильно и периодически отваливаются.
 После восстановления связи забивают накопившимися запросами принтер, что приводит к ошибкам.
@@ -128,7 +128,7 @@
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -136,7 +136,7 @@
 
 ### Включите  контроль [MD5]
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#включите-контроль-md5)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#включите-контроль-md5)
 
 Igor Polunovskiy
 
@@ -175,7 +175,7 @@ Igor Polunovskiy
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -183,7 +183,7 @@ Igor Polunovskiy
 
 ### Отправляйте файлы на  печать через "Octo/Klipper".
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#отправляйте-файлы-на-печать-через-octo-klipper)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#отправляйте-файлы-на-печать-через-octo-klipper)
 
 Родной протокол FF периодически передает битые файлы, а также не генерирует картинки и метаданные для Телеграм бота.
 
@@ -200,7 +200,7 @@ Igor Polunovskiy
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -208,7 +208,7 @@ Igor Polunovskiy
 
 ### Включите fix ошибки E0017
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#включите-fix-ошибки-e0017)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#включите-fix-ошибки-e0017)
 
 [E0017](https://wiki.zmod.link/ru/Global/#fix_e0017)
 
@@ -216,7 +216,7 @@ Igor Polunovskiy
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -224,7 +224,7 @@ Igor Polunovskiy
 
 ### Включите fix ошибки E0011
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#включите-fix-ошибки-e0011)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#включите-fix-ошибки-e0011)
 
 Должно исправлять `E0011` и `Communication timeout during homing`
 
@@ -232,7 +232,7 @@ Igor Polunovskiy
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -240,7 +240,7 @@ Igor Polunovskiy
 
 ### Проверьте корректность файлов родной операционной системы
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#проверьте-корректность-файлов-родной-операционной-системы)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#проверьте-корректность-файлов-родной-операционной-системы)
 
 Из-за отсутствия в прошивке корректного отключения принтера, файловая система может повреждаться.
 
@@ -252,7 +252,7 @@ Igor Polunovskiy
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
@@ -260,7 +260,7 @@ Igor Polunovskiy
 
 ### Включите контроль удара сопла о стол.
 
-Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recomendations/#включите-контроль-удара-сопла-о-стол)
+Эта документация устарела. [Актуальная версия доступна по ссылке](https://wiki.zmod.link/ru/Recommendations/#включите-контроль-удара-сопла-о-стол)
 
 Контроль по умолчанию отключен.
 
@@ -274,7 +274,7 @@ Igor Polunovskiy
 
 <div align="center">
 
-[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#recomendations)
+[![Top](https://github.com/ghzserg/zmod/wiki/images/Top.svg)](#Recommendations)
 
 </div>
 
